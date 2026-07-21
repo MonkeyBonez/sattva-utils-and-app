@@ -1,0 +1,32 @@
+{
+  "chapter": 4,
+  "v1_lesson_count": 21,
+  "verdicts": [
+    {"cluster_id": 166, "text": "Cultivate wisdom through action and service for liberation.", "verdict": "rewrite", "reasons": ["vague-template"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": false}, "note": "4:34 — how to learn from the wise: humility, service, real questions"},
+    {"cluster_id": 155, "text": "Knowledge can help overcome even the greatest mistakes.", "verdict": "rewrite", "reasons": ["copy-flat"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": true}, "note": "4:36-38 raft/purifier of knowledge — no one is beyond learning their way back"},
+    {"cluster_id": 159, "text": "Cut through doubt with self-knowledge.", "verdict": "rewrite", "reasons": ["copy-flat"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": false}, "note": "combine 4:39-42: corrosive doubt starves everything; the remedy is learn, then act"},
+    {"cluster_id": 71, "text": "Act without desire for selfish gain.", "verdict": "drop", "reasons": ["duplicate-of:ch2-2:47"]},
+    {"cluster_id": 104, "text": "Act with intention to achieve success.", "verdict": "drop", "reasons": ["vague-template", "banned-phrase", "copy-misses-point"], "note": "4:12 is about sacrificing to gods for quick results — nearly the opposite"},
+    {"cluster_id": 140, "text": "You will receive according to your efforts.", "verdict": "drop", "reasons": ["copy-misses-point"], "note": "4:11 is about how seekers approach the divine, not effort-reward"},
+    {"cluster_id": 141, "text": "Act as those who sought freedom before you.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 142, "text": "Understand the nature of action for liberation.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 143, "text": "Understand the nature of your actions.", "verdict": "drop", "reasons": ["duplicate-of:142"]},
+    {"cluster_id": 144, "text": "Recognize the value of inner stillness amidst activity.", "verdict": "drop", "reasons": ["not-everyday"], "note": "4:18 action-in-inaction paradox is philosophy, not practice"},
+    {"cluster_id": 145, "text": "Be content with what comes without effort.", "verdict": "drop", "reasons": ["duplicate-of:ch2-2:55", "copy-misreads"], "note": "reads as passivity out of context"},
+    {"cluster_id": 146, "text": "See the divine in all things.", "verdict": "drop", "reasons": ["not-everyday", "span-crosses-chapters"]},
+    {"cluster_id": 149, "text": "Practice breath control for inner focus and clarity.", "verdict": "drop", "reasons": ["copy-misses-point"], "note": "4:29 lists breath restraint among sacrifices; meditation practice lives in ch6"},
+    {"cluster_id": 150, "text": "Practice self-discipline to purify your actions.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 154, "text": "See all beings as reflections of yourself.", "verdict": "drop", "reasons": ["duplicate-of:ch6-6:32"], "note": "the empathy teaching is anchored at 6:32; 4:35 is about post-knowledge vision"},
+    {"cluster_id": 157, "text": "Knowledge is the greatest purifier.", "verdict": "drop", "reasons": ["duplicate-of:155"]},
+    {"cluster_id": 158, "text": "Cultivate faith to find happiness and purpose.", "verdict": "drop", "reasons": ["duplicate-of:159"]},
+    {"cluster_id": 160, "text": "Freed from attachment, seek refuge in knowledge.", "verdict": "drop", "reasons": ["span-too-wide", "not-everyday"], "note": "4:3-11 is avatar doctrine"},
+    {"cluster_id": 163, "text": "Practice self-restraint to achieve deeper understanding.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 164, "text": "Practice self-restraint to achieve liberation.", "verdict": "drop", "reasons": ["duplicate-of:163", "span-too-wide"]},
+    {"cluster_id": 170, "text": "Offer your actions as a sacrifice for greater understanding.", "verdict": "drop", "reasons": ["span-too-wide", "not-everyday"]}
+  ],
+  "coverage_notes": [
+    "21 V1 lessons → 3 rewrites + 18 drops. Much of ch4 is avatar doctrine (4:1-15) and the catalogue of sacrifices (4:24-32) — genuinely not everyday material; the chapter earns a lean draft honestly.",
+    "4:7-8 ('whenever righteousness declines, I manifest') considered for the famous-teachings list but excluded: it describes divine descent, and bending it into personal advice would not be faithful.",
+    "V2 drafts: learning from the wise (4:33-35), never beyond learning your way back (4:36-38), resolving doubt through learning then acting (4:39-42)."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "chapter": 7,
+  "v1_lesson_count": 26,
+  "verdicts": [
+    {"cluster_id": 250, "text": "Seek lasting fulfillment over temporary rewards.", "verdict": "rewrite", "reasons": ["vague-template"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": false}, "note": "7:21-23 — finite aims yield finite fruits; sharpen"},
+    {"cluster_id": 257, "text": "Value wisdom and steadfastness in your pursuits.", "verdict": "rewrite", "reasons": ["vague-template", "copy-misses-point"], "salvage": {"verses_ok": false, "best_verse_ok": false, "copy_ok": false}, "note": "the real gem in 7:16-18: all four motives for starting are called noble"},
+    {"cluster_id": 241, "text": "Focus your mind and seek inner refuge.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 242, "text": "Seek knowledge that leads to deeper understanding.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 243, "text": "Seek refuge in higher wisdom to overcome challenges.", "verdict": "drop", "reasons": ["not-everyday"], "note": "7:14 maya doctrine"},
+    {"cluster_id": 244, "text": "Value steadfastness and devotion for deeper connection.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 246, "text": "Seek self-realization through wisdom and understanding.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 247, "text": "Seek wisdom over desire for true guidance.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 248, "text": "Cultivate unwavering faith to achieve your true desires.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 249, "text": "Act with faith to achieve your goals.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 251, "text": "Recognize and transcend the illusions of desire and aversion.", "verdict": "drop", "reasons": ["duplicate-of:ch2-2:62", "not-everyday"]},
+    {"cluster_id": 253, "text": "Seek liberation through self-knowledge and purposeful action.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 254, "text": "Stay steadfast in mind through all circumstances.", "verdict": "drop", "reasons": ["duplicate-of:ch2-2:55"]},
+    {"cluster_id": 255, "text": "Seek knowledge through practice and self-reflection.", "verdict": "drop", "reasons": ["span-too-wide", "vague-template"]},
+    {"cluster_id": 256, "text": "Seek knowledge and remain steadfast in devotion.", "verdict": "drop", "reasons": ["span-too-wide", "vague-template"]},
+    {"cluster_id": 258, "text": "Cultivate steadfastness to realize your true self.", "verdict": "drop", "reasons": ["vague-template", "duplicate-of:244"]},
+    {"cluster_id": 259, "text": "Seek steadfastness in your highest purpose.", "verdict": "drop", "reasons": ["duplicate-of:258"]},
+    {"cluster_id": 260, "text": "Seek fulfillment through unwavering faith in your path.", "verdict": "drop", "reasons": ["duplicate-of:248"]},
+    {"cluster_id": 261, "text": "Seek deeper understanding beyond superficial appearances.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 263, "text": "Seek knowledge and remain steadfast in your purpose.", "verdict": "drop", "reasons": ["span-too-wide", "duplicate-of:256"]},
+    {"cluster_id": 264, "text": "Seek wisdom to find your true self.", "verdict": "drop", "reasons": ["span-too-wide", "vague-template"]},
+    {"cluster_id": 265, "text": "Seek wisdom and remain steadfast in your goals.", "verdict": "drop", "reasons": ["span-too-wide", "duplicate-of:256"]},
+    {"cluster_id": 266, "text": "Seek understanding beyond superficial desires.", "verdict": "drop", "reasons": ["span-too-wide", "duplicate-of:261"]},
+    {"cluster_id": 267, "text": "Recognize the limits of desire to find true understanding.", "verdict": "drop", "reasons": ["span-too-wide", "duplicate-of:250"]},
+    {"cluster_id": 268, "text": "Seek liberation through steadfast devotion and virtuous actions.", "verdict": "drop", "reasons": ["span-too-wide", "not-everyday"]},
+    {"cluster_id": 296, "text": "Worship with steadfast devotion to cultivate inner strength.", "verdict": "drop", "reasons": ["span-crosses-chapters", "not-everyday"]}
+  ],
+  "coverage_notes": [
+    "26 V1 lessons → 2 rewrites + 24 drops. Ch7 is mostly Krishna describing his own nature (7:4-15, 7:24-30) — the 'Seek wisdom/steadfastness' lessons were interchangeable filler over doctrinal verses.",
+    "Two genuine everyday teachings V1 missed: 7:3 (the rarity of sincere striving) and 7:11 (desire aligned with dharma is endorsed, not condemned) — both added new.",
+    "V2 drafts: dare to strive (7:3, new), values-aligned desire (7:11, new), any honest starting motive is noble (7:16-18), finite aims yield finite fruits (7:21-23)."
+  ]
+}

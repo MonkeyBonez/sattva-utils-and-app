@@ -1,0 +1,22 @@
+{
+  "chapter": 12,
+  "v1_lesson_count": 12,
+  "verdicts": [
+    {"cluster_id": 320, "text": "Focus on the tangible to find peace.", "verdict": "rewrite", "reasons": ["copy-flat"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": false}, "note": "12:2-5 — the concrete path is kinder to embodied beings than the abstract one"},
+    {"cluster_id": 323, "text": "Renounce the fruits of actions with self-control.", "verdict": "rewrite", "reasons": ["copy-misses-point"], "salvage": {"verses_ok": false, "best_verse_ok": false, "copy_ok": false}, "note": "the real teaching of 12:9-11 is the ladder of next-best steps"},
+    {"cluster_id": 324, "text": "Cultivate compassion and balance in all situations.", "verdict": "rewrite", "reasons": ["vague-template"], "salvage": {"verses_ok": false, "best_verse_ok": true, "copy_ok": false}, "note": "12:13-14 famous portrait — hates none, friendly, compassionate, forgiving"},
+    {"cluster_id": 44, "text": "Remain unshaken by external circumstances.", "verdict": "rewrite", "reasons": ["copy-half"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": false}, "note": "12:15 is two-directional: not agitated by the world AND not agitating it — the second half is the fresher teaching"},
+    {"cluster_id": 45, "text": "Embrace equanimity in all situations.", "verdict": "drop", "reasons": ["span-crosses-chapters", "duplicate-of:ch2-2:55"]},
+    {"cluster_id": 318, "text": "Cultivate unwavering faith for spiritual growth.", "verdict": "drop", "reasons": ["span-crosses-chapters", "vague-template"]},
+    {"cluster_id": 319, "text": "Cultivate unwavering faith and focus on the welfare of all.", "verdict": "drop", "reasons": ["span-too-wide", "vague-template"]},
+    {"cluster_id": 321, "text": "Focus on a higher purpose through dedicated practice.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 322, "text": "Practice consistently to achieve your goals.", "verdict": "drop", "reasons": ["duplicate-of:ch8-8:14"]},
+    {"cluster_id": 325, "text": "Cultivate equanimity in praise and criticism.", "verdict": "drop", "reasons": ["duplicate-of:44", "duplicate-of:ch2-2:55"], "note": "12:19 censure/praise folded into the 12:15 and 2:55-57 lessons"},
+    {"cluster_id": 326, "text": "Follow your principles with faith and purpose.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 327, "text": "Focus on the welfare of all beings.", "verdict": "drop", "reasons": ["span-too-wide", "vague-template"]}
+  ],
+  "coverage_notes": [
+    "12 V1 lessons → 4 rewrites + 8 drops.",
+    "V2 drafts: concrete over abstract paths (12:2-5), the ladder of next-best steps (12:9-11), the beloved-devotee portrait (12:13-14), neither agitated nor agitating (12:15)."
+  ]
+}

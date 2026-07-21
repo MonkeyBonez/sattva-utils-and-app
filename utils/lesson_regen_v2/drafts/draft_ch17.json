@@ -1,0 +1,38 @@
+[
+  {
+    "text": "Choose what you place your faith in — a person becomes their faith.",
+    "verses": ["17:2-3"],
+    "bestVerseForUnit": ["17:3"],
+    "best_verse": "17:3",
+    "context": "Arjuna asks about people who worship earnestly but off-script. Krishna's answer starts from a principle about faith itself that applies to far more than worship.",
+    "why": "What you deeply trust — a mentor's voice, a market, a grievance, a practice — quietly organizes your choices until you resemble it. Since faith is inevitable, the verse turns it into a decision: audit what you're trusting, because you're becoming it.",
+    "source": "v1:cluster_402"
+  },
+  {
+    "text": "Eat what builds life and cheerfulness, not what burns or deadens.",
+    "verses": ["17:8-10"],
+    "bestVerseForUnit": ["17:8"],
+    "best_verse": "17:8",
+    "context": "Krishna extends his three-quality analysis to the dinner plate, sorting all food into three kinds by what it does to the eater.",
+    "why": "The taxonomy is empirical, not moral: some food leaves strength, health, and good cheer; some leaves burn and agitation; some leaves heaviness and fog. You already have the data from your own meals — the verse just says to consult it.",
+    "source": "v1:cluster_406"
+  },
+  {
+    "text": "Before speaking, check: is it true, kind, useful, and calm?",
+    "verses": ["17:15"],
+    "bestVerseForUnit": ["17:15"],
+    "best_verse": "17:15",
+    "context": "Defining discipline of speech, Krishna manages to fit a complete communication ethic into a single verse.",
+    "why": "The four conditions do different work: truth rules out deceit, kindness rules out cruelty dressed as honesty, usefulness rules out noise, calm rules out words engineered to inflame. A message that passes all four is nearly always worth sending; most regretted ones fail at least two.",
+    "source": "v1:cluster_408"
+  },
+  {
+    "text": "Give because it is right — not for return, and never with contempt.",
+    "verses": ["17:20-22"],
+    "bestVerseForUnit": ["17:20"],
+    "best_verse": "17:20",
+    "context": "Krishna's three-quality lens turns finally to generosity, distinguishing three ways of giving that can look identical from the outside.",
+    "why": "The same donation can be duty, transaction, or insult — what sorts them is expectation and respect. Giving to the right need at the right time, expecting nothing back, keeps generosity from curdling into leverage or condescension.",
+    "source": "v1:cluster_413"
+  }
+]

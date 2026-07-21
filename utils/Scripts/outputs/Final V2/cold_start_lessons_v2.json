@@ -1,0 +1,149 @@
+{
+ "source": "finalClusters_V2.json",
+ "lessons": [
+  {
+   "cluster_id": 12,
+   "position": 1,
+   "text": "Give your best to the work itself; the results are not yours to own.",
+   "verses": [
+    "2:47-48"
+   ],
+   "bestVerseForUnit": [
+    "2:47"
+   ],
+   "best_verse": "2:47"
+  },
+  {
+   "cluster_id": 17,
+   "position": 2,
+   "text": "Notice where your mind lingers — brooding ripens into anger and ruin.",
+   "verses": [
+    "2:62-63"
+   ],
+   "bestVerseForUnit": [
+    "2:62"
+   ],
+   "best_verse": "2:62"
+  },
+  {
+   "cluster_id": 34,
+   "position": 3,
+   "text": "Raise yourself by yourself — your own mind is ally or enemy.",
+   "verses": [
+    "6:5-6"
+   ],
+   "bestVerseForUnit": [
+    "6:5"
+   ],
+   "best_verse": "6:5"
+  },
+  {
+   "cluster_id": 68,
+   "position": 4,
+   "text": "Before speaking, check: is it true, kind, useful, and calm?",
+   "verses": [
+    "17:15"
+   ],
+   "bestVerseForUnit": [
+    "17:15"
+   ],
+   "best_verse": "17:15"
+  },
+  {
+   "cluster_id": 11,
+   "position": 5,
+   "text": "Choose one resolve; indecision branches the mind without end.",
+   "verses": [
+    "2:41"
+   ],
+   "bestVerseForUnit": [
+    "2:41"
+   ],
+   "best_verse": "2:41"
+  },
+  {
+   "cluster_id": 33,
+   "position": 6,
+   "text": "Learn to hold the surge of desire or anger without acting on it.",
+   "verses": [
+    "5:23"
+   ],
+   "bestVerseForUnit": [
+    "5:23"
+   ],
+   "best_verse": "5:23"
+  },
+  {
+   "cluster_id": 46,
+   "position": 7,
+   "text": "Practice a little every day; constancy makes hard things easy.",
+   "verses": [
+    "8:14"
+   ],
+   "bestVerseForUnit": [
+    "8:14"
+   ],
+   "best_verse": "8:14"
+  },
+  {
+   "cluster_id": 51,
+   "position": 8,
+   "text": "See every excellence you meet as a glimpse of something greater.",
+   "verses": [
+    "10:41"
+   ],
+   "bestVerseForUnit": [
+    "10:41"
+   ],
+   "best_verse": "10:41"
+  },
+  {
+   "cluster_id": 73,
+   "position": 9,
+   "text": "Trust the happiness that costs effort first and sweetens with time.",
+   "verses": [
+    "18:37-39"
+   ],
+   "bestVerseForUnit": [
+    "18:37"
+   ],
+   "best_verse": "18:37"
+  },
+  {
+   "cluster_id": 4,
+   "position": 10,
+   "text": "Admit when you are overwhelmed — it opens the door to guidance.",
+   "verses": [
+    "1:45-47"
+   ],
+   "bestVerseForUnit": [
+    "1:47"
+   ],
+   "best_verse": "1:47"
+  },
+  {
+   "cluster_id": 74,
+   "position": 11,
+   "text": "Stay with your calling though it is flawed — every fire has smoke.",
+   "verses": [
+    "18:47-48"
+   ],
+   "bestVerseForUnit": [
+    "18:48"
+   ],
+   "best_verse": "18:48"
+  },
+  {
+   "cluster_id": 76,
+   "position": 12,
+   "text": "When you have done all you can, lay the burden down and trust.",
+   "verses": [
+    "18:66"
+   ],
+   "bestVerseForUnit": [
+    "18:66"
+   ],
+   "best_verse": "18:66"
+  }
+ ]
+}

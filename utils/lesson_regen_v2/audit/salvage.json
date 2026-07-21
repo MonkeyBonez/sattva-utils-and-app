@@ -1,0 +1,478 @@
+[
+ {
+  "chapter": 2,
+  "cluster_id": 11,
+  "text": "Stand up and overcome your weaknesses.",
+  "verdict": "rewrite",
+  "note": "2:3 is iconic; copy reads as a gym poster"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 13,
+  "text": "Seek guidance to clarify your duty.",
+  "verdict": "rewrite",
+  "note": "2:7 \u2014 asking for help as a student; sharpen"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 17,
+  "text": "Embrace both pleasure and pain with equanimity.",
+  "verdict": "rewrite",
+  "note": "re-anchor at 2:14, the sense-contacts-as-weather verse"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 24,
+  "text": "Act without attachment to the outcome.",
+  "verdict": "rewrite",
+  "note": "THE 2:47 lesson; bounds sprawl across 5 chapters \u2014 pin to 2:47-48"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 26,
+  "text": "Even a small effort in knowledge brings great protection.",
+  "verdict": "rewrite",
+  "note": "2:40 'no effort is ever lost' \u2014 keep, sharpen"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 27,
+  "text": "Cultivate single-minded determination for clarity and purpose.",
+  "verdict": "rewrite",
+  "note": "2:41 one-pointed resolve vs endlessly branching indecision"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 34,
+  "text": "Attain peace by letting go of desires and ego.",
+  "verdict": "rewrite",
+  "note": "fold into the 2:70 ocean image"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 39,
+  "text": "Cultivate wisdom to transcend good and evil actions.",
+  "verdict": "rewrite",
+  "note": "2:50 'yoga is skill in action' \u2014 the famous line is buried"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 43,
+  "text": "Find contentment within yourself to achieve true wisdom.",
+  "verdict": "rewrite",
+  "note": "sthitaprajna portrait 2:55-57"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 46,
+  "text": "Control your senses to gain wisdom and clarity.",
+  "verdict": "rewrite",
+  "note": "keep only the 2:58 tortoise image; bounds sprawled into ch3"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 47,
+  "text": "Let go of longing to find true fulfillment.",
+  "verdict": "rewrite",
+  "note": "2:59's real insight: craving fades only when replaced by something better"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 50,
+  "text": "Recognize the roots of attachment to cultivate inner peace.",
+  "verdict": "rewrite",
+  "note": "2:62-63 anger chain \u2014 one of the Gita's most practical passages"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 85,
+  "text": "Embrace the eternal nature of existence to overcome grief.",
+  "verdict": "rewrite",
+  "note": "grief/perspective lesson; anchor at the famous worn-out-clothes verse 2:22"
+ },
+ {
+  "chapter": 2,
+  "cluster_id": 86,
+  "text": "Embrace the inevitable with acceptance and focus on your duty.",
+  "verdict": "rewrite",
+  "note": "2:27 'for the born, death is certain' \u2014 acceptance of the inevitable"
+ },
+ {
+  "chapter": 3,
+  "cluster_id": 96,
+  "text": "Act consistently, as action is inherent to existence.",
+  "verdict": "rewrite",
+  "note": "3:4-5 \u2014 inaction is impossible; sharpen to the real insight"
+ },
+ {
+  "chapter": 3,
+  "cluster_id": 97,
+  "text": "Act with sincerity, not just in thought.",
+  "verdict": "rewrite",
+  "note": "3:6 hypocrite verse \u2014 performative restraint while dwelling mentally"
+ },
+ {
+  "chapter": 3,
+  "cluster_id": 102,
+  "text": "Give back in gratitude for what you receive.",
+  "verdict": "rewrite",
+  "note": "3:12 'enjoying without offering is theft' \u2014 strongest reciprocity verse"
+ },
+ {
+  "chapter": 3,
+  "cluster_id": 110,
+  "text": "Lead by example to inspire others.",
+  "verdict": "rewrite",
+  "note": "3:21 \u2014 whatever a great person does, others follow"
+ },
+ {
+  "chapter": 3,
+  "cluster_id": 115,
+  "text": "Recognize the influence of nature in your actions.",
+  "verdict": "rewrite",
+  "note": "3:27 'I am the doer' delusion \u2014 humility about causes"
+ },
+ {
+  "chapter": 3,
+  "cluster_id": 122,
+  "text": "Fulfill your own responsibilities with courage.",
+  "verdict": "rewrite",
+  "note": "3:35 svadharma \u2014 better your own duty imperfectly than another's well; drop the 13:25 tack-on"
+ },
+ {
+  "chapter": 3,
+  "cluster_id": 123,
+  "text": "Recognize and overcome desire and anger as obstacles.",
+  "verdict": "rewrite",
+  "note": "3:36-39 craving-as-fire block; consolidate the four overlapping desire/anger lessons"
+ },
+ {
+  "chapter": 3,
+  "cluster_id": 125,
+  "text": "Cultivate the intellect to guide your actions.",
+  "verdict": "rewrite",
+  "note": "3:42-43 faculty hierarchy \u2014 let values govern impulses"
+ },
+ {
+  "chapter": 4,
+  "cluster_id": 166,
+  "text": "Cultivate wisdom through action and service for liberation.",
+  "verdict": "rewrite",
+  "note": "4:34 \u2014 how to learn from the wise: humility, service, real questions"
+ },
+ {
+  "chapter": 4,
+  "cluster_id": 155,
+  "text": "Knowledge can help overcome even the greatest mistakes.",
+  "verdict": "rewrite",
+  "note": "4:36-38 raft/purifier of knowledge \u2014 no one is beyond learning their way back"
+ },
+ {
+  "chapter": 4,
+  "cluster_id": 159,
+  "text": "Cut through doubt with self-knowledge.",
+  "verdict": "rewrite",
+  "note": "combine 4:39-42: corrosive doubt starves everything; the remedy is learn, then act"
+ },
+ {
+  "chapter": 5,
+  "cluster_id": 194,
+  "text": "Embrace equanimity to achieve true freedom.",
+  "verdict": "rewrite",
+  "note": "5:2 actually says engaged action beats renunciation \u2014 a strong everyday claim buried under template copy"
+ },
+ {
+  "chapter": 5,
+  "cluster_id": 184,
+  "text": "See all beings with equal regard.",
+  "verdict": "rewrite",
+  "note": "5:18 equal-eye verse; tighten bound to the single verse"
+ },
+ {
+  "chapter": 5,
+  "cluster_id": 191,
+  "text": "Cultivate self-control to achieve inner happiness and freedom.",
+  "verdict": "rewrite",
+  "note": "5:23 is the urge-withstanding verse \u2014 one of the most practical in the Gita"
+ },
+ {
+  "chapter": 6,
+  "cluster_id": 231,
+  "text": "Raise yourself through self-mastery.",
+  "verdict": "rewrite",
+  "note": "6:5-6 friend/enemy of the self \u2014 the famous half is missing from the copy"
+ },
+ {
+  "chapter": 6,
+  "cluster_id": 52,
+  "text": "Practice mindfulness to achieve inner peace.",
+  "verdict": "rewrite",
+  "note": "6:10-14 is concrete practice setup (place, seat, posture) \u2014 keep it concrete"
+ },
+ {
+  "chapter": 6,
+  "cluster_id": 210,
+  "text": "Practice moderation in all aspects of life.",
+  "verdict": "rewrite",
+  "note": "15-verse span flattened; the moderation teaching is exactly 6:16-17 and lists its own domains"
+ },
+ {
+  "chapter": 6,
+  "cluster_id": 216,
+  "text": "Restrain the restless mind to regain control.",
+  "verdict": "rewrite",
+  "note": "merge with 6:23-25: gentle, gradual, undespairing return of the wandering mind"
+ },
+ {
+  "chapter": 6,
+  "cluster_id": 220,
+  "text": "See reality in all experiences.",
+  "verdict": "rewrite",
+  "note": "6:32 is the empathy verse \u2014 others' pain/joy measured as one's own"
+ },
+ {
+  "chapter": 6,
+  "cluster_id": 222,
+  "text": "Practice self-discipline to calm the restless mind.",
+  "verdict": "rewrite",
+  "note": "re-anchor on 6:33-35: Arjuna's relatable complaint + practice-and-dispassion answer"
+ },
+ {
+  "chapter": 6,
+  "cluster_id": 239,
+  "text": "None who does good ever comes to grief.",
+  "verdict": "rewrite",
+  "note": "6:37-40 lapsed-practitioner reassurance; anchor on 6:40 where the promise lands"
+ },
+ {
+  "chapter": 7,
+  "cluster_id": 250,
+  "text": "Seek lasting fulfillment over temporary rewards.",
+  "verdict": "rewrite",
+  "note": "7:21-23 \u2014 finite aims yield finite fruits; sharpen"
+ },
+ {
+  "chapter": 7,
+  "cluster_id": 257,
+  "text": "Value wisdom and steadfastness in your pursuits.",
+  "verdict": "rewrite",
+  "note": "the real gem in 7:16-18: all four motives for starting are called noble"
+ },
+ {
+  "chapter": 8,
+  "cluster_id": 271,
+  "text": "Focus your thoughts on what you wish to become.",
+  "verdict": "rewrite",
+  "note": "8:5-7 \u2014 you go where constant thought goes; the chapter's one everyday gem"
+ },
+ {
+  "chapter": 8,
+  "cluster_id": 274,
+  "text": "Cultivate single-minded focus for deeper connection.",
+  "verdict": "rewrite",
+  "note": "8:14 \u2014 daily constancy makes the hard thing easy"
+ },
+ {
+  "chapter": 9,
+  "cluster_id": 291,
+  "text": "Offer with devotion, regardless of the size of the gift.",
+  "verdict": "rewrite",
+  "note": "the leaf-flower-fruit-water verse is exactly 9:26; tighten"
+ },
+ {
+  "chapter": 9,
+  "cluster_id": 137,
+  "text": "Offer everything you do with devotion.",
+  "verdict": "rewrite",
+  "note": "9:27 \u2014 dedicating ordinary acts; fix 8-verse span"
+ },
+ {
+  "chapter": 9,
+  "cluster_id": 294,
+  "text": "Devotion can transform even the most flawed actions.",
+  "verdict": "rewrite",
+  "note": "9:30-31 \u2014 the power of a genuine resolution to change"
+ },
+ {
+  "chapter": 10,
+  "cluster_id": 300,
+  "text": "Support and uplift each other through shared purpose.",
+  "verdict": "rewrite",
+  "note": "10:9 \u2014 companions in practice enlightening each other"
+ },
+ {
+  "chapter": 10,
+  "cluster_id": 304,
+  "text": "Recognize the beauty and strength in all beings.",
+  "verdict": "rewrite",
+  "note": "10:41 \u2014 every excellence as a spark of the same splendor; turns envy into appreciation"
+ },
+ {
+  "chapter": 11,
+  "cluster_id": 310,
+  "text": "Act as an instrument of a greater purpose.",
+  "verdict": "rewrite",
+  "note": "11:33 nimitta-matram \u2014 tighten span to 11:32-34"
+ },
+ {
+  "chapter": 11,
+  "cluster_id": 313,
+  "text": "Seek forgiveness with humility and sincerity.",
+  "verdict": "rewrite",
+  "note": "Arjuna's apology 11:41-44 \u2014 a model of owning past disrespect"
+ },
+ {
+  "chapter": 12,
+  "cluster_id": 320,
+  "text": "Focus on the tangible to find peace.",
+  "verdict": "rewrite",
+  "note": "12:2-5 \u2014 the concrete path is kinder to embodied beings than the abstract one"
+ },
+ {
+  "chapter": 12,
+  "cluster_id": 323,
+  "text": "Renounce the fruits of actions with self-control.",
+  "verdict": "rewrite",
+  "note": "the real teaching of 12:9-11 is the ladder of next-best steps"
+ },
+ {
+  "chapter": 12,
+  "cluster_id": 324,
+  "text": "Cultivate compassion and balance in all situations.",
+  "verdict": "rewrite",
+  "note": "12:13-14 famous portrait \u2014 hates none, friendly, compassionate, forgiving"
+ },
+ {
+  "chapter": 12,
+  "cluster_id": 44,
+  "text": "Remain unshaken by external circumstances.",
+  "verdict": "rewrite",
+  "note": "12:15 is two-directional: not agitated by the world AND not agitating it \u2014 the second half is the fresher teaching"
+ },
+ {
+  "chapter": 13,
+  "cluster_id": 89,
+  "text": "Cultivate humility and forgiveness for inner strength.",
+  "verdict": "rewrite",
+  "note": "13:8-12 defines knowledge as character traits \u2014 the chapter's one everyday teaching"
+ },
+ {
+  "chapter": 14,
+  "cluster_id": 361,
+  "text": "Recognize and cultivate the qualities of clarity and balance.",
+  "verdict": "rewrite",
+  "note": "14:11-13 gives observable signs of each guna \u2014 a practical mood-recognition tool"
+ },
+ {
+  "chapter": 14,
+  "cluster_id": 352,
+  "text": "Choose actions that lead to purity and clarity.",
+  "verdict": "rewrite",
+  "note": "14:16-17 fruits of each quality \u2014 choose by the state an act leaves you in"
+ },
+ {
+  "chapter": 15,
+  "cluster_id": 376,
+  "text": "Seek freedom from attachment to reach your true goal.",
+  "verdict": "rewrite",
+  "note": "15:1-4 \u2014 the axe-of-non-attachment image is the chapter's practical core"
+ },
+ {
+  "chapter": 16,
+  "cluster_id": 380,
+  "text": "Cultivate compassion and gentleness towards all beings.",
+  "verdict": "rewrite",
+  "note": "the divine-qualities list is 16:1-3; keep the quiet-virtues angle"
+ },
+ {
+  "chapter": 16,
+  "cluster_id": 0,
+  "text": "Seek fulfillment beyond material desires.",
+  "verdict": "rewrite",
+  "note": "16:13-15 is a verbatim monologue of acquisitive delusion \u2014 mirror it, don't moralize it"
+ },
+ {
+  "chapter": 16,
+  "cluster_id": 390,
+  "text": "Abandon lust, anger, and greed for liberation.",
+  "verdict": "rewrite",
+  "note": "16:21 three gates \u2014 tighten to 16:21-22"
+ },
+ {
+  "chapter": 17,
+  "cluster_id": 402,
+  "text": "Your character reflects your beliefs.",
+  "verdict": "rewrite",
+  "note": "17:3 'a person is their faith' \u2014 famous, keep with imperative copy"
+ },
+ {
+  "chapter": 17,
+  "cluster_id": 406,
+  "text": "Choose pure and wholesome nourishment for a healthy life.",
+  "verdict": "rewrite",
+  "note": "food typology is 17:8-10; keep concrete"
+ },
+ {
+  "chapter": 17,
+  "cluster_id": 408,
+  "text": "Speak truthfully and kindly for the benefit of others.",
+  "verdict": "rewrite",
+  "note": "17:15 speech austerity \u2014 the four-part speech filter"
+ },
+ {
+  "chapter": 17,
+  "cluster_id": 413,
+  "text": "Give without expectation or attachment.",
+  "verdict": "rewrite",
+  "note": "the giving typology is 17:20-22; anchor on the sattvic definition"
+ },
+ {
+  "chapter": 18,
+  "cluster_id": 421,
+  "text": "Act without fear of discomfort.",
+  "verdict": "rewrite",
+  "note": "18:7-10 \u2014 don't abandon duties because they're unpleasant or scary; merge with 18:10's even-handedness"
+ },
+ {
+  "chapter": 18,
+  "cluster_id": 427,
+  "text": "Act with awareness of consequences.",
+  "verdict": "rewrite",
+  "note": "the real checklist is 18:25: consequences, loss, injury, and one's own ability"
+ },
+ {
+  "chapter": 18,
+  "cluster_id": 431,
+  "text": "Cultivate firmness to overcome negative emotions.",
+  "verdict": "rewrite",
+  "note": "18:35 is the opposite: tamasic firmness IS clinging to fear/grief/sloth \u2014 stubbornness mistaken for endurance"
+ },
+ {
+  "chapter": 18,
+  "cluster_id": 187,
+  "text": "Seek lasting joy through self-realization, not fleeting pleasures.",
+  "verdict": "rewrite",
+  "note": "the poison-first/nectar-later time-profile of happiness is exactly 18:37-39"
+ },
+ {
+  "chapter": 18,
+  "cluster_id": 441,
+  "text": "Fulfill your duty despite imperfections.",
+  "verdict": "rewrite",
+  "note": "18:47-48 \u2014 every fire has smoke; don't quit work for being flawed"
+ },
+ {
+  "chapter": 18,
+  "cluster_id": 445,
+  "text": "Reflect deeply before taking action.",
+  "verdict": "rewrite",
+  "note": "18:63's full move: reflect fully, THEN decide for yourself \u2014 the autonomy is the point"
+ },
+ {
+  "chapter": 18,
+  "cluster_id": 446,
+  "text": "Seek refuge in a higher purpose for liberation.",
+  "verdict": "rewrite",
+  "note": "18:66 \u2014 the Gita's most famous closing; everyday form is laying the burden down"
+ }
+]

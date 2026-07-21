@@ -1,0 +1,29 @@
+[
+  {
+    "text": "Practice the quiet virtues: gentleness, honesty, modesty, forgiveness.",
+    "verses": ["16:1-3"],
+    "bestVerseForUnit": ["16:2"],
+    "best_verse": "16:2",
+    "context": "Krishna begins an inventory of two opposite human endowments. The first list runs twenty-six items long — and its contents are strikingly undramatic.",
+    "why": "Almost nothing on the list is heroic: absence of anger, straightforwardness, gentleness, modesty, not slandering, steadiness. The passage locates nobility in unglamorous daily conduct — the virtues nobody applauds because they mostly consist of harm not done.",
+    "source": "v1:cluster_380"
+  },
+  {
+    "text": "Catch the 'mine today, more tomorrow' script — it never ends.",
+    "verses": ["16:13-15"],
+    "bestVerseForUnit": ["16:13"],
+    "best_verse": "16:13",
+    "context": "Describing the acquisitive life from the inside, Krishna does something unusual: he quotes its inner voice verbatim, sentence by sentence.",
+    "why": "The monologue — I gained this today, that desire is next, who is my equal? — is uncomfortably recognizable because it still runs in promotions, portfolios, and follower counts. Hearing your own thoughts quoted by a text this old is the point: the script never concludes on its own.",
+    "source": "v1:cluster_0"
+  },
+  {
+    "text": "Guard the three gates of self-ruin: craving, anger, and greed.",
+    "verses": ["16:21-22"],
+    "bestVerseForUnit": ["16:21"],
+    "best_verse": "16:21",
+    "context": "After the long portrait of lives that destroy themselves, Krishna compresses the entire diagnosis into a final warning with exactly three words at its center.",
+    "why": "Naming the gates makes them guardable: most self-inflicted disasters enter as a craving indulged, a temper released, or a grab for more. Checking a decision against just these three — is this craving, anger, or greed talking? — is a complete integrity test in ten seconds.",
+    "source": "v1:cluster_390"
+  }
+]

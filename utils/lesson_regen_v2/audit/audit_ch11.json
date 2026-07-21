@@ -1,0 +1,19 @@
+{
+  "chapter": 11,
+  "v1_lesson_count": 9,
+  "verdicts": [
+    {"cluster_id": 310, "text": "Act as an instrument of a greater purpose.", "verdict": "rewrite", "reasons": ["span-fragmented"], "salvage": {"verses_ok": false, "best_verse_ok": true, "copy_ok": true}, "note": "11:33 nimitta-matram — tighten span to 11:32-34"},
+    {"cluster_id": 313, "text": "Seek forgiveness with humility and sincerity.", "verdict": "rewrite", "reasons": ["span-too-wide"], "salvage": {"verses_ok": false, "best_verse_ok": true, "copy_ok": true}, "note": "Arjuna's apology 11:41-44 — a model of owning past disrespect"},
+    {"cluster_id": 308, "text": "See unity in diversity.", "verdict": "drop", "reasons": ["not-everyday", "copy-flat"], "note": "11:13 is the vision itself; the everyday piece is awe, drafted new at 11:12-14"},
+    {"cluster_id": 309, "text": "Avoid actions that lead to self-destruction.", "verdict": "drop", "reasons": ["copy-misses-point"], "note": "11:29 moths-into-flame describes doomed warriors, not personal habits"},
+    {"cluster_id": 311, "text": "Act with courage in the face of fear.", "verdict": "drop", "reasons": ["copy-misses-point"], "note": "11:34 is 'fight, they are already slain' — instrument theme, folded into 310's rewrite"},
+    {"cluster_id": 312, "text": "Acknowledge the greatness in others with humility.", "verdict": "drop", "reasons": ["duplicate-of:313"]},
+    {"cluster_id": 314, "text": "Embrace the inevitability of change and destruction.", "verdict": "drop", "reasons": ["duplicate-of:ch2-2:27", "not-everyday"]},
+    {"cluster_id": 316, "text": "Seek forgiveness to restore inner peace.", "verdict": "drop", "reasons": ["duplicate-of:313", "span-too-wide"]},
+    {"cluster_id": 317, "text": "Devotion opens the path to true understanding.", "verdict": "drop", "reasons": ["span-too-wide", "not-everyday"]}
+  ],
+  "coverage_notes": [
+    "9 V1 lessons → 2 rewrites + 7 drops. The cosmic-form vision is the Gita's most metaphysical chapter, but three human moments translate: Arjuna's awe, his apology, and the instrument teaching.",
+    "V2 drafts: awe as a teacher (11:12-14, new), play your part within larger forces (11:32-34), apologize fully when you realize you wronged someone (11:41-44)."
+  ]
+}

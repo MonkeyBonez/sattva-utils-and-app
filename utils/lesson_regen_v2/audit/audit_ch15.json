@@ -1,0 +1,19 @@
+{
+  "chapter": 15,
+  "v1_lesson_count": 9,
+  "verdicts": [
+    {"cluster_id": 376, "text": "Seek freedom from attachment to reach your true goal.", "verdict": "rewrite", "reasons": ["vague-template"], "salvage": {"verses_ok": false, "best_verse_ok": false, "copy_ok": false}, "note": "15:1-4 — the axe-of-non-attachment image is the chapter's practical core"},
+    {"cluster_id": 370, "text": "Seek lasting goals that lead to ultimate fulfillment.", "verdict": "drop", "reasons": ["vague-template", "duplicate-of:ch7-7:23"]},
+    {"cluster_id": 371, "text": "Overcome attachment to achieve lasting peace.", "verdict": "drop", "reasons": ["duplicate-of:376", "vague-template"]},
+    {"cluster_id": 372, "text": "Seek self-awareness to perceive deeper truths.", "verdict": "drop", "reasons": ["not-everyday"]},
+    {"cluster_id": 373, "text": "Knowledge leads to wisdom and fulfillment of duties.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 374, "text": "Seek a higher goal beyond worldly attachments.", "verdict": "drop", "reasons": ["duplicate-of:376"]},
+    {"cluster_id": 375, "text": "Seek refuge in the eternal, free from attachment.", "verdict": "drop", "reasons": ["span-too-wide", "not-everyday"]},
+    {"cluster_id": 377, "text": "Seek the eternal by overcoming attachment and delusion.", "verdict": "drop", "reasons": ["duplicate-of:376", "span-too-wide"]},
+    {"cluster_id": 378, "text": "See the light of knowledge within yourself and others.", "verdict": "drop", "reasons": ["span-too-wide", "not-everyday"]}
+  ],
+  "coverage_notes": [
+    "9 V1 lessons → 1 rewrite + 8 drops. Ch15 is cosmology (the inverted world-tree, the two Purushas, the indwelling light); five of its nine V1 lessons were the same 'overcome attachment' sentence in different clothes.",
+    "V2 draft: cut entangling habits at the root with deliberate detachment (15:1-4)."
+  ]
+}

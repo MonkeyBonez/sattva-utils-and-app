@@ -1,0 +1,10 @@
+{
+  "chapter": 1,
+  "v1_lesson_count": 0,
+  "verdicts": [],
+  "coverage_notes": [
+    "V1 shipped zero lessons for chapter 1 — the GPT-4o-mini pass returned NONE for the narrative battlefield verses and nothing was backfilled.",
+    "The chapter is the Gita's portrait of moral paralysis: the deliberate survey of both sides (1:21-27), dread manifesting physically (1:28-30), refusing victory that costs the people it is for (1:32-35), holding a standard the other side has dropped (1:38-39), and collapse/overwhelm as the doorway to seeking wisdom (1:45-47).",
+    "All five themes pass the everyday filter (conflict at work/home, anxiety before hard conversations, integrity when others cut corners, admitting overwhelm); drafted as new lessons."
+  ]
+}

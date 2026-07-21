@@ -1,0 +1,25 @@
+{
+  "chapter": 8,
+  "v1_lesson_count": 15,
+  "verdicts": [
+    {"cluster_id": 271, "text": "Focus your thoughts on what you wish to become.", "verdict": "rewrite", "reasons": ["copy-flat"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": true}, "note": "8:5-7 — you go where constant thought goes; the chapter's one everyday gem"},
+    {"cluster_id": 274, "text": "Cultivate single-minded focus for deeper connection.", "verdict": "rewrite", "reasons": ["vague-template"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": false}, "note": "8:14 — daily constancy makes the hard thing easy"},
+    {"cluster_id": 53, "text": "Cultivate devotion to gain true understanding.", "verdict": "drop", "reasons": ["span-crosses-chapters", "span-too-wide", "vague-template"], "note": "the 5-chapter monster span (8,10,11,13,18)"},
+    {"cluster_id": 56, "text": "Practice concentration to attain clarity and peace.", "verdict": "drop", "reasons": ["span-too-wide", "not-everyday"], "note": "8:9-19 is death-time meditation + cosmic cycles"},
+    {"cluster_id": 129, "text": "Act with intention and focus on the present.", "verdict": "drop", "reasons": ["copy-misses-point", "not-everyday"]},
+    {"cluster_id": 269, "text": "Act with self-knowledge to sustain existence.", "verdict": "drop", "reasons": ["not-everyday"], "note": "8:3 metaphysical definitions"},
+    {"cluster_id": 270, "text": "Focus on what truly matters in life.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"], "note": "8:5 death-time remembrance"},
+    {"cluster_id": 272, "text": "Focus your mind on your purpose.", "verdict": "drop", "reasons": ["duplicate-of:271"]},
+    {"cluster_id": 273, "text": "Maintain focus and devotion in all circumstances.", "verdict": "drop", "reasons": ["not-everyday"], "note": "8:10 death-time yoga technique"},
+    {"cluster_id": 275, "text": "Cultivate unwavering devotion to attain your highest self.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 276, "text": "Choose your path wisely for lasting impact.", "verdict": "drop", "reasons": ["not-everyday"], "note": "8:26 bright/dark eschatological paths"},
+    {"cluster_id": 277, "text": "Be steadfast in your practice.", "verdict": "drop", "reasons": ["duplicate-of:274", "copy-flat"]},
+    {"cluster_id": 278, "text": "Seek higher understanding beyond mere rituals and rewards.", "verdict": "drop", "reasons": ["not-everyday"]},
+    {"cluster_id": 279, "text": "Act with self-knowledge to transcend impermanence.", "verdict": "drop", "reasons": ["duplicate-of:269", "not-everyday"]},
+    {"cluster_id": 282, "text": "Focus your mind single-mindedly to attain higher understanding.", "verdict": "drop", "reasons": ["duplicate-of:274"]}
+  ],
+  "coverage_notes": [
+    "15 V1 lessons → 2 rewrites + 13 drops. Ch8 is dominated by death-time remembrance, cosmic day/night cycles, and the bright/dark paths — squarely metaphysical; a lean draft is the honest outcome.",
+    "V2 drafts: you become what you dwell on (8:5-7), daily constancy over heroic bursts (8:14)."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "chapter": 16,
+  "v1_lesson_count": 25,
+  "verdicts": [
+    {"cluster_id": 380, "text": "Cultivate compassion and gentleness towards all beings.", "verdict": "rewrite", "reasons": ["span-too-wide"], "salvage": {"verses_ok": false, "best_verse_ok": true, "copy_ok": true}, "note": "the divine-qualities list is 16:1-3; keep the quiet-virtues angle"},
+    {"cluster_id": 0, "text": "Seek fulfillment beyond material desires.", "verdict": "rewrite", "reasons": ["copy-misses-point"], "salvage": {"verses_ok": false, "best_verse_ok": false, "copy_ok": false}, "note": "16:13-15 is a verbatim monologue of acquisitive delusion — mirror it, don't moralize it"},
+    {"cluster_id": 390, "text": "Abandon lust, anger, and greed for liberation.", "verdict": "rewrite", "reasons": ["span-loose"], "salvage": {"verses_ok": false, "best_verse_ok": true, "copy_ok": true}, "note": "16:21 three gates — tighten to 16:21-22"},
+    {"cluster_id": 262, "text": "Act with pure intentions to overcome delusion.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 379, "text": "Cultivate fearlessness and purity of heart.", "verdict": "drop", "reasons": ["duplicate-of:380"]},
+    {"cluster_id": 381, "text": "Cultivate virtues to elevate your character.", "verdict": "drop", "reasons": ["duplicate-of:380", "vague-template"]},
+    {"cluster_id": 382, "text": "Cultivate humility to overcome negative emotions.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 383, "text": "Embrace your divine qualities for true liberation.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 384, "text": "Cultivate purity and right conduct for clarity in action.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 385, "text": "Seek higher purposes beyond temporary desires.", "verdict": "drop", "reasons": ["duplicate-of:0", "vague-template"]},
+    {"cluster_id": 386, "text": "Cultivate contentment to reduce desire.", "verdict": "drop", "reasons": ["duplicate-of:0"]},
+    {"cluster_id": 387, "text": "Cultivate humility to see beyond superficial distinctions.", "verdict": "drop", "reasons": ["copy-misses-point"]},
+    {"cluster_id": 388, "text": "Seek clarity to avoid the traps of delusion.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 389, "text": "Act with humility and sincerity, not for show.", "verdict": "drop", "reasons": ["duplicate-of:ch3-3:6", "duplicate-of:ch17-giving"], "note": "performative piety covered by 3:6 and 17:20-22"},
+    {"cluster_id": 391, "text": "Practice what is beneficial for your growth.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 392, "text": "Follow principles over desires for true fulfillment.", "verdict": "drop", "reasons": ["banned-phrase", "duplicate-of:ch3-3:42"]},
+    {"cluster_id": 393, "text": "Let guidance inform your actions.", "verdict": "drop", "reasons": ["copy-flat", "not-everyday"], "note": "16:24 scripture-as-authority"},
+    {"cluster_id": 394, "text": "Embrace compassion and truth for a liberated life.", "verdict": "drop", "reasons": ["duplicate-of:380", "span-too-wide"]},
+    {"cluster_id": 395, "text": "Embrace virtues to cultivate a higher state of being.", "verdict": "drop", "reasons": ["duplicate-of:380"]},
+    {"cluster_id": 396, "text": "Choose purity and right conduct for liberation.", "verdict": "drop", "reasons": ["span-too-wide", "duplicate-of:384"]},
+    {"cluster_id": 397, "text": "Cultivate pure intentions to foster a positive impact on the world.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 398, "text": "Pursue purity of intention over fleeting desires.", "verdict": "drop", "reasons": ["duplicate-of:397"]},
+    {"cluster_id": 399, "text": "Cultivate self-awareness to overcome delusion and desire.", "verdict": "drop", "reasons": ["span-too-wide", "vague-template"]},
+    {"cluster_id": 400, "text": "Cultivate humility to overcome delusion and ego.", "verdict": "drop", "reasons": ["span-too-wide", "duplicate-of:382"]},
+    {"cluster_id": 401, "text": "Cultivate purity and forgiveness for a divine state.", "verdict": "drop", "reasons": ["span-too-wide", "duplicate-of:380"]}
+  ],
+  "coverage_notes": [
+    "25 V1 lessons → 3 rewrites + 22 drops; a dozen interchangeable 'cultivate virtues/purity' lessons collapsed.",
+    "V2 drafts: the quiet virtues list (16:1-3), the acquisitive monologue mirror (16:13-15), the three gates of self-ruin (16:21-22)."
+  ]
+}

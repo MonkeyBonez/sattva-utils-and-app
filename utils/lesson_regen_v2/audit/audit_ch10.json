@@ -1,0 +1,18 @@
+{
+  "chapter": 10,
+  "v1_lesson_count": 8,
+  "verdicts": [
+    {"cluster_id": 300, "text": "Support and uplift each other through shared purpose.", "verdict": "rewrite", "reasons": ["copy-flat"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": true}, "note": "10:9 — companions in practice enlightening each other"},
+    {"cluster_id": 304, "text": "Recognize the beauty and strength in all beings.", "verdict": "rewrite", "reasons": ["copy-misses-point"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": false}, "note": "10:41 — every excellence as a spark of the same splendor; turns envy into appreciation"},
+    {"cluster_id": 91, "text": "Cultivate wisdom and self-restraint for inner strength.", "verdict": "drop", "reasons": ["span-too-wide", "not-everyday"], "note": "10:4-5 is a list of qualities originating from Krishna"},
+    {"cluster_id": 298, "text": "Cultivate equanimity and contentment in all circumstances.", "verdict": "drop", "reasons": ["copy-misses-point", "duplicate-of:ch2-2:55"]},
+    {"cluster_id": 299, "text": "Understand the deeper connections to achieve stability.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 301, "text": "Seek clarity through steadfast devotion.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 305, "text": "Understand the source of all to achieve wisdom and liberation.", "verdict": "drop", "reasons": ["span-too-wide", "not-everyday"]},
+    {"cluster_id": 306, "text": "Cultivate wisdom through meditation and self-awareness.", "verdict": "drop", "reasons": ["span-too-wide", "vague-template"]}
+  ],
+  "coverage_notes": [
+    "8 V1 lessons → 2 rewrites + 6 drops. Ch10 is the catalogue of divine glories — inherently doctrinal; only the community verse (10:9) and the splendor-everywhere verse (10:41) translate to everyday practice.",
+    "V2 drafts: companions who sharpen you (10:9), excellence anywhere as a glimpse of something greater (10:41)."
+  ]
+}

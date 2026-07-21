@@ -1,0 +1,27 @@
+{
+  "chapter": 13,
+  "v1_lesson_count": 17,
+  "verdicts": [
+    {"cluster_id": 89, "text": "Cultivate humility and forgiveness for inner strength.", "verdict": "rewrite", "reasons": ["vague-template"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": false}, "note": "13:8-12 defines knowledge as character traits — the chapter's one everyday teaching"},
+    {"cluster_id": 148, "text": "Practice humility and self-control for inner strength.", "verdict": "drop", "reasons": ["duplicate-of:89", "span-crosses-chapters"]},
+    {"cluster_id": 338, "text": "Cultivate humility and self-control for personal growth.", "verdict": "drop", "reasons": ["duplicate-of:89", "banned-phrase"]},
+    {"cluster_id": 329, "text": "Cultivate indifference to sensory distractions for inner peace.", "verdict": "drop", "reasons": ["duplicate-of:ch2-2:58"]},
+    {"cluster_id": 330, "text": "Cultivate devotion through solitude and self-reflection.", "verdict": "drop", "reasons": ["not-everyday"], "note": "13:11 includes 'distaste for company' — not app-appropriate advice"},
+    {"cluster_id": 331, "text": "Remain unattached while engaging with the world.", "verdict": "drop", "reasons": ["duplicate-of:ch5-5:10", "not-everyday"], "note": "13:15 describes Brahman, not a practice"},
+    {"cluster_id": 332, "text": "Seek knowledge to illuminate your path.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 333, "text": "Seek understanding to connect with a greater existence.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 335, "text": "Seek self-awareness through various practices.", "verdict": "drop", "reasons": ["copy-flat"], "note": "13:25's many-paths point is real but thin as a daily lesson; ch12's ladder covers the accommodation theme"},
+    {"cluster_id": 336, "text": "Seek knowledge from trusted sources to find guidance.", "verdict": "drop", "reasons": ["duplicate-of:ch4-4:34"]},
+    {"cluster_id": 337, "text": "Recognize that actions arise from nature, not the self.", "verdict": "drop", "reasons": ["duplicate-of:ch3-3:27", "span-fragmented"]},
+    {"cluster_id": 340, "text": "Recognize the distinction between the self and external qualities.", "verdict": "drop", "reasons": ["not-everyday"]},
+    {"cluster_id": 342, "text": "Recognize the Self within to transcend attachment.", "verdict": "drop", "reasons": ["not-everyday"]},
+    {"cluster_id": 343, "text": "Seek understanding through meditation, knowledge, or action.", "verdict": "drop", "reasons": ["duplicate-of:335"]},
+    {"cluster_id": 344, "text": "Cultivate even-mindedness in all circumstances.", "verdict": "drop", "reasons": ["span-too-wide", "duplicate-of:ch2-2:55"]},
+    {"cluster_id": 345, "text": "Detach from qualities to transcend pleasure and pain.", "verdict": "drop", "reasons": ["span-too-wide", "not-everyday"]},
+    {"cluster_id": 348, "text": "Recognize the imperishable within the perishable.", "verdict": "drop", "reasons": ["span-crosses-chapters", "not-everyday"]}
+  ],
+  "coverage_notes": [
+    "17 V1 lessons → 1 rewrite + 16 drops. Ch13 is field/knower metaphysics almost throughout; forcing more lessons here would violate the no-forcing rule.",
+    "V2 draft: knowledge measured as character — humility, honesty, non-injury, forgiveness, steadiness (13:8-12)."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "chapter": 5,
+  "v1_lesson_count": 25,
+  "verdicts": [
+    {"cluster_id": 194, "text": "Embrace equanimity to achieve true freedom.", "verdict": "rewrite", "reasons": ["vague-template", "copy-misses-point"], "salvage": {"verses_ok": false, "best_verse_ok": true, "copy_ok": false}, "note": "5:2 actually says engaged action beats renunciation — a strong everyday claim buried under template copy"},
+    {"cluster_id": 184, "text": "See all beings with equal regard.", "verdict": "rewrite", "reasons": ["copy-flat"], "salvage": {"verses_ok": false, "best_verse_ok": true, "copy_ok": true}, "note": "5:18 equal-eye verse; tighten bound to the single verse"},
+    {"cluster_id": 191, "text": "Cultivate self-control to achieve inner happiness and freedom.", "verdict": "rewrite", "reasons": ["vague-template"], "salvage": {"verses_ok": false, "best_verse_ok": true, "copy_ok": false}, "note": "5:23 is the urge-withstanding verse — one of the most practical in the Gita"},
+    {"cluster_id": 63, "text": "Act with purity and see the Self in all.", "verdict": "drop", "reasons": ["span-too-wide", "vague-template"]},
+    {"cluster_id": 156, "text": "See knowledge and action as one.", "verdict": "drop", "reasons": ["not-everyday"], "note": "doctrinal point about the two paths"},
+    {"cluster_id": 175, "text": "Embrace equanimity to attain freedom from bondage.", "verdict": "drop", "reasons": ["vague-template", "duplicate-of:ch2-2:55"]},
+    {"cluster_id": 176, "text": "Embrace the unity of knowledge and action.", "verdict": "drop", "reasons": ["duplicate-of:156"]},
+    {"cluster_id": 177, "text": "Practice harmony to achieve your goals.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 178, "text": "Act with a pure mind and self-control.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 179, "text": "Act with awareness in all actions.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"], "note": "5:8 witness-stance doctrine"},
+    {"cluster_id": 180, "text": "Be aware of the senses and their interactions.", "verdict": "drop", "reasons": ["duplicate-of:179"]},
+    {"cluster_id": 181, "text": "Abandon attachment to outcomes for lasting peace.", "verdict": "drop", "reasons": ["duplicate-of:ch2-2:47"]},
+    {"cluster_id": 182, "text": "Seek knowledge to overcome ignorance and heedlessness.", "verdict": "drop", "reasons": ["span-crosses-chapters", "duplicate-of:ch4-4:36"]},
+    {"cluster_id": 183, "text": "Knowledge dispels ignorance and reveals truth.", "verdict": "drop", "reasons": ["duplicate-of:ch4-4:36"]},
+    {"cluster_id": 185, "text": "Maintain equanimity in joy and sorrow.", "verdict": "drop", "reasons": ["duplicate-of:ch2-2:55"]},
+    {"cluster_id": 186, "text": "Find happiness within, not in external circumstances.", "verdict": "drop", "reasons": ["span-too-wide", "duplicate-of:ch2-2:55"], "note": "5:14-27 is 14 verses"},
+    {"cluster_id": 188, "text": "Find happiness within by controlling desires and anger.", "verdict": "drop", "reasons": ["span-too-wide", "duplicate-of:191"]},
+    {"cluster_id": 189, "text": "Find happiness and illumination within yourself.", "verdict": "drop", "reasons": ["duplicate-of:186"]},
+    {"cluster_id": 192, "text": "Cultivate inner happiness to achieve true freedom.", "verdict": "drop", "reasons": ["span-too-wide", "duplicate-of:186"]},
+    {"cluster_id": 193, "text": "Control your mind and senses to achieve liberation.", "verdict": "drop", "reasons": ["vague-template", "duplicate-of:ch2-2:58"]},
+    {"cluster_id": 195, "text": "Abandon attachment to outcomes for inner peace.", "verdict": "drop", "reasons": ["duplicate-of:181", "banned-phrase"]},
+    {"cluster_id": 196, "text": "See all beings with equal vision.", "verdict": "drop", "reasons": ["duplicate-of:184"]},
+    {"cluster_id": 197, "text": "Cultivate a steady mind to overcome life's fluctuations.", "verdict": "drop", "reasons": ["duplicate-of:ch2-2:55"]},
+    {"cluster_id": 198, "text": "Find happiness within yourself, not in external pleasures.", "verdict": "drop", "reasons": ["duplicate-of:186"]},
+    {"cluster_id": 199, "text": "Let go of attachment to find inner peace.", "verdict": "drop", "reasons": ["span-too-wide", "span-crosses-chapters", "banned-phrase"]}
+  ],
+  "coverage_notes": [
+    "25 V1 lessons → 3 rewrites + 22 drops; the chapter mostly restated ch2 themes (happiness within ×6, equanimity ×4, non-attachment ×4).",
+    "V1 MISSED the chapter's most famous image — the lotus leaf untouched by water (5:10). Added as a new draft.",
+    "V2 drafts: engaged action over withdrawal (5:2-3), lotus-leaf non-clinging (5:10, new), equal regard for every person (5:18), withstanding the surge of desire/anger (5:23)."
+  ]
+}

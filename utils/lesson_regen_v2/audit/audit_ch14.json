@@ -1,0 +1,25 @@
+{
+  "chapter": 14,
+  "v1_lesson_count": 15,
+  "verdicts": [
+    {"cluster_id": 361, "text": "Recognize and cultivate the qualities of clarity and balance.", "verdict": "rewrite", "reasons": ["vague-template"], "salvage": {"verses_ok": false, "best_verse_ok": false, "copy_ok": false}, "note": "14:11-13 gives observable signs of each guna — a practical mood-recognition tool"},
+    {"cluster_id": 352, "text": "Choose actions that lead to purity and clarity.", "verdict": "rewrite", "reasons": ["copy-flat"], "salvage": {"verses_ok": true, "best_verse_ok": true, "copy_ok": true}, "note": "14:16-17 fruits of each quality — choose by the state an act leaves you in"},
+    {"cluster_id": 349, "text": "Seek supreme knowledge for personal growth and fulfillment.", "verdict": "drop", "reasons": ["vague-template", "banned-phrase"]},
+    {"cluster_id": 350, "text": "Overcome ignorance to free yourself from delusion.", "verdict": "drop", "reasons": ["vague-template"]},
+    {"cluster_id": 351, "text": "Cultivate calmness to overcome restlessness and longing.", "verdict": "drop", "reasons": ["duplicate-of:361", "span-loose"]},
+    {"cluster_id": 353, "text": "Recognize the higher truth beyond actions and qualities.", "verdict": "drop", "reasons": ["not-everyday"]},
+    {"cluster_id": 354, "text": "Embrace all experiences without attachment or aversion.", "verdict": "drop", "reasons": ["duplicate-of:ch2-2:55"]},
+    {"cluster_id": 356, "text": "Serve with unwavering devotion to transcend dualities.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 357, "text": "Recognize the qualities that bind you to attachment.", "verdict": "drop", "reasons": ["duplicate-of:361"]},
+    {"cluster_id": 358, "text": "Recognize and transcend the qualities that bind you.", "verdict": "drop", "reasons": ["duplicate-of:357"]},
+    {"cluster_id": 359, "text": "Recognize the influence of your mental state on your actions.", "verdict": "drop", "reasons": ["duplicate-of:361"]},
+    {"cluster_id": 360, "text": "Cultivate awareness to rise above ignorance and attachment.", "verdict": "drop", "reasons": ["span-too-wide", "vague-template"], "note": "14-verse span"},
+    {"cluster_id": 362, "text": "Cultivate clarity and wisdom to transcend negativity.", "verdict": "drop", "reasons": ["duplicate-of:361"]},
+    {"cluster_id": 363, "text": "Transcend limitations to attain true freedom and peace.", "verdict": "drop", "reasons": ["vague-template", "not-everyday"]},
+    {"cluster_id": 366, "text": "Recognize and transcend the influences of Sattva, Rajas, and Tamas.", "verdict": "drop", "reasons": ["duplicate-of:361", "span-too-wide"]}
+  ],
+  "coverage_notes": [
+    "15 V1 lessons → 2 rewrites + 13 drops; six near-identical 'recognize the qualities' lessons collapsed into one state-recognition draft.",
+    "V2 drafts: name your current state — clear, restless, or dull (14:11-13); choose acts by the state they leave behind (14:16-17)."
+  ]
+}
