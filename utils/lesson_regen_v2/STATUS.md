@@ -3,7 +3,8 @@
 Stage: **COMPLETE (2026-07-21)** — 77 lessons shipped to the app.
 Final: `outputs/Final V2/finalClusters_V2.json` (+ cold_start_lessons_v2.json).
 Validator: 0 errors. Emotion sweep + parity: pass (see QA_REPORT.md).
-Assets synced (5 files) · iOS tests 65/65 green.
+Assets synced (5 files) · iOS tests 65/65 green · simulator launch smoke OK.
+Commits: submodule c0f646f (5 assets) · outer a11b252 (data + process + docs).
 Run: Fable 5, started 2026-07-21.
 
 | Ch | Audited | Drafted | V1 lessons | Draft count |
