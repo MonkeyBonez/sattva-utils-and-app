@@ -15,25 +15,61 @@ streamed verbatim by the stub explainer on low-end devices, and is the *sole
 content seed* for the on-device LLM explainer (`The lesson: "<text>"` — the
 model is forbidden from quoting the verse). It must stand entirely on its own.
 
-## Copy rules
+## Copy rules (v3 — calibrated with the user, Aug 2026)
 
-- **MUST** be 30–72 characters (widget hard ceiling is 72; target 40–65).
-- **MUST** be a single line: no newlines, no leading/trailing whitespace, must
-  not start with `#` (the embeddings builder skips such lines).
-- **MUST** be imperative second person, present tense — starts with a verb, or
-  with "When ⟨situation⟩, ⟨imperative⟩."
-- **MUST** be self-contained: no "this verse", no "the Lord/Krishna says", no
-  Sanskrit terms beyond ones English absorbed (karma, yoga, meditation).
-- **MUST** name a concrete behavior, situation, or inner move — something a
-  reader could recognize themselves doing or failing to do.
-- **MUST NOT** use template abstractions: "Cultivate X to achieve Y",
-  "Embrace X for inner peace", "in all aspects of life", or any phrasing that
-  would fit fifty different verses equally well.
-- **MUST NOT** share its first three words with any other lesson; openers
-  should vary across the whole set (validator warns at >3 uses of an opener).
+The voice is **scriptural-plain**: the timeless didactic register (fulfill,
+endure, abandon, duty, attachment, moderation) — dignified without weight,
+never conversational, never clever. Calibrated worked examples live in
+`drafts/copy_v3.json`; when in doubt, match those.
+
+- **MUST** be 30–72 characters, single line, no leading `#`, no newlines.
+- **Match the verse's insight, not its grammar.** Command-form and law-form
+  ("Attachment grows from what you dwell on") are both valid; pick whichever
+  carries the teaching. Narrative verses (ch. 1) may yield a derived law.
+- **Universal over particular.** State the principle at its most general
+  ("in all things", "in the world"); enumerations and scenarios belong in
+  `context`/`why`. Universality is a virtue; *vagueness* — a line that fits
+  fifty verses equally well — is the sin. Any shape (even "X to gain Y") is
+  fine if the line could only belong to its verse.
+- **Second clauses must be load-bearing**: the reason ("neither lasts"), the
+  instruction ("watch it closely"), or the other half of the action ("let go
+  of the rest"). Never ornament, never rhetoric ("even heroes tremble").
+  Explain only when the action doesn't explain itself.
+- **Carry the verse's balance and twist.** The Gita teaches in antitheses
+  (pleasure/pain, work/fruits, raise/lower); keep both sides. Where the verse
+  turns on a paradox, keep the turn. An added word is justified when it
+  counterweights the other half ("act *fully* … untainted").
+- **No imported imagery.** Even verse-native images (tortoise, lotus, sea)
+  stay out of the line unless the image is the only honest way to state the
+  teaching; the image lives in `context`/`why`.
+- **Vocabulary:** prefer the Gita's own conceptual words when they are
+  universal currency (duty, attachment, moderation, fruits of labor, dharma
+  is acceptable); a warm universal word beats a devotional/technical term
+  (heart > devotion). Heavy words (liberation, surrender) are judged by their
+  meaning *in that verse*, not banned globally. No modern idiom ("ride out",
+  "rough patches"), no clinical words ("monitor", "voided").
+- **Gentle strength**: the reader ends the line feeling capable — fear
+  "arises" rather than "grips"; "release" rather than "surrender".
+  Normalize before instructing when the verse meets a hard moment
+  ("Fear is natural; …").
+- **Exact agency**: place the power where the verse puts it — neither
+  inflated ("you alone") nor diluted ("your effort").
+- **Precision words are worth their cost** ("despite *its* imperfections").
+  Length is fine when every word works; dead weight is the only enemy.
+- **V1 verbatim can win.** A rewrite must beat the incumbent line, not
+  replace it by default.
+- **Cadence variety across the set**: mix single clauses, commas, semicolons,
+  colons — no punctuation template may dominate (the em-dash two-beat was
+  V2's tell; don't let the semicolon become v3's).
+- **MUST NOT** share first three words with another lesson (validator warns
+  at >3 uses of an opener).
 - **SHOULD** carry the natural emotional vocabulary of its subject (anger,
-  fear, envy, restlessness, grief, craving) — guidance search embeds these
-  lines against emotion-phrased queries — without keyword stuffing.
+  fear, grief, craving) — guidance search embeds these lines against
+  emotion-phrased queries — without keyword stuffing.
+- Thematic siblings are legitimate: the same principle through a different
+  lens (2:47 work/fruits vs 18:66 done/release) is two lessons, not a
+  duplicate; differentiate the lens, and record accepted pairs in the dedup
+  report.
 
 ## Selection rules (the everyday filter)
 

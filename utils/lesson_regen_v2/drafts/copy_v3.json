@@ -1,0 +1,541 @@
+[
+ {
+  "cluster_id": 0,
+  "best_verse": "1:21",
+  "v2_text": "Look at who is on the other side before committing to a fight.",
+  "v3_text": "See who a conflict involves before you commit to it.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 1,
+  "best_verse": "1:29",
+  "v2_text": "When dread makes your body shake, admit it — even heroes tremble.",
+  "v3_text": "Fear is natural; acknowledging it is the first step through it.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 2,
+  "best_verse": "1:32",
+  "v2_text": "Refuse a victory that would cost the people it is for.",
+  "v3_text": "Refuse a victory that would cost the people it is for.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 3,
+  "best_verse": "1:38",
+  "v2_text": "Hold your standard even when the other side has dropped theirs.",
+  "v3_text": "Hold to your standard even when others abandon theirs.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 4,
+  "best_verse": "1:47",
+  "v2_text": "Admit when you are overwhelmed — it opens the door to guidance.",
+  "v3_text": "Admit when you are overwhelmed; it makes way for guidance.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 5,
+  "best_verse": "2:3",
+  "v2_text": "Cast off faintheartedness and stand up when duty calls.",
+  "v3_text": "Cast off faintheartedness and stand up when duty calls.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 6,
+  "best_verse": "2:7",
+  "v2_text": "When you are truly lost, ask plainly to be taught.",
+  "v3_text": "When you are truly lost, ask plainly to be taught.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 7,
+  "best_verse": "2:14",
+  "v2_text": "Endure discomfort calmly — like weather, it arrives and passes.",
+  "v3_text": "Endure pleasure and pain alike; neither lasts.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 8,
+  "best_verse": "2:22",
+  "v2_text": "When grieving, hold to what death cannot touch in those you love.",
+  "v3_text": "When grieving, hold to what death cannot touch in those you love.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 9,
+  "best_verse": "2:27",
+  "v2_text": "Accept what cannot be otherwise instead of doubling its pain.",
+  "v3_text": "Accept what cannot be otherwise; resisting it only adds pain.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 10,
+  "best_verse": "2:40",
+  "v2_text": "Begin anyway — no sincere effort on this path is ever wasted.",
+  "v3_text": "Begin anyway; no sincere effort is ever wasted.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 11,
+  "best_verse": "2:41",
+  "v2_text": "Choose one resolve; indecision branches the mind without end.",
+  "v3_text": "Choose one resolve; the indecisive mind branches without end.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 12,
+  "best_verse": "2:47",
+  "v2_text": "Give your best to the work itself; the results are not yours to own.",
+  "v3_text": "You have the right to work, but not to the fruits of your labor.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 13,
+  "best_verse": "2:50",
+  "v2_text": "Work with such complete skill and care that the work becomes yoga.",
+  "v3_text": "Skill in action is itself yoga.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 14,
+  "best_verse": "2:56",
+  "v2_text": "Steady your happiness on what you are, not what happens to you.",
+  "v3_text": "Rest your happiness on what you are, not on what happens to you.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 15,
+  "best_verse": "2:58",
+  "v2_text": "Practice drawing your attention in, as a tortoise draws its limbs.",
+  "v3_text": "Control your senses to gain wisdom and clarity.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 16,
+  "best_verse": "2:59",
+  "v2_text": "Swap a craving for something better; suppression leaves longing.",
+  "v3_text": "Replace a craving with something better; denial alone leaves longing.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 17,
+  "best_verse": "2:62",
+  "v2_text": "Notice where your mind lingers — brooding ripens into anger and ruin.",
+  "v3_text": "Attachment grows from what you dwell on; watch it closely.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 18,
+  "best_verse": "2:70",
+  "v2_text": "Let desires pass through you as rivers pass into a full, still sea.",
+  "v3_text": "Let desires come and go; remain full and unmoved.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 19,
+  "best_verse": "3:5",
+  "v2_text": "Remember that even doing nothing is an action with consequences.",
+  "v3_text": "Even doing nothing is an action with consequences.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 20,
+  "best_verse": "3:6",
+  "v2_text": "Do not perform restraint outwardly while feasting on it in your mind.",
+  "v3_text": "Restraint in action means little while the mind still indulges.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 21,
+  "best_verse": "3:12",
+  "v2_text": "Give back to what sustains you; taking without offering is theft.",
+  "v3_text": "Give back to what sustains you; taking without offering is theft.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 22,
+  "best_verse": "3:21",
+  "v2_text": "Set the example you want copied — people follow what you do.",
+  "v3_text": "Set the example; others follow what you do.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 23,
+  "best_verse": "3:27",
+  "v2_text": "Credit the many causes behind your wins, not your effort alone.",
+  "v3_text": "Credit the many causes behind your success, not yourself alone.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 24,
+  "best_verse": "3:35",
+  "v2_text": "Live your own path imperfectly rather than another's perfectly.",
+  "v3_text": "Your own duty, done imperfectly, is better than another's done well.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 25,
+  "best_verse": "3:39",
+  "v2_text": "Treat craving like fire: feeding it more never puts it out.",
+  "v3_text": "Craving is never satisfied by feeding it.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 26,
+  "best_verse": "3:42",
+  "v2_text": "Let your considered values outrank your mood and impulses.",
+  "v3_text": "Let judgment rule impulse, not impulse rule judgment.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 27,
+  "best_verse": "4:34",
+  "v2_text": "Approach those who know with humility, service, and real questions.",
+  "v3_text": "Approach those who know with humility, service, and sincere questions.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 28,
+  "best_verse": "4:36",
+  "v2_text": "Trust that no mistake puts you beyond learning your way back.",
+  "v3_text": "No mistake puts you beyond learning your way back.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 29,
+  "best_verse": "4:42",
+  "v2_text": "When doubt nags, resolve it by learning — then get up and act.",
+  "v3_text": "Cut down doubt with knowledge; then rise and act.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 30,
+  "best_verse": "5:2",
+  "v2_text": "Seek peace through engaged action, not by quitting the world.",
+  "v3_text": "Seek peace through action, not through withdrawal.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 31,
+  "best_verse": "5:10",
+  "v2_text": "Stay in the world without letting it stain you, like a lotus leaf.",
+  "v3_text": "Act fully in the world without being tainted by it.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 32,
+  "best_verse": "5:18",
+  "v2_text": "Meet every person with the same regard, whatever their station.",
+  "v3_text": "Meet every person with the same regard, whatever their station.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 33,
+  "best_verse": "5:23",
+  "v2_text": "Learn to hold the surge of desire or anger without acting on it.",
+  "v3_text": "Learn to withstand the impulse of desire and anger.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 34,
+  "best_verse": "6:5",
+  "v2_text": "Raise yourself by yourself — your own mind is ally or enemy.",
+  "v3_text": "The same self can raise you or lower you.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 35,
+  "best_verse": "6:12",
+  "v2_text": "Give your practice a regular place, seat, and steady posture.",
+  "v3_text": "Give your practice a settled place and a steady posture.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 36,
+  "best_verse": "6:17",
+  "v2_text": "Keep food, work, play, and sleep in moderation — extremes undo you.",
+  "v3_text": "Practice moderation in all things.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 37,
+  "best_verse": "6:26",
+  "v2_text": "Bring the wandering mind back gently, little by little, without despair.",
+  "v3_text": "Return the wandering mind gently, little by little.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 38,
+  "best_verse": "6:32",
+  "v2_text": "Measure another's pain and joy as if it were your own.",
+  "v3_text": "Measure another's pain and joy as if it were your own.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 39,
+  "best_verse": "6:35",
+  "v2_text": "Tame the restless mind with steady practice, not brute force.",
+  "v3_text": "The restless mind is tamed by practice, not by force.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 40,
+  "best_verse": "6:40",
+  "v2_text": "When you fall off the path, resume — nothing you built is voided.",
+  "v3_text": "Return after a lapse; nothing done in good faith is lost.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 41,
+  "best_verse": "7:3",
+  "v2_text": "Dare to be the one in a thousand who sincerely strives.",
+  "v3_text": "Among thousands, few truly strive; be one of them.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 42,
+  "best_verse": "7:11",
+  "v2_text": "Welcome the desires that match your values; refuse the ones that don't.",
+  "v3_text": "Welcome the desires that align with dharma; refuse the others.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 43,
+  "best_verse": "7:16",
+  "v2_text": "Start from your honest motive — every sincere beginning is noble.",
+  "v3_text": "Every sincere reason for beginning is noble; start with yours.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 44,
+  "best_verse": "7:23",
+  "v2_text": "Choose aims that outlast the win; small pursuits pay small returns.",
+  "v3_text": "Small aims bear small fruits; choose aims that endure.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 45,
+  "best_verse": "8:6",
+  "v2_text": "Choose carefully what you dwell on — you become what fills your mind.",
+  "v3_text": "What you constantly think on, you become.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 46,
+  "best_verse": "8:14",
+  "v2_text": "Practice a little every day; constancy makes hard things easy.",
+  "v3_text": "Practice a little every day; constancy makes hard things easy.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 47,
+  "best_verse": "9:26",
+  "v2_text": "Offer what you can — a small gift given with heart is enough.",
+  "v3_text": "What you give matters less than the heart behind it.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 48,
+  "best_verse": "9:27",
+  "v2_text": "Dedicate ordinary acts to something larger than yourself.",
+  "v3_text": "Dedicate ordinary acts to something larger than yourself.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 49,
+  "best_verse": "9:30",
+  "v2_text": "Take a genuine resolution to change seriously — it remakes people.",
+  "v3_text": "Take a sincere resolve to change seriously; it soon remakes a person.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 50,
+  "best_verse": "10:9",
+  "v2_text": "Keep company that sharpens you — growth is easier among the committed.",
+  "v3_text": "Keep company with those who seek what you seek.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 51,
+  "best_verse": "10:41",
+  "v2_text": "See every excellence you meet as a glimpse of something greater.",
+  "v3_text": "See every excellence you meet as a glimpse of something greater.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 52,
+  "best_verse": "11:12",
+  "v2_text": "Let what is vaster than you humble you — awe is a teacher, not a threat.",
+  "v3_text": "Let what is vaster than you humble you.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 53,
+  "best_verse": "11:33",
+  "v2_text": "Play your part fully while knowing larger forces carry the outcome.",
+  "v3_text": "Play your part fully; larger forces carry the outcome.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 54,
+  "best_verse": "11:42",
+  "v2_text": "When you see you have wronged someone, apologize fully and plainly.",
+  "v3_text": "When you see you have wronged someone, apologize fully and plainly.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 55,
+  "best_verse": "12:5",
+  "v2_text": "Anchor your growth in concrete practice, not abstract ideals.",
+  "v3_text": "Hold to concrete practice over abstract ideals.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 56,
+  "best_verse": "12:10",
+  "v2_text": "When the ideal is out of reach, take the nearest doable step.",
+  "v3_text": "When the ideal is out of reach, take the step within reach.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 57,
+  "best_verse": "12:13",
+  "v2_text": "Hold no one in hatred; meet everyone with friendship and compassion.",
+  "v3_text": "Hold no one in hatred; meet everyone with friendship and compassion.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 58,
+  "best_verse": "12:15",
+  "v2_text": "Neither be easily agitated nor be a source of agitation.",
+  "v3_text": "Neither be agitated by the world nor agitate it.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 59,
+  "best_verse": "13:8",
+  "v2_text": "Measure your wisdom in humility, patience, and self-restraint.",
+  "v3_text": "Measure your wisdom in humility, patience, and self-restraint.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 60,
+  "best_verse": "14:11",
+  "v2_text": "Name the state driving you — clarity, restlessness, or dullness.",
+  "v3_text": "Know which state is driving you: clarity, restlessness, or dullness.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 61,
+  "best_verse": "14:17",
+  "v2_text": "Judge an act by the state it leaves you in, not the thrill it promises.",
+  "v3_text": "Judge an act by what it leaves behind, not by what it promises.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 62,
+  "best_verse": "15:3",
+  "v2_text": "Cut an entangling habit at its root — one clean act of letting go.",
+  "v3_text": "Cut entangling habits at the root, not branch by branch.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 63,
+  "best_verse": "16:2",
+  "v2_text": "Practice the quiet virtues: gentleness, honesty, modesty, forgiveness.",
+  "v3_text": "Practice the quiet virtues: gentleness, honesty, modesty, forgiveness.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 64,
+  "best_verse": "16:13",
+  "v2_text": "Catch the 'mine today, more tomorrow' script — it never ends.",
+  "v3_text": "More never satisfies for long; notice the endless wanting.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 65,
+  "best_verse": "16:21",
+  "v2_text": "Guard the three gates of self-ruin: craving, anger, and greed.",
+  "v3_text": "Abandon lust, anger, and greed for liberation.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 66,
+  "best_verse": "17:3",
+  "v2_text": "Choose what you place your faith in — a person becomes their faith.",
+  "v3_text": "You become what you place your faith in; choose it with care.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 67,
+  "best_verse": "17:8",
+  "v2_text": "Eat what builds life and cheerfulness, not what burns or deadens.",
+  "v3_text": "Eat what builds life and cheerfulness, not what burns or deadens.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 68,
+  "best_verse": "17:15",
+  "v2_text": "Before speaking, check: is it true, kind, useful, and calm?",
+  "v3_text": "Speak only what is true, kind, useful, and calm.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 69,
+  "best_verse": "17:20",
+  "v2_text": "Give because it is right — not for return, and never with contempt.",
+  "v3_text": "Give because it is right, not for return, and never with contempt.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 70,
+  "best_verse": "18:9",
+  "v2_text": "Do the needed task whether it is pleasant or not — that is freedom.",
+  "v3_text": "Do what ought to be done, pleasant or not.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 71,
+  "best_verse": "18:25",
+  "v2_text": "Before committing, weigh the consequences, the costs, and your capacity.",
+  "v3_text": "Before committing, weigh consequences, cost, and your capacity.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 72,
+  "best_verse": "18:35",
+  "v2_text": "Do not mistake clinging to fear, grief, or laziness for steadiness.",
+  "v3_text": "Do not mistake clinging to fear, grief, or laziness for steadiness.",
+  "status": "kept"
+ },
+ {
+  "cluster_id": 73,
+  "best_verse": "18:37",
+  "v2_text": "Trust the happiness that costs effort first and sweetens with time.",
+  "v3_text": "The best happiness is poison at first and nectar in the end.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 74,
+  "best_verse": "18:48",
+  "v2_text": "Stay with your calling though it is flawed — every fire has smoke.",
+  "v3_text": "Fulfill your duty despite its imperfections.",
+  "status": "calibrated"
+ },
+ {
+  "cluster_id": 75,
+  "best_verse": "18:63",
+  "v2_text": "Take in wise counsel completely — then decide for yourself.",
+  "v3_text": "Take in wise counsel fully; then decide for yourself.",
+  "status": "rewritten"
+ },
+ {
+  "cluster_id": 76,
+  "best_verse": "18:66",
+  "v2_text": "When you have done all you can, lay the burden down and trust.",
+  "v3_text": "Do what you can; let go of the rest.",
+  "status": "calibrated"
+ }
+]
