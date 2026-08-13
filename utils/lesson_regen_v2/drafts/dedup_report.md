@@ -33,6 +33,14 @@ shared antithesis syntax):
 - 2:56 "Rest yourself on who you are…" / 5:2 "Seek peace through action…" (0.904)
 - 2:47 / 18:66 — pre-accepted from calibration (work-vs-fruits / done-vs-release)
 
+**Read-through merge (94 → 93, Aug 2026).** With the user's pick of V1
+verbatim for 2:60 ("Restrain the senses to maintain mental clarity"), 2:58
+and 2:60 collapsed to the same lens (restrain senses → clarity) — not
+siblings. Merged into one lesson: text = the 2:58 line ("Control your
+senses to gain wisdom and clarity."), span 2:58-61 (2:59 continues the same
+teaching), anchor 2:58, source v1:cluster_46+48; the 2:60-61 "even the
+striving wise" vigilance angle lives in the merged `why`.
+
 **Candidate-queue adoption (all 17 added, 77 → 94).** Embedding pass flagged 8
 pairs >0.90 — all reviewed and accepted as siblings (distinct teachings,
 shared syntax/token shapes): 3:5/17:28, 3:42/14:17, 2:56/5:2, 3:33/5:2,
