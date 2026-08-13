@@ -16,3 +16,19 @@ Deliberately NOT merged (checked, semantically distinct, cosine < 0.90):
 - 2:47-48 results / 18:7-10 unpleasant duties / 9:27-28 dedication — different aspects of karma yoga.
 - 14:16-17 act-aftermath / 17:8-10 food / 18:37-39 happiness time-profile — the three-guna lens at different grains.
 - No multi-chapter verse merges were needed: unlike V1 (19 cross-chapter lessons), each V2 lesson keeps a single-chapter identity with repeated themes differentiated by angle instead.
+
+## v3 revision (Aug 2026)
+
+**Sibling recovery** — the audit's merge conservatism re-examined under the
+rule "same principle through a different lens is a sibling, not a duplicate."
+Four lessons recovered (73 → 77): 3:25 (wholehearted energy for the whole),
+6:19 (sheltered attention, the verse's own flame simile), 12:18-19 (praise
+and blame), 18:26 (the ideal worker's temperament). Re-judged as NOT
+recoverable: 2:48 (evenness — now carried by the 2:50 line), 9:22 (divine
+provision; fails the everyday filter honestly).
+
+**Accepted pairs** (embedding >0.90, kept deliberately — distinct teachings,
+shared antithesis syntax):
+- 3:42 "Let judgment rule impulse…" / 14:17 "Judge an act by what it leaves behind…" (0.907)
+- 2:56 "Rest yourself on who you are…" / 5:2 "Seek peace through action…" (0.904)
+- 2:47 / 18:66 — pre-accepted from calibration (work-vs-fruits / done-vs-release)
