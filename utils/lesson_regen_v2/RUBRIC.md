@@ -30,15 +30,24 @@ never conversational, never clever. Calibrated worked examples live in
   ("in all things", "in the world"); enumerations and scenarios belong in
   `context`/`why`. Universality is a virtue; *vagueness* — a line that fits
   fifty verses equally well — is the sin. Any shape (even "X to gain Y") is
-  fine if the line could only belong to its verse.
+  fine if the line could only belong to its verse. Generalize past the
+  verse's own framing when the teaching isn't bound to it ("any outcome",
+  not "both outcomes" — the verse's win/lose binary is its scene, not its
+  teaching); one covering word beats an enumeration ("what a conflict
+  affects", never "who or what").
 - **Second clauses must be load-bearing**: the reason ("neither lasts"), the
   instruction ("watch it closely"), or the other half of the action ("let go
-  of the rest"). Never ornament, never rhetoric ("even heroes tremble").
-  Explain only when the action doesn't explain itself.
+  of the rest"). Never ornament, never rhetoric ("even heroes tremble") —
+  and never restatement: a clause that says the first clause again in other
+  words ("…nothing stays one form") is ornament too. A short line that ends
+  early beats a balanced line whose second half adds nothing.
 - **Carry the verse's balance and twist.** The Gita teaches in antitheses
   (pleasure/pain, work/fruits, raise/lower); keep both sides. Where the verse
   turns on a paradox, keep the turn. An added word is justified when it
-  counterweights the other half ("act *fully* … untainted").
+  counterweights the other half ("act *fully* … untainted"). But keep the
+  contrast only when the contrast *is* the teaching: a comparison that is
+  scaffolding (the wise vs. the ignorant in 3:25) drops out of the line —
+  "Serve the good of all with full devotion" — and lives in `why`.
 - **No imported imagery.** Even verse-native images (tortoise, lotus, sea)
   stay out of the line unless the image is the only honest way to state the
   teaching; the image lives in `context`/`why`.
@@ -68,7 +77,9 @@ never conversational, never clever. Calibrated worked examples live in
 - **Gentle strength**: the reader ends the line feeling capable — fear
   "arises" rather than "grips"; "release" rather than "surrender".
   Normalize before instructing when the verse meets a hard moment
-  ("Fear is natural; …").
+  ("Fear is natural; …"). A verse's harsh judgment word ("a thief", 3:12)
+  universalizes to the law it enforces ("life sustains those who sustain
+  it") — state the reciprocity, not the accusation.
 - **Exact agency**: place the power where the verse puts it — neither
   inflated ("you alone") nor diluted ("your effort").
 - **Precision words are worth their cost** ("despite *its* imperfections").
