@@ -42,12 +42,29 @@ never conversational, never clever. Calibrated worked examples live in
 - **No imported imagery.** Even verse-native images (tortoise, lotus, sea)
   stay out of the line unless the image is the only honest way to state the
   teaching; the image lives in `context`/`why`.
-- **Vocabulary:** prefer the Gita's own conceptual words when they are
-  universal currency (duty, attachment, moderation, fruits of labor, dharma
-  is acceptable); a warm universal word beats a devotional/technical term
-  (heart > devotion). Heavy words (liberation, surrender) are judged by their
-  meaning *in that verse*, not banned globally. No modern idiom ("ride out",
-  "rough patches"), no clinical words ("monitor", "voided").
+- **Vocabulary — concepts yes, costume no:** the Gita's *concepts* are house
+  vocabulary (duty, attachment, moderation, evenness, fruits of labor), but
+  its *diction* is not ("faintheartedness", unglossed "yoga", devotional
+  register). No term may require tradition-knowledge to carry the line's
+  full meaning. A warm universal word beats a devotional/technical term
+  (heart > devotion; "who you are" > "what you are"). Heavy words
+  (liberation, surrender) are judged by their meaning *in that verse*, not
+  banned globally. No modern idiom ("ride out"), no clinical words
+  ("monitor").
+- **Universalize the action.** State the teaching at the level anyone's life
+  meets it, not the level the scene happened: "seek guidance", not "ask to
+  be taught". The scene lives in `context`; the line must work for a reader
+  who will never open the Gita. Distill, don't quote — verse-exact phrasing
+  survives only when it is already universal English currency (2:47).
+- **Lock-screen positivity.** Lead with the virtue to adopt, not the flaw to
+  shed ("Rise with courage…", never "Cast off faintheartedness…"). Negation
+  only as the trailing contrast clause.
+- **The everyday filter governs the line's framing too.** When a verse's
+  consolation or reasoning is metaphysical, the line universalizes to the
+  observable law (change is the nature of life); the deeper reading lives in
+  `why`.
+- **End on the actionable note** when a line carries both law and
+  instruction: "No sincere effort is ever wasted; begin anyway."
 - **Gentle strength**: the reader ends the line feeling capable — fear
   "arises" rather than "grips"; "release" rather than "surrender".
   Normalize before instructing when the verse meets a hard moment
