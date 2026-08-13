@@ -32,3 +32,11 @@ shared antithesis syntax):
 - 3:42 "Let judgment rule impulse…" / 14:17 "Judge an act by what it leaves behind…" (0.907)
 - 2:56 "Rest yourself on who you are…" / 5:2 "Seek peace through action…" (0.904)
 - 2:47 / 18:66 — pre-accepted from calibration (work-vs-fruits / done-vs-release)
+
+**Candidate-queue adoption (all 17 added, 77 → 94).** Embedding pass flagged 8
+pairs >0.90 — all reviewed and accepted as siblings (distinct teachings,
+shared syntax/token shapes): 3:5/17:28, 3:42/14:17, 2:56/5:2, 3:33/5:2,
+13:8/17:16, 4:11/4:34, 3:33/15:3, 16:2/17:16. Note the deliberate virtue trio:
+16:2 (outward conduct) / 13:8 (wisdom measured as character) / 17:16 (inner
+thought-discipline). 4:34 lesson span trimmed to 4:34-35 so 4:33 anchors the
+understanding-first lesson.
