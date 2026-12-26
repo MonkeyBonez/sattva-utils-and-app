@@ -54,5 +54,11 @@ Thumbs.db
 # Python venv for the MLX LLM experiments (large; recreate from mlx_requirements.txt)
 .venv-mlx/
 
+# Generated standalone lesson-review page (rebuild with build_review.py)
+utils/lesson_regen_v2/drafts/lesson_review.html
+utils/lesson_regen_v2/drafts/v4/lesson_review_v4.html
 
+utils/lesson_regen_v2/drafts/v4/trial/review.html
 
+# Local MCP server (separate git repo)
+copilot-mcp/

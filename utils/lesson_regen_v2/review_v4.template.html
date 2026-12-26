@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sattva | V4 lesson review</title>
+  <style>
+    :root { color-scheme: light; --paper: #f7f5ef; --ink: #263d35; --muted: #64746c; --line: #dedfd4; --green: #355d48; --gold: #a56d29; --new: #3d5a80; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.6 system-ui, sans-serif; }
+    button, input, select, textarea { font: inherit; }
+    button, .upload { cursor: pointer; border: 1px solid var(--line); background: white; border-radius: 8px; padding: 8px 14px; color: var(--ink); }
+    button:hover, .upload:hover { background: #eaf0e8; }
+    button:disabled { opacity: .45; cursor: default; }
+    button.primary { background: var(--green); color: white; border-color: var(--green); }
+    button.small { padding: 4px 10px; font-size: 13px; }
+    :focus-visible { outline: 3px solid #b58548; outline-offset: 3px; }
+    header { padding: 22px 4vw 16px; border-bottom: 1px solid var(--line); background: #fffdf8; }
+    .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: .16em; color: var(--muted); font-weight: 700; }
+    h1 { margin: 2px 0; font: 28px/1.25 Georgia, serif; }
+    h2 { font: 24px/1.35 Georgia, serif; margin: 4px 0; }
+    p { margin: 6px 0; }
+    .muted, small { color: var(--muted); }
+    .toolbar { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; align-items: center; }
+    .toolbar input[type=search] { flex: 1; min-width: 180px; }
+    input, select { background: white; border: 1px solid var(--line); border-radius: 7px; padding: 8px 11px; color: var(--ink); }
+    .layout { display: grid; grid-template-columns: 300px minmax(0, 920px); max-width: 1280px; margin: auto; }
+    aside { padding: 18px 14px; border-right: 1px solid var(--line); height: calc(100vh - 200px); overflow-y: auto; position: sticky; top: 0; }
+    .lesson-link { display: block; width: 100%; text-align: left; margin-bottom: 6px; padding: 9px 10px; background: transparent; border-color: transparent; }
+    .lesson-link.active { background: #e5ecdf; border-color: #bfccba; }
+    .lesson-link span { display: block; }
+    .lesson-link .meta { font-size: 12px; color: var(--muted); }
+    .lesson-link .snippet { font-size: 13px; line-height: 1.4; margin-top: 2px; }
+    main { padding: 26px 34px 70px; min-width: 0; }
+    .badge { display: inline-block; font-size: 12px; border-radius: 20px; background: #eae9e2; padding: 3px 11px; margin-left: 6px; }
+    .badge.kind-new { background: #dfe7f1; color: var(--new); }
+    .badge.approved { background: #e5ecdf; }
+    .badge.flagged { background: #f7e6c6; color: #825416; }
+    .badge.rejected { background: #f1dede; color: #8a3b3b; }
+    .card { background: #fffdf8; border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px; margin-top: 16px; }
+    .option { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-top: 10px; background: white; }
+    .option.picked { border-color: var(--green); box-shadow: 0 0 0 2px #cfdccb; }
+    .option .line { font: 20px/1.5 Georgia, serif; margin: 4px 0; }
+    .option .sub { font-size: 13px; color: var(--muted); }
+    label.field { display: block; font-size: 12px; font-weight: 700; letter-spacing: .04em; margin: 18px 0 6px; }
+    textarea { display: block; width: 100%; resize: vertical; border: 1px solid var(--line); border-radius: 8px; background: white; color: var(--ink); padding: 12px; line-height: 1.55; min-height: 80px; }
+    #chosen { font: 22px/1.5 Georgia, serif; min-height: 90px; }
+    .hint { font-size: 12px; margin-top: 4px; color: var(--muted); }
+    .warning { color: #935719; }
+    .verse { margin: 10px 0; font: 16px/1.7 Georgia, serif; }
+    .verse strong { font: 12px system-ui, sans-serif; color: var(--muted); margin-right: 8px; }
+    .overlap { font-size: 13px; margin: 4px 0; }
+    .badge.group { background: #ece3f3; color: #5b3d78; }
+    .group-card { border-color: #d5c6e3; background: #fbf8fd; }
+    .member { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; border-top: 1px solid #ebe3f1; padding: 10px 0; }
+    .member .line { font: 17px/1.45 Georgia, serif; }
+    .member.self .line { font-weight: 600; }
+    #notice { margin: 12px 4vw 0; padding: 10px 14px; background: #fff1d7; border: 1px solid #e6ca94; border-radius: 8px; }
+    progress { width: 160px; height: 7px; accent-color: var(--green); }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .nav { margin-top: 20px; }
+    [hidden] { display: none !important; }
+    @media (max-width: 780px) {
+      .layout { grid-template-columns: 1fr; }
+      aside { position: static; height: 200px; border-right: none; border-bottom: 1px solid var(--line); }
+      main { padding: 20px 16px 50px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="row">
+      <div><div class="eyebrow">Sattva / V4 blind rewrite</div><h1>Read the verses. Pick the truest line.</h1>
+        <p class="muted">Rewrites: current line vs a line written blind from the verses. New: teachings the blind read found. ⧉ Overlap groups: items teaching the same thing; review them together. <span id="group-count"></span></p></div>
+      <div><div id="progress-label"></div><progress id="progress" value="0" max="1"></progress><div id="save-status" class="hint" role="status"></div></div>
+    </div>
+    <div class="toolbar">
+      <input id="search" type="search" aria-label="Search" placeholder="Search a line or verse, e.g. 6:5">
+      <select id="kind" aria-label="Filter type"><option value="">Rewrites + new</option><option value="rewrite">Rewrites only</option><option value="new">New candidates only</option><option value="new-uncovered">New: verses no lesson covers</option><option value="new-overlap">New: overlaps a current lesson</option><option value="grouped">In an overlap group</option></select>
+      <select id="sort" aria-label="Order"><option value="verse">Verse order</option><option value="group">Overlap groups together</option></select>
+      <select id="chapter" aria-label="Filter chapter"><option value="">All chapters</option></select>
+      <select id="status" aria-label="Filter status"><option value="">Any status</option><option value="pending">Needs review</option><option value="approved">Approved</option><option value="flagged">Flagged</option><option value="rejected">Rejected / dropped</option></select>
+      <button id="export-backup">Export review backup</button>
+      <label class="upload" for="import-backup">Restore backup</label><input id="import-backup" type="file" accept=".json,application/json" hidden>
+    </div>
+  </header>
+  <div id="notice" role="alert" hidden></div>
+  <div class="layout">
+    <aside aria-label="Items"><div id="list"></div></aside>
+    <main>
+      <p id="empty" hidden>Nothing matches these filters.</p>
+      <div id="editor">
+        <div class="row"><div><div class="eyebrow" id="position"></div><h2 id="reference"></h2></div><div><span class="badge" id="kind-badge"></span><span class="badge group" id="group-badge" hidden></span><span class="badge" id="status-badge"></span></div></div>
+        <div class="card">
+          <div class="eyebrow">The verses</div>
+          <div id="verses"></div>
+        </div>
+        <div class="card group-card" id="group-card" hidden></div>
+        <div class="card">
+          <div class="eyebrow">Options</div>
+          <div id="options"></div>
+          <div id="overlaps"></div>
+          <label class="field" for="chosen">YOUR LINE</label>
+          <textarea id="chosen" spellcheck="true"></textarea>
+          <div id="chosen-hint" class="hint" aria-live="polite"></div>
+          <label class="field" for="notes">NOTES</label>
+          <textarea id="notes" placeholder="What feels off? An alternative to try?"></textarea>
+        </div>
+        <div class="row nav">
+          <div class="actions"><button id="previous">Previous</button><button id="next">Next</button></div>
+          <div class="actions"><button id="flag">Flag</button><button id="reject">Reject</button><button class="primary" id="approve">Approve &amp; next</button></div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script id="review-data" type="application/json">__REVIEW_DATA__</script>
+  <script>
+    'use strict';
+    const data = JSON.parse(document.getElementById('review-data').textContent);
+    const items = data.items;
+    const key = `sattva-v4-review-${data.version}`;
+    const statuses = ['pending', 'approved', 'flagged', 'rejected'];
+    const el = (id) => document.getElementById(id);
+    const make = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text !== undefined) n.textContent = text; return n; };
+    let records = items.map(item => ({ id: item.id, chosen: item.blind ? item.blind.line : (item.current || ''), status: 'pending', notes: '' }));
+    let selected = 0;
+    let storageOk = true;
+    function notice(message) { el('notice').textContent = message; el('notice').hidden = false; }
+    function validate(value) {
+      if (!value || value.version !== data.version || !Array.isArray(value.records) || value.records.length !== items.length)
+        throw new Error('This backup does not match this version of the review page.');
+      value.records.forEach((r, i) => {
+        if (!r || r.id !== items[i].id || !statuses.includes(r.status) || typeof r.chosen !== 'string' || typeof r.notes !== 'string')
+          throw new Error(`Invalid record at item ${i + 1}. Nothing was imported.`);
+      });
+      if (!Number.isInteger(value.selected) || value.selected < 0 || value.selected >= items.length) throw new Error('Invalid saved position.');
+      return value;
+    }
+    try {
+      const saved = localStorage.getItem(key);
+      if (saved) { const b = validate(JSON.parse(saved)); records = b.records; selected = b.selected; }
+    } catch (error) {
+      storageOk = false;
+      notice(`Could not restore browser storage: ${error.message} Export a backup before closing; the saved data was not overwritten.`);
+    }
+    const backup = () => ({ version: data.version, selected, records });
+    function save() {
+      if (!storageOk) { el('save-status').textContent = 'Browser save unavailable - export a backup'; return; }
+      try { localStorage.setItem(key, JSON.stringify(backup())); el('save-status').textContent = 'Saved on this browser'; }
+      catch (error) { storageOk = false; el('save-status').textContent = 'Not saved - export a backup'; notice(`Browser save failed: ${error.message}`); }
+    }
+    const chapterOf = (item) => item.best_verse.split(':')[0];
+    [...new Set(items.map(chapterOf))].forEach(c => { const o = make('option', '', `Chapter ${c}`); o.value = c; el('chapter').append(o); });
+    function kindMatches(item) {
+      const k = el('kind').value;
+      if (!k) return true;
+      if (k === 'new-uncovered') return item.kind === 'new' && item.overlaps.length === 0;
+      if (k === 'new-overlap') return item.kind === 'new' && item.overlaps.length > 0;
+      if (k === 'grouped') return Boolean(item.group);
+      return item.kind === k;
+    }
+    const groups = new Map((data.groups || []).map(g => [g.gid, g]));
+    const indexOf = new Map(items.map((item, i) => [item.id, i]));
+    const verseOrder = items.map((_, i) => i);
+    const groupOrder = [
+      ...(data.groups || []).flatMap(g => g.members.map(m => indexOf.get(m))),
+      ...verseOrder.filter(i => !items[i].group),
+    ];
+    function visible() {
+      const q = el('search').value.trim().toLowerCase();
+      const order = el('sort').value === 'group' ? groupOrder : verseOrder;
+      return order.flatMap(i => {
+        const item = items[i];
+        const r = records[i];
+        const g = item.group ? groups.get(item.group) : null;
+        const hay = [r.chosen, r.notes, item.current || '', item.blind ? item.blind.line : '', item.best_verse, ...item.verses, g ? `${g.gid} ${g.label}` : ''].join(' ').toLowerCase();
+        return (!q || hay.includes(q)) && kindMatches(item) &&
+          (!el('chapter').value || chapterOf(item) === el('chapter').value) &&
+          (!el('status').value || r.status === el('status').value) ? [i] : [];
+      });
+    }
+    const statusLabel = (item, s) => s === 'approved' ? (item.kind === 'new' ? 'Accepted' : 'Approved') :
+      s === 'rejected' ? (item.kind === 'new' ? 'Rejected' : 'Dropped') : s === 'flagged' ? 'Flagged' : 'Needs review';
+    function renderList() {
+      const decided = records.filter(r => r.status === 'approved' || r.status === 'rejected').length;
+      el('progress-label').textContent = `${decided} of ${records.length} decided`;
+      el('progress').max = records.length; el('progress').value = decided;
+      el('list').replaceChildren();
+      visible().forEach(i => {
+        const item = items[i];
+        const b = make('button', `lesson-link${selected === i ? ' active' : ''}`);
+        b.setAttribute('aria-current', selected === i ? 'true' : 'false');
+        b.append(make('span', 'meta', `${item.verses.join(', ')} · ${item.kind === 'new' ? 'NEW' : 'rewrite'}${item.group ? ` · ⧉ ${item.group}` : ''} · ${statusLabel(item, records[i].status)}`),
+                 make('span', 'snippet', records[i].chosen));
+        b.onclick = () => select(i);
+        el('list').append(b);
+      });
+    }
+    function option(label, line, sub, onUse) {
+      const box = make('div', 'option');
+      const head = make('div', 'row');
+      head.append(make('div', 'eyebrow', label));
+      const use = make('button', 'small', 'Use this');
+      use.onclick = onUse; head.append(use);
+      box.append(head, make('p', 'line', line));
+      if (sub) sub.forEach(s => box.append(make('p', 'sub', s)));
+      box.dataset.line = line;
+      return box;
+    }
+    function markPicked() {
+      document.querySelectorAll('#options .option').forEach(o => o.classList.toggle('picked', o.dataset.line === records[selected].chosen));
+    }
+    function setChosen(line) {
+      records[selected].chosen = line; el('chosen').value = line;
+      if (records[selected].status === 'approved') records[selected].status = 'pending';
+      afterEdit();
+    }
+    function hints() {
+      const r = records[selected], item = items[selected];
+      const n = Array.from(r.chosen).length;
+      const bad = n < data.min_chars || n > data.max_chars || /[\r\n]/.test(r.chosen);
+      el('chosen-hint').textContent = `${n} characters / ${data.min_chars}-${data.max_chars}${bad ? ' - outside the length limit' : ''}`;
+      el('chosen-hint').classList.toggle('warning', bad);
+      el('status-badge').textContent = statusLabel(item, r.status);
+      el('status-badge').className = `badge ${r.status}`;
+      el('approve').textContent = item.kind === 'new' ? 'Accept & next' : 'Approve & next';
+      el('reject').textContent = item.kind === 'new' ? 'Reject' : 'Drop lesson';
+      el('approve').disabled = !r.chosen.trim() || /[\r\n]/.test(r.chosen);
+      const vis = visible(), pos = vis.indexOf(selected);
+      el('previous').disabled = pos <= 0;
+      el('next').disabled = pos < 0 || pos === vis.length - 1;
+    }
+    function renderEditor() {
+      const item = items[selected], r = records[selected];
+      el('position').textContent = `Item ${selected + 1} of ${items.length}`;
+      el('reference').textContent = `Bhagavad Gita ${item.verses.join(', ')}`;
+      el('kind-badge').textContent = item.kind === 'new' ? 'New candidate' : `Rewrite of current #${item.cluster_id}`;
+      el('kind-badge').className = `badge kind-${item.kind}`;
+      el('verses').replaceChildren(...item.verse_text.map(([ref, text]) => {
+        const p = make('p', 'verse'); p.append(make('strong', '', ref), document.createTextNode(text)); return p;
+      }));
+      const opts = [];
+      if (item.kind === 'rewrite') opts.push(option('Current line', item.current, null, () => setChosen(item.current)));
+      if (item.blind) {
+        const sub = [];
+        if (item.blind.note) sub.push(`Everyday angle: ${item.blind.note}`);
+        if (item.blind.line_original) sub.push(`Before length trim: ${item.blind.line_original}`);
+        if (item.kind === 'rewrite' && item.blind.verses.join(',') !== item.verses.join(',')) sub.push(`Blind reader drew this from ${item.blind.verses.join(', ')}`);
+        opts.push(option('Blind line (written from the verses only)', item.blind.line, sub, () => setChosen(item.blind.line)));
+      }
+      (item.also || []).forEach(a => opts.push(option(`Another blind line overlapping (${a.verses.join(', ')})`, a.line, null, () => setChosen(a.line))));
+      el('options').replaceChildren(...opts);
+      const ov = [];
+      if (item.kind === 'new') {
+        if (item.overlaps.length) {
+          ov.push(make('label', 'field', 'OVERLAPS CURRENT LESSONS (same verses)'));
+          item.overlaps.forEach(o => ov.push(make('p', 'overlap', `#${o.cluster_id} (${o.verses.join(', ')}): ${o.text}`)));
+        } else ov.push(make('p', 'hint', 'No current lesson covers these verses.'));
+      }
+      el('overlaps').replaceChildren(...ov);
+      renderGroup(item);
+      el('chosen').value = r.chosen; el('notes').value = r.notes;
+      markPicked(); hints();
+    }
+    function renderGroup(item) {
+      const card = el('group-card'), g = item.group ? groups.get(item.group) : null;
+      el('group-badge').hidden = !g; card.hidden = !g;
+      if (!g) { card.replaceChildren(); return; }
+      el('group-badge').textContent = `⧉ ${g.gid} · ${g.strength}`;
+      const head = make('div', 'row');
+      head.append(make('div', 'eyebrow', `Overlap group ${g.gid} · ${g.strength === 'duplicate' ? 'likely duplicates: keep one' : 'close: keep one or differentiate'}`));
+      const parts = [head, make('h3', '', g.label)];
+      if (g.note) parts.push(make('p', 'hint', g.note));
+      g.members.forEach(id => {
+        const i = indexOf.get(id), m = items[i], self = i === selected;
+        const row = make('div', `member${self ? ' self' : ''}`);
+        const text = make('div');
+        text.append(make('div', 'meta hint', `${m.verses.join(', ')} · ${m.kind === 'new' ? 'NEW' : `rewrite of #${m.cluster_id}`} · ${statusLabel(m, records[i].status)}${self ? ' · (this item)' : ''}`),
+                    make('div', 'line', records[i].chosen));
+        if (m.kind === 'rewrite' && m.current !== records[i].chosen) text.append(make('div', 'hint', `Current: ${m.current}`));
+        row.append(text);
+        if (!self) { const open = make('button', 'small', 'Open'); open.onclick = () => select(i); row.append(open); }
+        parts.push(row);
+      });
+      card.replaceChildren(...parts);
+    }
+    function afterEdit() { markPicked(); hints(); renderList(); renderGroup(items[selected]); save(); }
+    function select(i) { selected = i; renderList(); renderEditor(); save(); }
+    function applyFilters() {
+      const vis = visible();
+      el('empty').hidden = vis.length !== 0; el('editor').hidden = vis.length === 0;
+      if (vis.length && !vis.includes(selected)) selected = vis[0];
+      renderList(); if (vis.length) renderEditor(); save();
+    }
+    function move(offset) { const vis = visible(), p = vis.indexOf(selected); if (p + offset >= 0 && p + offset < vis.length) select(vis[p + offset]); }
+    function decide(status) {
+      const before = visible(), p = before.indexOf(selected);
+      records[selected].status = status;
+      const next = before.slice(p + 1).find(i => records[i].status === 'pending' || records[i].status === 'flagged');
+      if (next !== undefined) selected = next;
+      applyFilters();
+    }
+    el('chosen').addEventListener('input', () => {
+      records[selected].chosen = el('chosen').value;
+      if (records[selected].status === 'approved') records[selected].status = 'pending';
+      afterEdit();
+    });
+    el('notes').addEventListener('input', () => { records[selected].notes = el('notes').value; save(); });
+    ['search', 'kind', 'sort', 'chapter', 'status'].forEach(id => el(id).addEventListener(id === 'search' ? 'input' : 'change', applyFilters));
+    el('previous').onclick = () => move(-1);
+    el('next').onclick = () => move(1);
+    el('approve').onclick = () => decide('approved');
+    el('flag').onclick = () => decide('flagged');
+    el('reject').onclick = () => decide('rejected');
+    el('export-backup').onclick = () => {
+      const url = URL.createObjectURL(new Blob([JSON.stringify(backup(), null, 2) + '\n'], { type: 'application/json' }));
+      const a = document.createElement('a'); a.href = url; a.download = 'sattva-v4-review-backup.json';
+      document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    };
+    el('import-backup').onchange = async (event) => {
+      const file = event.target.files[0]; if (!file) return;
+      try {
+        const imported = validate(JSON.parse(await file.text()));
+        if (!window.confirm('Replace this browser review with the backup?')) return;
+        records = imported.records; selected = imported.selected; storageOk = true;
+        ['search', 'kind', 'chapter', 'status'].forEach(id => { el(id).value = ''; });
+        applyFilters(); notice('Review backup restored.');
+      } catch (error) { notice(`Could not restore backup: ${error.message}`); }
+      finally { event.target.value = ''; }
+    };
+    el('group-count').textContent = groups.size ? `${groups.size} groups.` : '';
+    if (!groups.size) el('sort').disabled = true;
+    if (!storageOk) save();
+    renderList(); renderEditor(); if (storageOk) save();
+  </script>
+</body>
+</html>

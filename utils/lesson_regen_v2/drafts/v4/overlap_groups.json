@@ -1,0 +1,564 @@
+[
+  {
+    "label": "Weigh what's at stake before committing",
+    "strength": "close",
+    "note": "c000 frames it around a conflict, c083 around cost and who could be hurt; c083's current line is the most practical.",
+    "members": [
+      "c000",
+      "c083"
+    ]
+  },
+  {
+    "label": "Don't win by hurting the people you love",
+    "strength": "close",
+    "note": "b004 and b011 are near-identical (b011 reads strongest); b005 adds 'even when family wronged you'.",
+    "members": [
+      "b004",
+      "b005",
+      "b011"
+    ]
+  },
+  {
+    "label": "Admit you're torn and ask for help",
+    "strength": "close",
+    "note": "c002 asks a trusted person, b046 asks for one clear next step amid conflicting advice, b165 is about being overwhelmed; c002's blind line reads strongest.",
+    "members": [
+      "c002",
+      "b046",
+      "b165"
+    ]
+  },
+  {
+    "label": "Grief disguises itself as good reasoning",
+    "strength": "close",
+    "note": "b009 (quitting feels clean), b014 (arguments are grief in disguise), b249 (low mood makes wrong look right); b014 reads strongest.",
+    "members": [
+      "b009",
+      "b014",
+      "b249"
+    ]
+  },
+  {
+    "label": "Accept change and death as part of life",
+    "strength": "close",
+    "note": "b015 frames change as passage, c004 consoles that the essence survives, c005 says don't fight the unavoidable; c005's blind line is the clearest.",
+    "members": [
+      "b015",
+      "c004",
+      "c005"
+    ]
+  },
+  {
+    "label": "Pleasure and pain both pass; ride them out",
+    "strength": "close",
+    "note": "c003 is pleasure/pain only, b152 adds praise/blame with a weather image; c003's blind line is tightest.",
+    "members": [
+      "c003",
+      "b152"
+    ]
+  },
+  {
+    "label": "Put your weight on what lasts, not passing highs",
+    "strength": "close",
+    "note": "b017 and c049 contrast passing vs lasting, b104 and b134 warn against building happiness on fleeting pleasures/milestones; b134 reads freshest.",
+    "members": [
+      "b017",
+      "b104",
+      "c049",
+      "b134"
+    ]
+  },
+  {
+    "label": "Living wisdom beats studying it",
+    "strength": "close",
+    "note": "c045 and b190 are near-duplicates; b020 and c052 add humility and testing it yourself; b190 reads strongest.",
+    "members": [
+      "b020",
+      "c045",
+      "c052",
+      "b190"
+    ]
+  },
+  {
+    "label": "Stay even through success and failure",
+    "strength": "duplicate",
+    "note": "c006 frames it as making peace before you begin, c084 adds enthusiasm and grit; b078 reads strongest.",
+    "members": [
+      "c006",
+      "b031",
+      "b078",
+      "c084"
+    ]
+  },
+  {
+    "label": "Sincere effort is never wasted",
+    "strength": "duplicate",
+    "note": "c007 and c044 say the same thing; b121 adds that practice carries you when you return; c007's current line reads strongest.",
+    "members": [
+      "c007",
+      "c044",
+      "b121"
+    ]
+  },
+  {
+    "label": "A steady mind stops chasing the next want",
+    "strength": "close",
+    "note": "b027/c040 tie steadiness to not chasing wants, b028 and b034 add 'steadier you underneath'/'content within'; c040's flame image reads strongest.",
+    "members": [
+      "b027",
+      "b028",
+      "b034",
+      "c040"
+    ]
+  },
+  {
+    "label": "Grasp the heart, then live by it",
+    "strength": "close",
+    "note": "b029 says fewer rules, b161 says stop collecting details; b161 reads stronger.",
+    "members": [
+      "b029",
+      "b161"
+    ]
+  },
+  {
+    "label": "Your job is the work, not the results",
+    "strength": "duplicate",
+    "note": "All say do the work and release the outcome; b077 adds contentment, b234 adds clear intention; c009's current line is the classic and strongest.",
+    "members": [
+      "c009",
+      "b055",
+      "b077",
+      "b234"
+    ]
+  },
+  {
+    "label": "Good and bad news shouldn't move you",
+    "strength": "duplicate",
+    "note": "b102 and b183 are near-identical; c011 adds resting on who you are; b102 reads strongest.",
+    "members": [
+      "c011",
+      "b102",
+      "b183"
+    ]
+  },
+  {
+    "label": "Guard what you let in through your senses",
+    "strength": "close",
+    "note": "c012 is withdrawal of attention (tortoise), b080 calls it a discipline, b068 applies it to cravings; c012's blind line reads strongest.",
+    "members": [
+      "c012",
+      "b068",
+      "b080"
+    ]
+  },
+  {
+    "label": "Letting go doesn't mean leaving the world",
+    "strength": "close",
+    "note": "b040 and b092 define non-attachment as non-grasping rather than withdrawal, c033 and b137 stress peace while fully engaged; b092 reads strongest.",
+    "members": [
+      "b040",
+      "c033",
+      "b092",
+      "b137"
+    ]
+  },
+  {
+    "label": "Let desire and anger pass without obeying",
+    "strength": "close",
+    "note": "c016 uses the ocean image, b185 weather, c036 calls riding it out happiness; c016's ocean line reads strongest.",
+    "members": [
+      "c016",
+      "c036",
+      "b185"
+    ]
+  },
+  {
+    "label": "Action is unavoidable; not acting is a choice",
+    "strength": "close",
+    "note": "c017 and b076 are near-duplicates; b240 adds releasing the outcome; c017's current line reads strongest.",
+    "members": [
+      "c017",
+      "b076",
+      "b240"
+    ]
+  },
+  {
+    "label": "Start the work instead of waiting",
+    "strength": "close",
+    "note": "b049 stresses your own work, b074 results needing action; b074 reads punchier.",
+    "members": [
+      "b049",
+      "b074"
+    ]
+  },
+  {
+    "label": "Work as an offering to something bigger",
+    "strength": "duplicate",
+    "note": "b079 and c054 both say offering lifts the weight; b050 and b174 say work for something bigger; c054's blind line reads strongest.",
+    "members": [
+      "b050",
+      "b079",
+      "c054",
+      "b174"
+    ]
+  },
+  {
+    "label": "Give back before you take",
+    "strength": "close",
+    "note": "c019 and b083 are near-identical (share/give first); b053 grounds it in debt to others' effort; c019's current line reads strongest.",
+    "members": [
+      "c019",
+      "b053",
+      "b083"
+    ]
+  },
+  {
+    "label": "Contentment comes from within",
+    "strength": "close",
+    "note": "b103 says happiness is inside, b116 that inner contentment withstands sorrow, b054 that it ends the need to prove yourself; b103 reads strongest.",
+    "members": [
+      "b054",
+      "b103",
+      "b116"
+    ]
+  },
+  {
+    "label": "Lead by example",
+    "strength": "duplicate",
+    "note": "c020 and b056 both say people copy what you do; b056 reads strongest.",
+    "members": [
+      "b056",
+      "c020"
+    ]
+  },
+  {
+    "label": "Serve everyone's good, not just your own",
+    "strength": "close",
+    "note": "c021 is energetic service, b106 steady care, b175 pairs it with self-restraint; b106 reads clearest.",
+    "members": [
+      "c021",
+      "b106",
+      "b175"
+    ]
+  },
+  {
+    "label": "Many causes behind any outcome; don't claim it all",
+    "strength": "duplicate",
+    "note": "c023 is about success, b241 covers credit and blame; b241 reads strongest.",
+    "members": [
+      "c023",
+      "b241"
+    ]
+  },
+  {
+    "label": "Don't let impulses make your choices",
+    "strength": "close",
+    "note": "b064 is likes/dislikes, c027 judgment over impulse, c074 anchoring in tested wisdom; c027's current line reads strongest.",
+    "members": [
+      "b064",
+      "c027",
+      "c074"
+    ]
+  },
+  {
+    "label": "Your own path, imperfectly, beats another's",
+    "strength": "duplicate",
+    "note": "c025 and b256 are near-identical; c089 adds 'all work has flaws, as fire has smoke'; c025's blind line reads strongest.",
+    "members": [
+      "c025",
+      "b256",
+      "c089"
+    ]
+  },
+  {
+    "label": "Share what you've learned with those who want it",
+    "strength": "close",
+    "note": "b070 (people you trust), b150 (out of care), b265 (someone eager); b265 reads strongest.",
+    "members": [
+      "b070",
+      "b150",
+      "b265"
+    ]
+  },
+  {
+    "label": "Drop clinging, anger, greed and pride",
+    "strength": "close",
+    "note": "b072 (clinging, fear, anger), b208 (pride, clinging), c073 and b259 (anger, greed) are list variants; b259 reads strongest.",
+    "members": [
+      "b072",
+      "b208",
+      "c073",
+      "b259"
+    ]
+  },
+  {
+    "label": "Respect the many roads others take",
+    "strength": "close",
+    "note": "c028 and c067 are near-duplicates; b143 adds meeting different seekers kindly; c067's blind line reads strongest.",
+    "members": [
+      "c028",
+      "b143",
+      "c067"
+    ]
+  },
+  {
+    "label": "Letting go of results isn't quitting",
+    "strength": "duplicate",
+    "note": "All say drop the attachment, not the work; b237 targets avoiding hard duties; c081's current line reads strongest.",
+    "members": [
+      "b075",
+      "b109",
+      "c081",
+      "b237"
+    ]
+  },
+  {
+    "label": "See yourself in others",
+    "strength": "duplicate",
+    "note": "b086 ties it to understanding, b095 to staying unstained; b086 reads cleaner.",
+    "members": [
+      "b086",
+      "b095"
+    ]
+  },
+  {
+    "label": "Never too far gone to turn back",
+    "strength": "duplicate",
+    "note": "c031 and c055 both say past wrongs don't bar a better life; c055's blind line reads strongest.",
+    "members": [
+      "c031",
+      "c055"
+    ]
+  },
+  {
+    "label": "Doubt cleared, get up and act",
+    "strength": "close",
+    "note": "c032 cuts doubt, b089 says endless doubt robs happiness, b266 says stop deliberating once settled; c032's blind line reads strongest.",
+    "members": [
+      "c032",
+      "b089",
+      "b266"
+    ]
+  },
+  {
+    "label": "Step back and watch your reactions",
+    "strength": "duplicate",
+    "note": "b096 and b193 both point to the observer behind reactions; b193 reads strongest.",
+    "members": [
+      "b096",
+      "b193"
+    ]
+  },
+  {
+    "label": "Peace comes from releasing the outcome",
+    "strength": "duplicate",
+    "note": "b099 contrasts caring for work vs result, b178 says the peace is immediate; b178 reads strongest.",
+    "members": [
+      "b099",
+      "b178"
+    ]
+  },
+  {
+    "label": "Equal regard for everyone",
+    "strength": "duplicate",
+    "note": "c035 and b156 both say see the same worth in everyone; b112 and b147 add even-handedness and no favorites; c035's blind line reads strongest.",
+    "members": [
+      "c035",
+      "b112",
+      "b147",
+      "b156"
+    ]
+  },
+  {
+    "label": "Shut out the noise to gather your mind",
+    "strength": "close",
+    "note": "b107 is for overwhelm (watch the breath), b132 before focusing; b107 reads more usable.",
+    "members": [
+      "b107",
+      "b132"
+    ]
+  },
+  {
+    "label": "Steady under praise and criticism",
+    "strength": "duplicate",
+    "note": "b111, c065 and b206 all say stay the same under praise or blame; c065 adds friends/rivals; b111 reads strongest.",
+    "members": [
+      "b111",
+      "c065",
+      "b206"
+    ]
+  },
+  {
+    "label": "Make regular quiet time",
+    "strength": "close",
+    "note": "c038 is a daily sitting practice, b189 time alone to hear yourself; b189 reads warmer.",
+    "members": [
+      "c038",
+      "b189"
+    ]
+  },
+  {
+    "label": "Gently bring the wandering mind back",
+    "strength": "close",
+    "note": "c041 and b131 are near-duplicates; c043 stresses practice over force; c041's blind line reads strongest.",
+    "members": [
+      "c041",
+      "c043",
+      "b131"
+    ]
+  },
+  {
+    "label": "Treat others' joy and pain as your own",
+    "strength": "close",
+    "note": "c042 is empathy, b195 and b219 say harming or scorning others harms the same life in you; b195 reads strongest.",
+    "members": [
+      "c042",
+      "b195",
+      "b219"
+    ]
+  },
+  {
+    "label": "Notice goodness in ordinary things",
+    "strength": "close",
+    "note": "b124 is a concrete image (taste of water), b138 a general caution; b124 reads stronger.",
+    "members": [
+      "b124",
+      "b138"
+    ]
+  },
+  {
+    "label": "Moods aren't who you are",
+    "strength": "duplicate",
+    "note": "b126 and b201 are near-identical; b204 adds stepping outside the mood; b201 reads strongest.",
+    "members": [
+      "b126",
+      "b201",
+      "b204"
+    ]
+  },
+  {
+    "label": "You become what you dwell on and devote yourself to",
+    "strength": "close",
+    "note": "c050/b192 are about what you dwell on or cling to, c075/b144 about devotion or faith (c075 and b144 near-duplicate); c050's blind line reads strongest.",
+    "members": [
+      "c050",
+      "b144",
+      "b192",
+      "c075"
+    ]
+  },
+  {
+    "label": "Do good for its own sake, not for reward",
+    "strength": "close",
+    "note": "c079 and b226 are near-duplicates; b141 warns that reward-driven goodness keeps needing more; b226 reads strongest.",
+    "members": [
+      "b141",
+      "b226",
+      "c079"
+    ]
+  },
+  {
+    "label": "Give your whole heart to what matters most",
+    "strength": "duplicate",
+    "note": "b142 says what you need arrives, b211 says the rest falls into place; b211 reads strongest.",
+    "members": [
+      "b142",
+      "b211"
+    ]
+  },
+  {
+    "label": "The heart behind the gift is what counts",
+    "strength": "close",
+    "note": "c053 (a flower given with love), c080 (sincerity), b233 (condescension wounds); c053's blind line reads strongest.",
+    "members": [
+      "c053",
+      "b233",
+      "c080"
+    ]
+  },
+  {
+    "label": "Let something vast humble you",
+    "strength": "duplicate",
+    "note": "c058 and b164 say the same; c058's blind line reads strongest.",
+    "members": [
+      "c058",
+      "b164"
+    ]
+  },
+  {
+    "label": "Apologize plainly when you've wronged someone",
+    "strength": "close",
+    "note": "c060 is noticing and saying sorry, b170 adds forgiving lovingly; c060's current line reads strongest.",
+    "members": [
+      "c060",
+      "b170"
+    ]
+  },
+  {
+    "label": "Take the small step within reach",
+    "strength": "close",
+    "note": "c062 is about an out-of-reach ideal, b247 about procrastination and gloom; c062's blind line reads strongest.",
+    "members": [
+      "c062",
+      "b247"
+    ]
+  },
+  {
+    "label": "Gentleness, harmlessness and forgiveness",
+    "strength": "close",
+    "note": "Overlapping virtue lists: c063 (hate no one), c066 (humility, no harm), c071 (gentle, forgiving), b227 (straightforward, harmless); c063's blind line reads strongest.",
+    "members": [
+      "c063",
+      "c066",
+      "c071",
+      "b227"
+    ]
+  },
+  {
+    "label": "Wanting more never ends",
+    "strength": "close",
+    "note": "c072 is the never-resting ledger, b216 endless worry, b182 wanting little; c072's blind line reads strongest.",
+    "members": [
+      "b182",
+      "b216",
+      "c072"
+    ]
+  },
+  {
+    "label": "Dullness and oversleeping cloud you",
+    "strength": "close",
+    "note": "b200 says name the slump, b253 says it masquerades as comfort; b253 reads strongest.",
+    "members": [
+      "b200",
+      "b253"
+    ]
+  },
+  {
+    "label": "Do good quietly, not to be seen",
+    "strength": "close",
+    "note": "b218 is about good deeds, b230 about discipline done for praise; b218 reads strongest.",
+    "members": [
+      "b218",
+      "b230"
+    ]
+  },
+  {
+    "label": "Discipline isn't self-punishment",
+    "strength": "close",
+    "note": "b224 is about bodily extremes, b231 adds using discipline against others; b231 reads strongest.",
+    "members": [
+      "b224",
+      "b231"
+    ]
+  },
+  {
+    "label": "Do what's yours to do, pleasant or not",
+    "strength": "duplicate",
+    "note": "c082, b239 and b261 all say take up your work fully without sorting or bargaining; c082's blind line reads strongest.",
+    "members": [
+      "c082",
+      "b239",
+      "b261"
+    ]
+  }
+]

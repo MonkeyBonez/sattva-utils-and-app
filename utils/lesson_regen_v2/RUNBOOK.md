@@ -106,3 +106,39 @@ assets as separate commits, update `CLAUDE.md` (source of truth → Final V2).
   case a few new lessons are suppressed from picks for up to 180 days.
 - Bookmarks are verse-global-indexed and remap through the new
   `verse_to_lesson.json` automatically.
+
+## V4 — blind rewrite + fresh missed-lesson read (Nov 2026)
+
+A second pass that re-derives every line from the verses alone, then lets the
+user choose between the staged V3 line and the blind line. Inputs/outputs live
+in `drafts/v4/`; nothing touches `finalClusters_V3_staged.json` or app assets.
+
+1. **Blind read.** `drafts/v4/input/chNN_verses.json` holds verse text only.
+   Subagents (Opus 5.5, fresh context, forbidden from reading any lesson file)
+   read whole chapters, choose their own spans, and write one line per
+   everyday teaching, no rubric, no length limit →
+   `blind/blind_ch*.json` `[{verses, best_verse, line, note}]`.
+2. **Assemble.** `python3 v4_assemble.py` matches blind drafts to current
+   lessons by verse overlap (anchor verse inside the draft span, or Jaccard
+   ≥ 0.34). Unmatched drafts become *new candidates*. It writes
+   `gapfill_request.json` (current lessons with no blind line → blind-write
+   them into `blind/gapfill.json`) and `length_request.json` (lines outside
+   30–72 → length-only trims into `blind/length_fixes*.json`). Re-run after each.
+3. **Overlap check.** Assembly also writes `overlap_input.json` (every final
+   line + shared-verse and E5 nearest-neighbour hints). E5-small saturates
+   (~0.86–0.90 for loosely related lines), so a threshold alone either chains
+   unrelated lessons or misses repeats; an Opus judge reads every line and
+   writes disjoint `overlap_groups.json`
+   `[{label, strength: duplicate|close, note, members}]`. Re-run assembly.
+   Groups reference item ids — redo the overlap check if blind drafts change.
+4. **Review.** Open `drafts/v4/lesson_review_v4.html` (single self-contained
+   page; autosaves in the browser). Per item: verse text, current line, blind
+   line (+ pre-trim original), overlap group with jump links; choose / edit,
+   approve, flag, reject (new) or drop (rewrite). "Overlap groups together"
+   ordering reviews each group in one sitting. **Export review backup.**
+5. **Apply.** `python3 v4_apply.py <backup.json>` →
+   `drafts/v4/finalClusters_V4_staged.json` (sorted by anchor, contiguous
+   ids; warns when a `duplicate` group keeps 2+ members; fails if 2:47 is
+   gone). New lessons have empty `context`/`why` — write those next, from
+   verses + approved line, then rejoin the validate/rebuild/sync chain above
+   (bump `LessonCorpusMigration.currentVersion`).

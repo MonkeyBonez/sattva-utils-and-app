@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sattva | Lesson review</title>
+  <style>
+    :root { color-scheme: light; --paper: #f7f5ef; --ink: #263d35; --muted: #64746c; --line: #dedfd4; --green: #355d48; --gold: #a56d29; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.6 system-ui, sans-serif; }
+    button, input, select, textarea { font: inherit; }
+    button, .upload { cursor: pointer; border: 1px solid var(--line); background: white; border-radius: 8px; padding: 9px 15px; color: var(--ink); }
+    button:hover, .upload:hover { background: #eaf0e8; }
+    button:disabled { opacity: .45; cursor: default; }
+    button.primary { background: var(--green); color: white; border-color: var(--green); }
+    :focus-visible { outline: 3px solid #b58548; outline-offset: 3px; }
+    header { padding: 26px 4vw 20px; border-bottom: 1px solid var(--line); background: #fffdf8; }
+    .top, .toolbar, .navigation, .section-head { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    .eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: .18em; color: var(--muted); font-weight: 700; }
+    h1 { margin: 2px 0; font: 32px/1.25 Georgia, serif; }
+    h2 { font: 27px/1.35 Georgia, serif; margin: 5px 0; }
+    p { margin: 8px 0; }
+    .muted, small { color: var(--muted); }
+    .toolbar { justify-content: flex-start; margin-top: 20px; }
+    .toolbar input { flex: 1; min-width: 180px; }
+    input, select { background: white; border: 1px solid var(--line); border-radius: 7px; padding: 9px 12px; color: var(--ink); }
+    .layout { display: grid; grid-template-columns: 280px minmax(0, 900px); max-width: 1240px; margin: auto; }
+    aside { padding: 22px 18px; border-right: 1px solid var(--line); max-height: calc(100vh - 230px); overflow-y: auto; position: sticky; top: 0; }
+    .lesson-link { display: block; width: 100%; text-align: left; margin-bottom: 7px; padding: 11px; background: transparent; border-color: transparent; }
+    .lesson-link.active { background: #e5ecdf; border-color: #bfccba; }
+    .lesson-link span { display: block; }
+    .lesson-link .snippet { font-size: 13px; line-height: 1.4; margin-top: 3px; }
+    main { padding: 30px 36px 70px; min-width: 0; }
+    .badge { display: inline-block; font-size: 12px; border-radius: 20px; background: #e5ecdf; padding: 3px 11px; }
+    .badge.flagged { background: #f7e6c6; color: #825416; }
+    .badge.pending { background: #eae9e2; }
+    .card { background: #fffdf8; border: 1px solid var(--line); border-radius: 12px; padding: 24px; margin-top: 20px; }
+    .old { color: var(--muted); font: 19px/1.6 Georgia, serif; }
+    label.field { display: block; font-size: 12px; font-weight: 700; letter-spacing: .04em; margin: 20px 0 7px; }
+    textarea { display: block; width: 100%; resize: vertical; border: 1px solid var(--line); border-radius: 8px; background: white; color: var(--ink); padding: 13px; line-height: 1.6; min-height: 100px; }
+    #text { font: 25px/1.5 Georgia, serif; min-height: 115px; }
+    .hint { font-size: 12px; margin-top: 5px; }
+    .warning { color: #935719; }
+    .navigation { margin-top: 23px; }
+    details { margin-top: 20px; }
+    summary { cursor: pointer; font-weight: 600; }
+    .verse { margin: 14px 0; font: 17px/1.75 Georgia, serif; }
+    .verse strong { font: 12px system-ui, sans-serif; color: var(--muted); margin-right: 9px; }
+    #notice { margin: 14px 4vw 0; padding: 10px 15px; background: #fff1d7; border: 1px solid #e6ca94; border-radius: 8px; }
+    #save-status { font-size: 12px; }
+    progress { width: 150px; height: 7px; accent-color: var(--green); }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    [hidden] { display: none !important; }
+    @media (max-width: 760px) {
+      .layout { grid-template-columns: 1fr; }
+      aside { position: static; max-height: 190px; border-right: none; border-bottom: 1px solid var(--line); }
+      main { padding: 24px 18px 50px; }
+      .card { padding: 18px; }
+      h1 { font-size: 27px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top">
+      <div><div class="eyebrow">Sattva / editorial workspace</div><h1>A little clearer. A little truer.</h1><p class="muted">Review the teaching, not just the wording.</p></div>
+      <div><div id="progress-label"></div><progress id="progress" value="0" max="93"></progress><div id="save-status" role="status">Saved on this browser</div></div>
+    </div>
+    <div class="toolbar">
+      <input id="search" type="search" aria-label="Search lessons" placeholder="Search a teaching or verse, e.g. 4:34">
+      <select id="chapter" aria-label="Filter chapter"><option value="">All chapters</option></select>
+      <select id="filter" aria-label="Filter review status"><option value="">All lessons</option><option value="pending">Needs review</option><option value="flagged">Flagged</option><option value="approved">Approved</option></select>
+      <button id="export-lessons">Export lessons</button>
+      <button id="export-backup">Export review backup</button>
+      <label class="upload" for="import-backup">Restore backup</label><input id="import-backup" type="file" accept=".json,application/json" hidden>
+    </div>
+    <p class="hint">Edits autosave in this browser, not to the source files. Export a review backup to keep edits, notes, and approvals safe.</p>
+  </header>
+  <div id="notice" role="alert" hidden></div>
+  <div class="layout">
+    <aside aria-label="Lessons"><div id="lesson-list"></div></aside>
+    <main>
+      <p id="empty" hidden>No lessons match these filters.</p>
+      <div id="editor">
+        <div class="section-head"><div><div class="eyebrow" id="position"></div><h2 id="reference"></h2></div><span class="badge" id="badge"></span></div>
+        <details>
+          <summary>The review lens</summary>
+          <p>One standalone, practical teaching in 30-72 characters. Timeless and plain, not clever or clinical. Lead with the virtue. Preserve the verse's insight and balance. Cut imagery, redundant clauses, and unnecessary scene details. Keep original wording if it wins.</p>
+          <p><strong>Context:</strong> orient the reader before the passage, without giving away the teaching. <strong>Why:</strong> connect the passage to the lesson and everyday life. Aim for 80-280 characters each.</p>
+        </details>
+        <div class="card">
+          <div class="eyebrow">Previous wording (V2)</div><p class="old" id="old-text"></p>
+          <label class="field" for="text">LESSON / REVISED WORDING</label>
+          <textarea id="text" spellcheck="true"></textarea><div id="text-hint" class="hint" aria-live="polite"></div>
+          <label class="field" for="context">CONTEXT / BEFORE THE VERSES</label>
+          <textarea id="context" spellcheck="true"></textarea><div id="context-hint" class="hint"></div>
+          <details open><summary>Read the source verses</summary><div id="verses"></div></details>
+          <label class="field" for="why">WHY / FROM VERSE TO EVERYDAY LIFE</label>
+          <textarea id="why" spellcheck="true"></textarea><div id="why-hint" class="hint"></div>
+        </div>
+        <div class="card">
+          <label class="field" for="notes" style="margin-top:0">REVIEW NOTES / WHAT STILL FEELS OFF?</label>
+          <textarea id="notes" placeholder="Meaning, voice, overlap, an alternative to try..."></textarea>
+          <p class="hint">Notes stay in the review backup, not the exported lesson corpus. Editing approved wording reopens it for review.</p>
+        </div>
+        <div class="navigation">
+          <div class="actions"><button id="previous">Previous</button><button id="next">Next</button></div>
+          <div class="actions"><button id="flag">Flag for discussion</button><button class="primary" id="approve">Approve &amp; next</button></div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script id="review-data" type="application/json">__REVIEW_DATA__</script>
+  <script>
+    'use strict';
+    const data = JSON.parse(document.getElementById('review-data').textContent);
+    const key = `sattva-lesson-review-${data.version}`;
+    const fields = ['text', 'context', 'why'];
+    const statuses = ['pending', 'approved', 'flagged'];
+    const el = (id) => document.getElementById(id);
+    const verseIndex = new Map(data.verses.map(v => [`${v.chapterNumber}:${v.verseNumber}`, v.text]));
+    const copyIndex = new Map(data.copy.map(c => [c.cluster_id, c]));
+    let records = data.lessons.map(lesson => ({
+      id: lesson.cluster_id, text: lesson.text, context: lesson.context, why: lesson.why,
+      notes: '', status: copyIndex.get(lesson.cluster_id).status === 'calibrated' ? 'approved' : 'pending'
+    }));
+    let storageAvailable = true;
+    let selected;
+    function notice(message) { el('notice').textContent = message; el('notice').hidden = false; }
+    function validateBackup(value) {
+      if (!value || value.version !== data.version || !Array.isArray(value.records) || value.records.length !== data.lessons.length) {
+        throw new Error('This backup does not match this version of the staged lesson set.');
+      }
+      value.records.forEach((record, i) => {
+        if (!record || record.id !== data.lessons[i].cluster_id || !statuses.includes(record.status) ||
+            [...fields, 'notes'].some(field => typeof record[field] !== 'string')) {
+          throw new Error(`Invalid review record at lesson ${i + 1}. Nothing was imported.`);
+        }
+      });
+      if (!Number.isInteger(value.selected) || value.selected < 0 || value.selected >= value.records.length) {
+        throw new Error('The saved review position is invalid.');
+      }
+      return value;
+    }
+    try {
+      const saved = localStorage.getItem(key);
+      if (saved) {
+        const backup = validateBackup(JSON.parse(saved));
+        records = backup.records;
+        selected = backup.selected;
+      }
+    } catch (error) {
+      storageAvailable = false;
+      notice(`Could not restore browser storage: ${error.message} Export a backup before closing; the existing saved data has not been overwritten.`);
+    }
+    if (selected === undefined) {
+      selected = records.findIndex(r => r.status !== 'approved');
+      if (selected < 0) selected = 0;
+    }
+    function backup() { return { version: data.version, selected, records }; }
+    function save() {
+      if (!storageAvailable) {
+        el('save-status').textContent = 'Browser save unavailable - export a backup';
+        return;
+      }
+      try {
+        localStorage.setItem(key, JSON.stringify(backup()));
+        el('save-status').textContent = 'Saved on this browser';
+      } catch (error) {
+        storageAvailable = false;
+        el('save-status').textContent = 'Not saved - export a backup';
+        notice(`Browser save failed: ${error.message} Your current edits are still on this page. Export a review backup now.`);
+      }
+    }
+    const chapters = [...new Set(data.lessons.map(l => Number(l.best_verse.split(':')[0])))];
+    chapters.forEach(chapter => {
+      const option = document.createElement('option');
+      option.value = String(chapter); option.textContent = `Chapter ${chapter}`;
+      el('chapter').append(option);
+    });
+    function visibleIndices() {
+      const query = el('search').value.trim().toLowerCase();
+      return data.lessons.flatMap((lesson, i) => {
+        const record = records[i];
+        const text = [record.text, record.context, record.why, record.notes, lesson.best_verse, ...lesson.verses, copyIndex.get(lesson.cluster_id).v2_text].join(' ').toLowerCase();
+        return (!query || text.includes(query)) &&
+          (!el('chapter').value || lesson.best_verse.split(':')[0] === el('chapter').value) &&
+          (!el('filter').value || record.status === el('filter').value) ? [i] : [];
+      });
+    }
+    function renderList() {
+      const approved = records.filter(r => r.status === 'approved').length;
+      el('progress-label').textContent = `${approved} of ${records.length} approved`;
+      el('progress').max = records.length; el('progress').value = approved;
+      el('lesson-list').replaceChildren();
+      visibleIndices().forEach(i => {
+        const button = document.createElement('button');
+        button.className = `lesson-link${selected === i ? ' active' : ''}`;
+        button.setAttribute('aria-current', selected === i ? 'true' : 'false');
+        const reference = document.createElement('span');
+        reference.textContent = `${data.lessons[i].best_verse} / ${records[i].status}`;
+        const snippet = document.createElement('span');
+        snippet.className = 'snippet'; snippet.textContent = records[i].text;
+        button.append(reference, snippet); button.onclick = () => select(i);
+        el('lesson-list').append(button);
+      });
+    }
+    function hints() {
+      const record = records[selected];
+      fields.forEach(field => {
+        const count = Array.from(record[field]).length;
+        const min = field === 'text' ? 30 : 80;
+        const max = field === 'text' ? 72 : 280;
+        const invalid = count < min || count > max || (field === 'text' && /[\r\n]/.test(record[field]));
+        el(`${field}-hint`).textContent = `${count} characters / ${min}-${max}${invalid ? ' - outside the review guideline' : ''}`;
+        el(`${field}-hint`).classList.toggle('warning', invalid);
+      });
+      el('badge').textContent = record.status === 'approved' ? 'Approved' : record.status === 'flagged' ? 'Flagged for discussion' : 'Needs review';
+      el('badge').className = `badge ${record.status}`;
+      el('approve').disabled = fields.some(field => !record[field].trim()) || /[\r\n]/.test(record.text);
+    }
+    function navigation() {
+      const indices = visibleIndices();
+      const position = indices.indexOf(selected);
+      el('previous').disabled = position <= 0;
+      el('next').disabled = position < 0 || position === indices.length - 1;
+    }
+    function renderEditor() {
+      const lesson = data.lessons[selected], record = records[selected];
+      el('position').textContent = `Lesson ${selected + 1} of ${records.length}`;
+      el('reference').textContent = `Bhagavad Gita ${lesson.verses.join(', ')}`;
+      el('old-text').textContent = copyIndex.get(lesson.cluster_id).v2_text || 'New teaching added in this revision.';
+      [...fields, 'notes'].forEach(field => { el(field).value = record[field]; });
+      el('verses').replaceChildren();
+      lesson.verses.forEach(span => {
+        const [chapter, range] = span.split(':');
+        const [start, last] = range.split('-').map(Number);
+        for (let verse = start; verse <= (last || start); verse++) {
+          const reference = `${chapter}:${verse}`;
+          const paragraph = document.createElement('p'); paragraph.className = 'verse';
+          const label = document.createElement('strong'); label.textContent = reference;
+          paragraph.append(label, document.createTextNode(verseIndex.get(reference) || 'Verse text is missing from the bundled resource.'));
+          el('verses').append(paragraph);
+        }
+      });
+      hints(); navigation();
+    }
+    function select(i) { selected = i; renderList(); renderEditor(); save(); }
+    function applyFilters() {
+      const indices = visibleIndices();
+      el('empty').hidden = indices.length !== 0;
+      el('editor').hidden = indices.length === 0;
+      if (indices.length && !indices.includes(selected)) selected = indices[0];
+      renderList(); if (indices.length) renderEditor(); save();
+    }
+    function move(offset) {
+      const indices = visibleIndices(), position = indices.indexOf(selected);
+      if (position + offset >= 0 && position + offset < indices.length) select(indices[position + offset]);
+    }
+    function decide(status) {
+      const before = visibleIndices(), position = before.indexOf(selected);
+      records[selected].status = status;
+      const next = before.slice(position + 1).find(i => records[i].status !== 'approved');
+      if (next !== undefined) selected = next;
+      applyFilters();
+    }
+    [...fields, 'notes'].forEach(field => {
+      el(field).addEventListener('input', () => {
+        records[selected][field] = el(field).value;
+        if (field !== 'notes' && records[selected].status === 'approved') records[selected].status = 'pending';
+        hints(); renderList(); navigation(); save();
+      });
+    });
+    ['search', 'chapter', 'filter'].forEach(id => el(id).addEventListener(id === 'search' ? 'input' : 'change', applyFilters));
+    el('previous').onclick = () => move(-1);
+    el('next').onclick = () => move(1);
+    el('approve').onclick = () => decide('approved');
+    el('flag').onclick = () => decide('flagged');
+    function download(filename, value) {
+      const url = URL.createObjectURL(new Blob([JSON.stringify(value, null, 2) + '\n'], { type: 'application/json' }));
+      const link = document.createElement('a'); link.href = url; link.download = filename;
+      document.body.append(link); link.click(); link.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+    el('export-lessons').onclick = () => {
+      const invalid = records.findIndex(r => fields.some(field => !r[field].trim()) || /[\r\n]/.test(r.text));
+      if (invalid >= 0) { notice(`Lesson ${invalid + 1} has an empty required field or a multiline lesson. Fix it before exporting.`); return; }
+      download('finalClusters_V3_reviewed.json', data.lessons.map((lesson, i) => ({
+        ...lesson, ...Object.fromEntries(fields.map(field => [field, records[i][field]]))
+      })));
+      notice('Exported the full lesson corpus, including unapproved drafts. Review status and notes are only included in Export review backup. Source files are unchanged.');
+    };
+    el('export-backup').onclick = () => download('sattva-lesson-review-backup.json', backup());
+    el('import-backup').onchange = async (event) => {
+      const file = event.target.files[0]; if (!file) return;
+      try {
+        const imported = validateBackup(JSON.parse(await file.text()));
+        if (!window.confirm('Replace this browser review with the backup? Export your current backup first if you need to keep it.')) return;
+        records = imported.records; selected = imported.selected; storageAvailable = true;
+        el('search').value = ''; el('chapter').value = ''; el('filter').value = '';
+        applyFilters();
+        if (storageAvailable) notice('Review backup restored and saved in this browser.');
+      } catch (error) { notice(`Could not restore backup: ${error.message}`); }
+      finally { event.target.value = ''; }
+    };
+    renderList(); renderEditor(); save();
+  </script>
+</body>
+</html>

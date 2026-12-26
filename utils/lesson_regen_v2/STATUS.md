@@ -1,5 +1,15 @@
 # Regeneration status
 
+## V4 blind rewrite — IN REVIEW (Nov 2026)
+Blind read of all 701 verses done (269 drafts, Opus 5.5, verses-only context).
+93/93 current lessons have a blind alternative (92 matched + 1 gap-filled);
+177 new candidates (143 on verses no lesson covers); all lines 30–72 after the
+length pass; 57 overlap groups (19 duplicate, 38 close) over 163 items.
+Next: user reviews `drafts/v4/lesson_review_v4.html`, exports the backup →
+`v4_apply.py` → context/why round for approved lines. See RUNBOOK "V4".
+
+## V2 (shipped)
+
 Stage: **COMPLETE (2026-07-21)** — 77 lessons shipped to the app.
 Final: `outputs/Final V2/finalClusters_V2.json` (+ cold_start_lessons_v2.json).
 Validator: 0 errors. Emotion sweep + parity: pass (see QA_REPORT.md).

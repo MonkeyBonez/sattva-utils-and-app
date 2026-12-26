@@ -1,0 +1,4183 @@
+[
+ {
+  "id": "b000",
+  "kind": "new",
+  "verses": [
+   "1:10-11"
+  ],
+  "current": null,
+  "blind": "When outmatched, notice the fear; it makes the other side look bigger.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b002"
+  ]
+ },
+ {
+  "id": "c000",
+  "kind": "rewrite",
+  "verses": [
+   "1:21-26"
+  ],
+  "current": "Understand what a conflict affects before you commit to it.",
+  "blind": "Before a hard conversation, take a clear look at what you're facing.",
+  "same_verses": [
+   "b002"
+  ],
+  "similar_meaning": [
+   "c006",
+   "b061",
+   "b242",
+   "b193"
+  ]
+ },
+ {
+  "id": "b002",
+  "kind": "new",
+  "verses": [
+   "1:26-27"
+  ],
+  "current": null,
+  "blind": "In fights that matter, the other side is often people you love.",
+  "same_verses": [
+   "c000"
+  ],
+  "similar_meaning": [
+   "b000"
+  ]
+ },
+ {
+  "id": "b003",
+  "kind": "new",
+  "verses": [
+   "1:28-30"
+  ],
+  "current": null,
+  "blind": "When your hands shake, something big is at stake; pause and name it.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b004",
+  "kind": "new",
+  "verses": [
+   "1:31-33"
+  ],
+  "current": null,
+  "blind": "A win that costs you the people you'd share it with isn't a win.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b011",
+   "b075",
+   "c079"
+  ]
+ },
+ {
+  "id": "b005",
+  "kind": "new",
+  "verses": [
+   "1:36-37"
+  ],
+  "current": null,
+  "blind": "Hurting your own never brings happiness, even when family wronged you.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b195",
+   "b011",
+   "b013",
+   "c011",
+   "c042"
+  ]
+ },
+ {
+  "id": "b006",
+  "kind": "new",
+  "verses": [
+   "1:38-39"
+  ],
+  "current": null,
+  "blind": "If others can't see the harm they do, you still can; choose differently.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b095",
+   "b175",
+   "b064",
+   "c064",
+   "b195",
+   "b157"
+  ]
+ },
+ {
+  "id": "b007",
+  "kind": "new",
+  "verses": [
+   "1:40"
+  ],
+  "current": null,
+  "blind": "When a family tears apart, the values that held it together go too.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b008",
+  "kind": "new",
+  "verses": [
+   "1:45"
+  ],
+  "current": null,
+  "blind": "Before you fight, ask if you're defending what's right or wanting more.",
+  "same_verses": [
+   "c002"
+  ],
+  "similar_meaning": [
+   "b162",
+   "b157"
+  ]
+ },
+ {
+  "id": "b009",
+  "kind": "new",
+  "verses": [
+   "1:46-47"
+  ],
+  "current": null,
+  "blind": "Grief can make quitting feel clean; don't mistake collapse for a choice.",
+  "same_verses": [
+   "c002"
+  ],
+  "similar_meaning": [
+   "b092"
+  ]
+ },
+ {
+  "id": "c001",
+  "kind": "rewrite",
+  "verses": [
+   "2:2-3"
+  ],
+  "current": "Rise with courage when duty calls.",
+  "blind": "When despair freezes you, call it a passing weakness and stand back up.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b011",
+  "kind": "new",
+  "verses": [
+   "2:4-5"
+  ],
+  "current": null,
+  "blind": "No win is worth having if it's built on hurting people you respect.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b004",
+   "b005"
+  ]
+ },
+ {
+  "id": "c002",
+  "kind": "rewrite",
+  "verses": [
+   "1:45-47",
+   "2:6-8"
+  ],
+  "current": "Admit what you do not know and seek guidance.",
+  "blind": "When you're torn, admit it plainly and ask someone you trust for advice.",
+  "same_verses": [
+   "b008",
+   "b009",
+   "b013"
+  ],
+  "similar_meaning": [
+   "b165",
+   "b046",
+   "c092",
+   "b033",
+   "c090",
+   "c060"
+  ]
+ },
+ {
+  "id": "b013",
+  "kind": "new",
+  "verses": [
+   "2:8"
+  ],
+  "current": null,
+  "blind": "No success will put out sorrow; tend to the sorrow itself.",
+  "same_verses": [
+   "c002"
+  ],
+  "similar_meaning": [
+   "b005",
+   "b116"
+  ]
+ },
+ {
+  "id": "b014",
+  "kind": "new",
+  "verses": [
+   "2:10-11"
+  ],
+  "current": null,
+  "blind": "Check whether your wise-sounding arguments are just grief in disguise.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b157"
+  ]
+ },
+ {
+  "id": "b015",
+  "kind": "new",
+  "verses": [
+   "2:12-13"
+  ],
+  "current": null,
+  "blind": "Life's changes are passages, not catastrophes; meet each one steadily.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "c003",
+  "kind": "rewrite",
+  "verses": [
+   "2:14-15"
+  ],
+  "current": "Endure pleasure and pain alike; neither lasts.",
+  "blind": "Pleasure and pain come and go; ride them out patiently.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b104",
+   "c005",
+   "b152",
+   "c036"
+  ]
+ },
+ {
+  "id": "b017",
+  "kind": "new",
+  "verses": [
+   "2:16-17"
+  ],
+  "current": null,
+  "blind": "Tell what passes from what lasts, and put your weight on what lasts.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c083"
+  ]
+ },
+ {
+  "id": "c004",
+  "kind": "rewrite",
+  "verses": [
+   "2:20-25"
+  ],
+  "current": "Accept change as the nature of life.",
+  "blind": "What was most truly them isn't destroyed; let that soften your grief.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c013"
+  ]
+ },
+ {
+  "id": "c005",
+  "kind": "rewrite",
+  "verses": [
+   "2:26-28"
+  ],
+  "current": "Accept what cannot be otherwise; resisting it only adds pain.",
+  "blind": "Everyone born will die; grieve, but don't fight what can't be avoided.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c003"
+  ]
+ },
+ {
+  "id": "b020",
+  "kind": "new",
+  "verses": [
+   "2:29"
+  ],
+  "current": null,
+  "blind": "Reading about life's deep things isn't understanding them; stay humble.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b164",
+   "c058",
+   "c052",
+   "b197",
+   "b190"
+  ]
+ },
+ {
+  "id": "b021",
+  "kind": "new",
+  "verses": [
+   "2:31-32"
+  ],
+  "current": null,
+  "blind": "When a worthy challenge that's yours arrives, treat it as an open door.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b022",
+  "kind": "new",
+  "verses": [
+   "2:33-36"
+  ],
+  "current": null,
+  "blind": "Backing away from what's yours to do costs trust that's hard to rebuild.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b023",
+  "kind": "new",
+  "verses": [
+   "2:37"
+  ],
+  "current": null,
+  "blind": "If trying means you either succeed or grow, stop hesitating and commit.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b055",
+   "c044",
+   "b033"
+  ]
+ },
+ {
+  "id": "c006",
+  "kind": "rewrite",
+  "verses": [
+   "2:38"
+  ],
+  "current": "Make peace with any outcome before you begin.",
+  "blind": "Hold gain and loss evenly, and just do the work in front of you.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b178",
+   "c000",
+   "b099",
+   "c033",
+   "b088"
+  ]
+ },
+ {
+  "id": "c007",
+  "kind": "rewrite",
+  "verses": [
+   "2:40"
+  ],
+  "current": "No sincere effort is ever wasted; begin anyway.",
+  "blind": "No honest effort toward a steadier mind is ever wasted.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b027",
+   "b234",
+   "c034",
+   "c048",
+   "c044",
+   "c017"
+  ]
+ },
+ {
+  "id": "c008",
+  "kind": "rewrite",
+  "verses": [
+   "2:41"
+  ],
+  "current": "Choose one resolve; the indecisive mind branches without end.",
+  "blind": "Choose one clear direction and hold it; a split mind gets nowhere.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b027",
+  "kind": "new",
+  "verses": [
+   "2:42-44"
+  ],
+  "current": null,
+  "blind": "A mind busy chasing rewards never settles enough to see clearly.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c007",
+   "c072"
+  ]
+ },
+ {
+  "id": "b028",
+  "kind": "new",
+  "verses": [
+   "2:45"
+  ],
+  "current": null,
+  "blind": "Step back from the churn of getting more; a steadier you is underneath.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b072",
+   "b034"
+  ]
+ },
+ {
+  "id": "b029",
+  "kind": "new",
+  "verses": [
+   "2:46"
+  ],
+  "current": null,
+  "blind": "Once you grasp the heart of something, you need fewer rules about it.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c053",
+   "c070"
+  ]
+ },
+ {
+  "id": "c009",
+  "kind": "rewrite",
+  "verses": [
+   "2:47-48"
+  ],
+  "current": "You have the right to work, but not to the fruits of your labor.",
+  "blind": "Your job is the work, not the results; but don't let that stop you.",
+  "same_verses": [
+   "b031"
+  ],
+  "similar_meaning": [
+   "b077",
+   "c024",
+   "b050",
+   "b174",
+   "b075",
+   "b031"
+  ]
+ },
+ {
+  "id": "b031",
+  "kind": "new",
+  "verses": [
+   "2:48-49"
+  ],
+  "current": null,
+  "blind": "Work without clinging, staying level whether it succeeds or fails.",
+  "same_verses": [
+   "c009"
+  ],
+  "similar_meaning": [
+   "b234",
+   "c084",
+   "b077",
+   "b137",
+   "b244",
+   "b034"
+  ]
+ },
+ {
+  "id": "c010",
+  "kind": "rewrite",
+  "verses": [
+   "2:50"
+  ],
+  "current": "Evenness of mind is the real skill in all work.",
+  "blind": "A calm, clear mind is what makes your actions skillful.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b082",
+   "c078",
+   "c012",
+   "c085",
+   "b041",
+   "c033"
+  ]
+ },
+ {
+  "id": "b033",
+  "kind": "new",
+  "verses": [
+   "2:52-53"
+  ],
+  "current": null,
+  "blind": "When advice conflicts, stop gathering opinions and let your mind settle.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b266",
+   "b046",
+   "b062",
+   "b260",
+   "c002",
+   "b157"
+  ]
+ },
+ {
+  "id": "b034",
+  "kind": "new",
+  "verses": [
+   "2:54-55"
+  ],
+  "current": null,
+  "blind": "Real steadiness is being content within, not reaching for the next want.",
+  "same_verses": [
+   "c011"
+  ],
+  "similar_meaning": [
+   "b250",
+   "b054",
+   "b092",
+   "b198",
+   "b116",
+   "c044"
+  ]
+ },
+ {
+  "id": "c011",
+  "kind": "rewrite",
+  "verses": [
+   "2:55-57"
+  ],
+  "current": "Rest yourself on who you are, not on what happens to you.",
+  "blind": "Let hardship and good fortune come without shaking or grabbing you.",
+  "same_verses": [
+   "b034"
+  ],
+  "similar_meaning": [
+   "b183",
+   "b102",
+   "b061",
+   "c042",
+   "b198",
+   "b137"
+  ]
+ },
+ {
+  "id": "c012",
+  "kind": "rewrite",
+  "verses": [
+   "2:58-61"
+  ],
+  "current": "Control your senses to gain wisdom and clarity.",
+  "blind": "Like a tortoise, learn to pull your attention back from distractions.",
+  "same_verses": [
+   "c013",
+   "b038"
+  ],
+  "similar_meaning": [
+   "b080",
+   "c085",
+   "c010",
+   "b198",
+   "b082",
+   "c041"
+  ]
+ },
+ {
+  "id": "c013",
+  "kind": "rewrite",
+  "verses": [
+   "2:59"
+  ],
+  "current": "Change comes from creating something better, not denying what exists.",
+  "blind": "Avoiding temptation stops the habit; something better ends the craving.",
+  "same_verses": [
+   "c012"
+  ],
+  "similar_meaning": [
+   "b092",
+   "b066",
+   "b038",
+   "b068",
+   "c026",
+   "c004"
+  ]
+ },
+ {
+  "id": "b038",
+  "kind": "new",
+  "verses": [
+   "2:60-61"
+  ],
+  "current": null,
+  "blind": "Don't overrate your willpower; plan for cravings and anchor yourself.",
+  "same_verses": [
+   "c012"
+  ],
+  "similar_meaning": [
+   "b068",
+   "b066",
+   "c027",
+   "c074",
+   "c013",
+   "b092"
+  ]
+ },
+ {
+  "id": "c014",
+  "kind": "rewrite",
+  "verses": [
+   "2:62-63"
+  ],
+  "current": "Attachment grows from what you dwell on; watch it closely.",
+  "blind": "Watch what you dwell on; brooding breeds craving, and craving, anger.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c050"
+  ]
+ },
+ {
+  "id": "b040",
+  "kind": "new",
+  "verses": [
+   "2:64-65"
+  ],
+  "current": null,
+  "blind": "You don't have to flee the world; just stop grasping and recoiling.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b240",
+   "c070",
+   "c064",
+   "b216",
+   "b092"
+  ]
+ },
+ {
+  "id": "b041",
+  "kind": "new",
+  "verses": [
+   "2:66"
+  ],
+  "current": null,
+  "blind": "Happiness rests on a settled mind, so start by steadying yourself.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b106",
+   "b198",
+   "c038",
+   "c010",
+   "c078",
+   "b082"
+  ]
+ },
+ {
+  "id": "c015",
+  "kind": "rewrite",
+  "verses": [
+   "2:67"
+  ],
+  "current": "A wandering attention carries the mind off course; steer it.",
+  "blind": "Don't follow every passing impulse; keep your hand on the rudder.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c041",
+   "c043",
+   "b131",
+   "c018"
+  ]
+ },
+ {
+  "id": "b043",
+  "kind": "new",
+  "verses": [
+   "2:69"
+  ],
+  "current": null,
+  "blind": "Don't let what the crowd is chasing set your compass.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c064"
+  ]
+ },
+ {
+  "id": "c016",
+  "kind": "rewrite",
+  "verses": [
+   "2:70-71"
+  ],
+  "current": "Let desires come and go; remain full and unmoved.",
+  "blind": "Be like the ocean: let wants flow in without stirring you.",
+  "same_verses": [
+   "b045"
+  ],
+  "similar_meaning": [
+   "b092",
+   "b185"
+  ]
+ },
+ {
+  "id": "b045",
+  "kind": "new",
+  "verses": [
+   "2:71-72"
+  ],
+  "current": null,
+  "blind": "Peace comes when you hold things lightly: less 'mine,' less 'me.'",
+  "same_verses": [
+   "c016"
+  ],
+  "similar_meaning": []
+ },
+ {
+  "id": "b046",
+  "kind": "new",
+  "verses": [
+   "3:1-2"
+  ],
+  "current": null,
+  "blind": "When advice feels contradictory, say so and ask for one clear next step.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c002",
+   "b033",
+   "c062",
+   "c090",
+   "b165",
+   "b266"
+  ]
+ },
+ {
+  "id": "c017",
+  "kind": "rewrite",
+  "verses": [
+   "3:4-5"
+  ],
+  "current": "Action is unavoidable; even doing nothing is a choice.",
+  "blind": "You can't find peace by stepping back; you're always doing something.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b076",
+   "c033",
+   "c031",
+   "c007",
+   "c086"
+  ]
+ },
+ {
+  "id": "c018",
+  "kind": "rewrite",
+  "verses": [
+   "3:6-7"
+  ],
+  "current": "True restraint begins in the mind.",
+  "blind": "Self-control starts in the mind; steer it, then put your hands to work.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c078",
+   "b132",
+   "c015"
+  ]
+ },
+ {
+  "id": "b049",
+  "kind": "new",
+  "verses": [
+   "3:8"
+  ],
+  "current": null,
+  "blind": "Do the work that's yours to do; doing something real beats waiting.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b261",
+   "b074",
+   "c082"
+  ]
+ },
+ {
+  "id": "b050",
+  "kind": "new",
+  "verses": [
+   "3:9"
+  ],
+  "current": null,
+  "blind": "Work for something bigger than yourself sets you free.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b174",
+   "c009"
+  ]
+ },
+ {
+  "id": "b051",
+  "kind": "new",
+  "verses": [
+   "3:10-11"
+  ],
+  "current": null,
+  "blind": "Look after each other and you both flourish.",
+  "same_verses": [
+   "c019"
+  ],
+  "similar_meaning": [
+   "c092",
+   "b158"
+  ]
+ },
+ {
+  "id": "c019",
+  "kind": "rewrite",
+  "verses": [
+   "3:10-12"
+  ],
+  "current": "Take nothing without giving back; life sustains those who sustain it.",
+  "blind": "Share what you have before you take your fill.",
+  "same_verses": [
+   "b051"
+  ],
+  "similar_meaning": [
+   "c079",
+   "b053"
+  ]
+ },
+ {
+  "id": "b053",
+  "kind": "new",
+  "verses": [
+   "3:14-16"
+  ],
+  "current": null,
+  "blind": "Everything you have comes from others' effort; do your part in return.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b142",
+   "b261",
+   "c019",
+   "c082",
+   "b156"
+  ]
+ },
+ {
+  "id": "b054",
+  "kind": "new",
+  "verses": [
+   "3:17-18"
+  ],
+  "current": null,
+  "blind": "When you're content within, you stop needing to prove your worth.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b034",
+   "b141",
+   "b109",
+   "b075",
+   "c081",
+   "b180"
+  ]
+ },
+ {
+  "id": "b055",
+  "kind": "new",
+  "verses": [
+   "3:19"
+  ],
+  "current": null,
+  "blind": "Do what needs doing, and stop clinging to how it turns out.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b077",
+   "b023",
+   "c091",
+   "c082",
+   "c081",
+   "b266"
+  ]
+ },
+ {
+  "id": "c020",
+  "kind": "rewrite",
+  "verses": [
+   "3:21-24"
+  ],
+  "current": "Set the example; others follow what you do.",
+  "blind": "Even after you've made it, keep showing up; others follow your lead.",
+  "same_verses": [
+   "b056"
+  ],
+  "similar_meaning": [
+   "b175",
+   "c022",
+   "c056"
+  ]
+ },
+ {
+  "id": "b056",
+  "kind": "new",
+  "verses": [
+   "3:20-21"
+  ],
+  "current": null,
+  "blind": "People copy what you do more than what you say, so live your standard.",
+  "same_verses": [
+   "c020"
+  ],
+  "similar_meaning": []
+ },
+ {
+  "id": "c021",
+  "kind": "rewrite",
+  "verses": [
+   "3:25"
+  ],
+  "current": "Serve the good of all with full devotion.",
+  "blind": "Work with a go-getter's energy, but aim it at everyone's good.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c092"
+  ]
+ },
+ {
+  "id": "c022",
+  "kind": "rewrite",
+  "verses": [
+   "3:26"
+  ],
+  "current": "Meet people where they are; strengthen their sincere efforts.",
+  "blind": "Don't knock how others try; encourage them and quietly model the way.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c030",
+   "b218",
+   "c035",
+   "c020"
+  ]
+ },
+ {
+  "id": "c023",
+  "kind": "rewrite",
+  "verses": [
+   "3:27-28"
+  ],
+  "current": "Credit the many causes behind your success, not yourself alone.",
+  "blind": "Much happens through forces beyond you; hold 'I did it all' loosely.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b241"
+  ]
+ },
+ {
+  "id": "b061",
+  "kind": "new",
+  "verses": [
+   "3:30"
+  ],
+  "current": null,
+  "blind": "Face the hard thing without anxious hoping; bring steady attention.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c011",
+   "c000",
+   "b154",
+   "c038",
+   "b137",
+   "b218"
+  ]
+ },
+ {
+  "id": "b062",
+  "kind": "new",
+  "verses": [
+   "3:31-32"
+  ],
+  "current": null,
+  "blind": "Practice the good advice you believe in instead of picking it apart.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c090",
+   "b260",
+   "c045",
+   "b033",
+   "b180",
+   "b175"
+  ]
+ },
+ {
+  "id": "c024",
+  "kind": "rewrite",
+  "verses": [
+   "3:33",
+   "18:59-60"
+  ],
+  "current": "Work with your nature, not against it; what is forced does not hold.",
+  "blind": "People act from their nature; work with that grain, don't force it.",
+  "same_verses": [
+   "b261"
+  ],
+  "similar_meaning": [
+   "c009",
+   "c064",
+   "b077"
+  ]
+ },
+ {
+  "id": "b064",
+  "kind": "new",
+  "verses": [
+   "3:34"
+  ],
+  "current": null,
+  "blind": "Your likes and dislikes will show up; don't let them decide for you.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b006",
+   "b102"
+  ]
+ },
+ {
+  "id": "c025",
+  "kind": "rewrite",
+  "verses": [
+   "3:35"
+  ],
+  "current": "Your own duty, done imperfectly, is better than another's done well.",
+  "blind": "Better to walk your own path imperfectly than live someone else's well.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b256",
+   "c089",
+   "b195"
+  ]
+ },
+ {
+  "id": "b066",
+  "kind": "new",
+  "verses": [
+   "3:36-37"
+  ],
+  "current": null,
+  "blind": "When you act against your own wishes, look for the craving pushing you.",
+  "same_verses": [
+   "c026"
+  ],
+  "similar_meaning": [
+   "c013",
+   "b038",
+   "b068",
+   "c073",
+   "c036",
+   "b185"
+  ]
+ },
+ {
+  "id": "c026",
+  "kind": "rewrite",
+  "verses": [
+   "3:36-39"
+  ],
+  "current": "No craving is ever satisfied by indulging it.",
+  "blind": "Wanting clouds judgment; wipe the dust before you trust what you see.",
+  "same_verses": [
+   "b066"
+  ],
+  "similar_meaning": [
+   "b092",
+   "c013",
+   "b066",
+   "c007"
+  ]
+ },
+ {
+  "id": "b068",
+  "kind": "new",
+  "verses": [
+   "3:40-41"
+  ],
+  "current": null,
+  "blind": "To get ahead of a craving, start with what you let in.",
+  "same_verses": [
+   "c027"
+  ],
+  "similar_meaning": [
+   "b038",
+   "b066",
+   "c013",
+   "b142",
+   "b083",
+   "c027"
+  ]
+ },
+ {
+  "id": "c027",
+  "kind": "rewrite",
+  "verses": [
+   "3:41-43"
+  ],
+  "current": "Let judgment rule impulse, not impulse rule judgment.",
+  "blind": "You're more than your impulses; from that deeper place, steer a craving.",
+  "same_verses": [
+   "b068"
+  ],
+  "similar_meaning": [
+   "b038",
+   "c069",
+   "b068",
+   "b066",
+   "c048"
+  ]
+ },
+ {
+  "id": "b070",
+  "kind": "new",
+  "verses": [
+   "4:1-3"
+  ],
+  "current": null,
+  "blind": "When you learn something true, share it with people you trust.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b242",
+   "c029",
+   "b062",
+   "b265",
+   "c030",
+   "c077"
+  ]
+ },
+ {
+  "id": "b071",
+  "kind": "new",
+  "verses": [
+   "4:7-8"
+  ],
+  "current": null,
+  "blind": "When decency is slipping around you, step up and protect what's good.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b175",
+   "b226",
+   "b180",
+   "b214"
+  ]
+ },
+ {
+  "id": "b072",
+  "kind": "new",
+  "verses": [
+   "4:10"
+  ],
+  "current": null,
+  "blind": "Let go of clinging, fear, and anger to find steadier ground.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b259",
+   "c073",
+   "b208",
+   "b028",
+   "c086"
+  ]
+ },
+ {
+  "id": "c028",
+  "kind": "rewrite",
+  "verses": [
+   "4:11"
+  ],
+  "current": "Every sincere path is honored; walk yours fully.",
+  "blind": "People find meaning by many roads; respect the route others are taking.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c067",
+   "b156",
+   "c048",
+   "c007"
+  ]
+ },
+ {
+  "id": "b074",
+  "kind": "new",
+  "verses": [
+   "4:12"
+  ],
+  "current": null,
+  "blind": "If you want results, start the work; action beats wishing.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b049"
+  ]
+ },
+ {
+  "id": "b075",
+  "kind": "new",
+  "verses": [
+   "4:14-15"
+  ],
+  "current": null,
+  "blind": "Caring less about the payoff is no reason to stop doing your part.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b092",
+   "b183",
+   "c070",
+   "c065",
+   "b102",
+   "b241"
+  ]
+ },
+ {
+  "id": "b076",
+  "kind": "new",
+  "verses": [
+   "4:16-18"
+  ],
+  "current": null,
+  "blind": "Doing nothing is a choice too; look honestly at what you're doing.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c017",
+   "c082",
+   "b261",
+   "b080",
+   "b075",
+   "b210"
+  ]
+ },
+ {
+  "id": "b077",
+  "kind": "new",
+  "verses": [
+   "4:19-20"
+  ],
+  "current": null,
+  "blind": "Work fully, but don't hang your contentment on how it turns out.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c009",
+   "b055",
+   "b234",
+   "b031",
+   "b210",
+   "c024"
+  ]
+ },
+ {
+  "id": "b078",
+  "kind": "new",
+  "verses": [
+   "4:21-22"
+  ],
+  "current": null,
+  "blind": "Stay even through wins and losses so your work doesn't own you.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c009"
+  ]
+ },
+ {
+  "id": "b079",
+  "kind": "new",
+  "verses": [
+   "4:23-24"
+  ],
+  "current": null,
+  "blind": "Do your work as an offering, not a transaction, and the weight lifts.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b174",
+   "c054",
+   "b234"
+  ]
+ },
+ {
+  "id": "b080",
+  "kind": "new",
+  "verses": [
+   "4:26-27"
+  ],
+  "current": null,
+  "blind": "Choosing what you let in through your senses is a quiet discipline.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c012",
+   "b076",
+   "c085",
+   "c078"
+  ]
+ },
+ {
+  "id": "b081",
+  "kind": "new",
+  "verses": [
+   "4:28"
+  ],
+  "current": null,
+  "blind": "There are many ways to give; find the one that fits you and offer it.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b142",
+   "c067",
+   "b143",
+   "c079",
+   "c056"
+  ]
+ },
+ {
+  "id": "b082",
+  "kind": "new",
+  "verses": [
+   "4:29-30"
+  ],
+  "current": null,
+  "blind": "Steady breathing and moderate eating are real ways to clear the mind.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c010",
+   "c012",
+   "c078",
+   "b041",
+   "c043",
+   "b198"
+  ]
+ },
+ {
+  "id": "b083",
+  "kind": "new",
+  "verses": [
+   "4:31"
+  ],
+  "current": null,
+  "blind": "Give first, then take your share; life tastes better that way.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b068"
+  ]
+ },
+ {
+  "id": "c029",
+  "kind": "rewrite",
+  "verses": [
+   "4:33"
+  ],
+  "current": "Seek understanding; nothing you acquire is more valuable.",
+  "blind": "Sharing understanding often matters more than handing over things.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b070",
+   "b242"
+  ]
+ },
+ {
+  "id": "c030",
+  "kind": "rewrite",
+  "verses": [
+   "4:34-35"
+  ],
+  "current": "Approach those who know with humility and sincere questions.",
+  "blind": "To learn from someone wise, show up humbly and ask real questions.",
+  "same_verses": [
+   "b086"
+  ],
+  "similar_meaning": [
+   "c022",
+   "b093",
+   "b070"
+  ]
+ },
+ {
+  "id": "b086",
+  "kind": "new",
+  "verses": [
+   "4:35"
+  ],
+  "current": null,
+  "blind": "Real understanding means seeing yourself in other people.",
+  "same_verses": [
+   "c030"
+  ],
+  "similar_meaning": [
+   "c085",
+   "b190"
+  ]
+ },
+ {
+  "id": "c031",
+  "kind": "rewrite",
+  "verses": [
+   "4:36-38"
+  ],
+  "current": "No mistake puts you beyond learning your way back.",
+  "blind": "No matter what you've done, you're never too far gone for a better life.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c017",
+   "c085"
+  ]
+ },
+ {
+  "id": "b088",
+  "kind": "new",
+  "verses": [
+   "4:39"
+  ],
+  "current": null,
+  "blind": "Stay committed, rein in distractions, and peace comes with clarity.",
+  "same_verses": [
+   "c032"
+  ],
+  "similar_meaning": [
+   "b154",
+   "b198",
+   "b178",
+   "c033",
+   "c078",
+   "c085"
+  ]
+ },
+ {
+  "id": "b089",
+  "kind": "new",
+  "verses": [
+   "4:40"
+  ],
+  "current": null,
+  "blind": "Endless doubt robs you of happiness; trust something enough to act.",
+  "same_verses": [
+   "c032"
+  ],
+  "similar_meaning": [
+   "b249"
+  ]
+ },
+ {
+  "id": "c032",
+  "kind": "rewrite",
+  "verses": [
+   "4:39-42"
+  ],
+  "current": "Resolve doubt with knowledge; then rise and act.",
+  "blind": "Cut through the doubt you've been carrying, and get up and act.",
+  "same_verses": [
+   "b088",
+   "b089"
+  ],
+  "similar_meaning": []
+ },
+ {
+  "id": "c033",
+  "kind": "rewrite",
+  "verses": [
+   "5:2-3"
+  ],
+  "current": "Seek peace through action, not through withdrawal.",
+  "blind": "You can find peace while staying fully engaged in your life and work.",
+  "same_verses": [
+   "b092"
+  ],
+  "similar_meaning": [
+   "b244",
+   "b088",
+   "b099",
+   "c017",
+   "c010",
+   "b198"
+  ]
+ },
+ {
+  "id": "b092",
+  "kind": "new",
+  "verses": [
+   "5:3"
+  ],
+  "current": null,
+  "blind": "Letting go isn't walking away; it's not being yanked by every craving.",
+  "same_verses": [
+   "c033"
+  ],
+  "similar_meaning": [
+   "c013",
+   "b250",
+   "c026",
+   "c047",
+   "b109",
+   "c036"
+  ]
+ },
+ {
+  "id": "b093",
+  "kind": "new",
+  "verses": [
+   "5:4-5"
+  ],
+  "current": null,
+  "blind": "Go deep and honest in thinking or doing, and you'll find the other.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c048",
+   "c030",
+   "c090"
+  ]
+ },
+ {
+  "id": "b094",
+  "kind": "new",
+  "verses": [
+   "5:6"
+  ],
+  "current": null,
+  "blind": "Letting go takes steady practice in the middle of everyday doing.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c051",
+   "b092",
+   "c038"
+  ]
+ },
+ {
+  "id": "b095",
+  "kind": "new",
+  "verses": [
+   "5:7"
+  ],
+  "current": null,
+  "blind": "See yourself in others, and you can stay unstained in the thick of it.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b006",
+   "b195",
+   "b096",
+   "b175"
+  ]
+ },
+ {
+  "id": "b096",
+  "kind": "new",
+  "verses": [
+   "5:8-9"
+  ],
+  "current": null,
+  "blind": "Watch your reactions from one step back; you aren't every one of them.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b193",
+   "b095"
+  ]
+ },
+ {
+  "id": "c034",
+  "kind": "rewrite",
+  "verses": [
+   "5:10-11"
+  ],
+  "current": "Act fully in the world without being tainted by it.",
+  "blind": "Work as an offering, and the mess rolls off like water off a leaf.",
+  "same_verses": [
+   "b098"
+  ],
+  "similar_meaning": [
+   "c064",
+   "c082",
+   "c007",
+   "b261",
+   "b198",
+   "c033"
+  ]
+ },
+ {
+  "id": "b098",
+  "kind": "new",
+  "verses": [
+   "5:11"
+  ],
+  "current": null,
+  "blind": "Let your work clean up your character, not just get you things.",
+  "same_verses": [
+   "c034"
+  ],
+  "similar_meaning": [
+   "c009",
+   "b174",
+   "b077"
+  ]
+ },
+ {
+  "id": "b099",
+  "kind": "new",
+  "verses": [
+   "5:12"
+  ],
+  "current": null,
+  "blind": "Peace comes from caring about the work rather than gripping the result.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c033",
+   "b178",
+   "c006",
+   "b244"
+  ]
+ },
+ {
+  "id": "b100",
+  "kind": "new",
+  "verses": [
+   "5:13"
+  ],
+  "current": null,
+  "blind": "Set down the to-do list in your head and rest easy in your own skin.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "c035",
+  "kind": "rewrite",
+  "verses": [
+   "5:18"
+  ],
+  "current": "Meet every person with the same regard, whatever their station.",
+  "blind": "See the same worth in everyone, the most respected or the least.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b156",
+   "c057",
+   "c022"
+  ]
+ },
+ {
+  "id": "b102",
+  "kind": "new",
+  "verses": [
+   "5:20"
+  ],
+  "current": null,
+  "blind": "Don't let good news inflate you or bad news flatten you.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b183",
+   "c011",
+   "b075",
+   "b241",
+   "b260",
+   "b064"
+  ]
+ },
+ {
+  "id": "b103",
+  "kind": "new",
+  "verses": [
+   "5:21"
+  ],
+  "current": null,
+  "blind": "Happiness comes from inside; stop handing your mood to what happens.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b104",
+   "b126"
+  ]
+ },
+ {
+  "id": "b104",
+  "kind": "new",
+  "verses": [
+   "5:22"
+  ],
+  "current": null,
+  "blind": "Enjoy pleasures that end, but don't build your happiness on them.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b103",
+   "c076",
+   "c003",
+   "b198",
+   "b116",
+   "b038"
+  ]
+ },
+ {
+  "id": "c036",
+  "kind": "rewrite",
+  "verses": [
+   "5:23"
+  ],
+  "current": "Learn to withstand the impulse of desire and anger.",
+  "blind": "Riding out craving or anger without acting on it is real happiness.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b092",
+   "b198",
+   "b066",
+   "c003",
+   "b185",
+   "c076"
+  ]
+ },
+ {
+  "id": "b106",
+  "kind": "new",
+  "verses": [
+   "5:25"
+  ],
+  "current": null,
+  "blind": "Stay steady and care about everyone's wellbeing, not just your own.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b041",
+   "b175",
+   "c091",
+   "b088",
+   "b180",
+   "c011"
+  ]
+ },
+ {
+  "id": "b107",
+  "kind": "new",
+  "verses": [
+   "5:27-28"
+  ],
+  "current": null,
+  "blind": "When overwhelmed, shut out the noise and just watch your breath.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b132"
+  ]
+ },
+ {
+  "id": "b108",
+  "kind": "new",
+  "verses": [
+   "5:29"
+  ],
+  "current": null,
+  "blind": "Remember you're not alone; at its root, life is a friend to everyone.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c063"
+  ]
+ },
+ {
+  "id": "b109",
+  "kind": "new",
+  "verses": [
+   "6:1-2"
+  ],
+  "current": null,
+  "blind": "Quitting isn't letting go; keep showing up and stop gripping outcomes.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b092",
+   "b054",
+   "c086",
+   "c081",
+   "b075",
+   "b250"
+  ]
+ },
+ {
+  "id": "c037",
+  "kind": "rewrite",
+  "verses": [
+   "6:5-6"
+  ],
+  "current": "The same self can raise you or lower you.",
+  "blind": "You can be your own best friend or worst enemy; lift yourself up.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b195",
+   "c065",
+   "c042"
+  ]
+ },
+ {
+  "id": "b111",
+  "kind": "new",
+  "verses": [
+   "6:7-8"
+  ],
+  "current": null,
+  "blind": "Stay the same person through praise and criticism alike.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c065",
+   "b206"
+  ]
+ },
+ {
+  "id": "b112",
+  "kind": "new",
+  "verses": [
+   "6:9"
+  ],
+  "current": null,
+  "blind": "Give friends, rivals, and strangers the same fair, even-handed heart.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "c038",
+  "kind": "rewrite",
+  "verses": [
+   "6:10-14"
+  ],
+  "current": "Give your practice a steady time and place.",
+  "blind": "Take a quiet spot each day to sit still and let your attention settle.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b189",
+   "b041",
+   "b061",
+   "b132",
+   "b088",
+   "b094"
+  ]
+ },
+ {
+  "id": "c039",
+  "kind": "rewrite",
+  "verses": [
+   "6:16-17"
+  ],
+  "current": "Practice moderation in all things.",
+  "blind": "Eat, sleep, work, and play in balance, and most of the strain eases.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c045"
+  ]
+ },
+ {
+  "id": "c040",
+  "kind": "rewrite",
+  "verses": [
+   "6:19"
+  ],
+  "current": "A sheltered mind grows steady, like a flame in still air.",
+  "blind": "A mind not chasing the next want burns steady, like a flame out of wind.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b116",
+  "kind": "new",
+  "verses": [
+   "6:20-22"
+  ],
+  "current": null,
+  "blind": "Build contentment from within so sorrow can't knock you over.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b034",
+   "b198",
+   "b214",
+   "b013",
+   "b104",
+   "c011"
+  ]
+ },
+ {
+  "id": "c041",
+  "kind": "rewrite",
+  "verses": [
+   "6:23-26"
+  ],
+  "current": "Return the wandering mind gently, little by little.",
+  "blind": "When your mind wanders, don't scold it; just gently bring it back.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b131",
+   "c015",
+   "b132",
+   "b205",
+   "c012",
+   "b193"
+  ]
+ },
+ {
+  "id": "c042",
+  "kind": "rewrite",
+  "verses": [
+   "6:32"
+  ],
+  "current": "Measure another's pain and joy as if it were your own.",
+  "blind": "Feel others' joy and pain as if they were your own.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b195",
+   "c011",
+   "c037",
+   "b152",
+   "b005"
+  ]
+ },
+ {
+  "id": "c043",
+  "kind": "rewrite",
+  "verses": [
+   "6:33-35"
+  ],
+  "current": "The restless mind is tamed by practice, not by force.",
+  "blind": "The mind is restless, but steady practice and less craving tame it.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b131",
+   "c015",
+   "b199",
+   "c069",
+   "c013",
+   "b082"
+  ]
+ },
+ {
+  "id": "c044",
+  "kind": "rewrite",
+  "verses": [
+   "6:37-40"
+  ],
+  "current": "Return after a lapse; nothing done in good faith is lost.",
+  "blind": "Trying sincerely and falling short is not failure.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b092",
+   "b034",
+   "c007",
+   "c065",
+   "b250",
+   "b023"
+  ]
+ },
+ {
+  "id": "b121",
+  "kind": "new",
+  "verses": [
+   "6:43-45"
+  ],
+  "current": null,
+  "blind": "Practice you've put in doesn't vanish; it carries you when you return.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b131",
+   "c038",
+   "c041"
+  ]
+ },
+ {
+  "id": "c045",
+  "kind": "rewrite",
+  "verses": [
+   "6:46"
+  ],
+  "current": "A truth lived outranks a truth studied.",
+  "blind": "Don't just study the good life; practice it every day.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c051",
+   "b062",
+   "c088",
+   "c039"
+  ]
+ },
+ {
+  "id": "c046",
+  "kind": "rewrite",
+  "verses": [
+   "7:3"
+  ],
+  "current": "Among thousands, few truly strive; be one of them.",
+  "blind": "Few set out to go deep; don't be discouraged by walking a rare road.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b124",
+  "kind": "new",
+  "verses": [
+   "7:8-10"
+  ],
+  "current": null,
+  "blind": "Notice the quiet goodness in ordinary things, like the taste of water.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "c047",
+  "kind": "rewrite",
+  "verses": [
+   "7:11"
+  ],
+  "current": "Welcome the desires that align with your values; refuse the rest.",
+  "blind": "Not all wanting is bad; desire in line with doing right is healthy.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b092",
+   "b226",
+   "c075"
+  ]
+ },
+ {
+  "id": "b126",
+  "kind": "new",
+  "verses": [
+   "7:13-14"
+  ],
+  "current": null,
+  "blind": "Your moods come and go; don't mistake them for who you are.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b201",
+   "b205",
+   "b198",
+   "b103",
+   "b175",
+   "b106"
+  ]
+ },
+ {
+  "id": "c048",
+  "kind": "rewrite",
+  "verses": [
+   "7:16-18"
+  ],
+  "current": "Every sincere reason for beginning is noble; start with yours.",
+  "blind": "Whatever turns you toward something deeper is an honest place to begin.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b093",
+   "c052",
+   "b211",
+   "c007",
+   "c055",
+   "c028"
+  ]
+ },
+ {
+  "id": "c049",
+  "kind": "rewrite",
+  "verses": [
+   "7:21-23"
+  ],
+  "current": "Small aims bear small fruits; choose aims that endure.",
+  "blind": "Quick wants bring rewards that run out; aim some devotion at what lasts.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b141"
+  ]
+ },
+ {
+  "id": "b129",
+  "kind": "new",
+  "verses": [
+   "7:27-28"
+  ],
+  "current": null,
+  "blind": "Loosen the tug of like and dislike, and you start to see clearly.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b193"
+  ]
+ },
+ {
+  "id": "c050",
+  "kind": "rewrite",
+  "verses": [
+   "8:5-7"
+  ],
+  "current": "What you constantly think on, you become.",
+  "blind": "You become what you dwell on; keep what matters in mind as you work.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b192",
+   "c014",
+   "b142",
+   "c075",
+   "c033",
+   "c051"
+  ]
+ },
+ {
+  "id": "b131",
+  "kind": "new",
+  "verses": [
+   "8:8"
+  ],
+  "current": null,
+  "blind": "A wandering mind isn't a flaw; keep gently coming back to practice.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c041",
+   "b121",
+   "c043",
+   "c015"
+  ]
+ },
+ {
+  "id": "b132",
+  "kind": "new",
+  "verses": [
+   "8:12"
+  ],
+  "current": null,
+  "blind": "Before you try to focus, shut out the noise and gather your mind.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b107",
+   "c041",
+   "c038",
+   "c018",
+   "c012",
+   "b189"
+  ]
+ },
+ {
+  "id": "c051",
+  "kind": "rewrite",
+  "verses": [
+   "8:14"
+  ],
+  "current": "Practice a little every day; constancy makes hard things easy.",
+  "blind": "What you return to daily with full attention starts coming naturally.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c045",
+   "b094",
+   "c050",
+   "c038"
+  ]
+ },
+ {
+  "id": "b134",
+  "kind": "new",
+  "verses": [
+   "8:15-16"
+  ],
+  "current": null,
+  "blind": "Every high is temporary; don't expect the next milestone to settle you.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b102"
+  ]
+ },
+ {
+  "id": "b135",
+  "kind": "new",
+  "verses": [
+   "8:17-19"
+  ],
+  "current": null,
+  "blind": "Night always comes and day always returns; neither should panic you.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "c052",
+  "kind": "rewrite",
+  "verses": [
+   "9:1-2"
+  ],
+  "current": "Test wisdom in your own experience; do not take it on hearsay.",
+  "blind": "Deep things open up when you try them, not when you argue about them.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c048",
+   "b020",
+   "b197",
+   "c074",
+   "b190"
+  ]
+ },
+ {
+  "id": "b137",
+  "kind": "new",
+  "verses": [
+   "9:9"
+  ],
+  "current": null,
+  "blind": "Run a busy life without letting it run you; hold outcomes lightly.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b031",
+   "c011",
+   "b061",
+   "b055"
+  ]
+ },
+ {
+  "id": "b138",
+  "kind": "new",
+  "verses": [
+   "9:11"
+  ],
+  "current": null,
+  "blind": "Don't overlook what's precious just because it looks ordinary.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c058"
+  ]
+ },
+ {
+  "id": "b139",
+  "kind": "new",
+  "verses": [
+   "9:12"
+  ],
+  "current": null,
+  "blind": "Watch for empty hopes and busywork that leads nowhere.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b140",
+  "kind": "new",
+  "verses": [
+   "9:13-14"
+  ],
+  "current": null,
+  "blind": "Choose what you honor and keep your commitments even on off days.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b141",
+  "kind": "new",
+  "verses": [
+   "9:20-21"
+  ],
+  "current": null,
+  "blind": "If you only do good for rewards, you'll keep earning and needing more.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c081",
+   "b054",
+   "b155",
+   "c049"
+  ]
+ },
+ {
+  "id": "b142",
+  "kind": "new",
+  "verses": [
+   "9:22"
+  ],
+  "current": null,
+  "blind": "Give yourself to what matters most; what you need tends to arrive.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b211",
+   "b053",
+   "b081",
+   "b068",
+   "c050",
+   "b196"
+  ]
+ },
+ {
+  "id": "b143",
+  "kind": "new",
+  "verses": [
+   "9:23-24"
+  ],
+  "current": null,
+  "blind": "People who seek differently often want what you want; meet them kindly.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c056",
+   "b081",
+   "b162"
+  ]
+ },
+ {
+  "id": "b144",
+  "kind": "new",
+  "verses": [
+   "9:25"
+  ],
+  "current": null,
+  "blind": "You end up wherever your devotion points, so choose it carefully.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c075"
+  ]
+ },
+ {
+  "id": "c053",
+  "kind": "rewrite",
+  "verses": [
+   "9:26"
+  ],
+  "current": "What you give matters less than the heart behind it.",
+  "blind": "A flower or a glass of water given with real love is enough.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b029",
+   "c079",
+   "b211",
+   "b075",
+   "c080"
+  ]
+ },
+ {
+  "id": "c054",
+  "kind": "rewrite",
+  "verses": [
+   "9:27-28"
+  ],
+  "current": "Dedicate ordinary acts to something larger than yourself.",
+  "blind": "Do your work, meals and giving as an offering, and the burden lifts.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b174",
+   "b079",
+   "b261",
+   "c058"
+  ]
+ },
+ {
+  "id": "b147",
+  "kind": "new",
+  "verses": [
+   "9:29"
+  ],
+  "current": null,
+  "blind": "Hold no one in contempt and play no favorites.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "c055",
+  "kind": "rewrite",
+  "verses": [
+   "9:30-31"
+  ],
+  "current": "A sincere resolve to change soon remakes a person.",
+  "blind": "Your past isn't your verdict; a sincere turn toward good already counts.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b214",
+   "c048",
+   "b226"
+  ]
+ },
+ {
+  "id": "b149",
+  "kind": "new",
+  "verses": [
+   "9:32-33"
+  ],
+  "current": null,
+  "blind": "Where you come from doesn't limit where you can go.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b209"
+  ]
+ },
+ {
+  "id": "b150",
+  "kind": "new",
+  "verses": [
+   "10:1"
+  ],
+  "current": null,
+  "blind": "Share hard-won lessons out of real care, and people will actually hear.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b151",
+  "kind": "new",
+  "verses": [
+   "10:2"
+  ],
+  "current": null,
+  "blind": "Even the wisest don't know everything; hold your certainties humbly.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b152",
+  "kind": "new",
+  "verses": [
+   "10:4-5"
+  ],
+  "current": null,
+  "blind": "Meet joy and pain, praise and blame like weather, not like verdicts.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c003",
+   "c042"
+  ]
+ },
+ {
+  "id": "c056",
+  "kind": "rewrite",
+  "verses": [
+   "10:9"
+  ],
+  "current": "Keep company with those who seek what you seek.",
+  "blind": "Spend time with people who light up about what matters to you.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b143",
+   "b180",
+   "b175",
+   "b242",
+   "b081",
+   "c020"
+  ]
+ },
+ {
+  "id": "b154",
+  "kind": "new",
+  "verses": [
+   "10:10-11"
+  ],
+  "current": null,
+  "blind": "Keep giving steady, loving attention to what matters; clarity will come.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b088",
+   "b061"
+  ]
+ },
+ {
+  "id": "b155",
+  "kind": "new",
+  "verses": [
+   "10:17-18"
+  ],
+  "current": null,
+  "blind": "When something truly nourishes you, keep humbly asking for more.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b141",
+   "b165"
+  ]
+ },
+ {
+  "id": "b156",
+  "kind": "new",
+  "verses": [
+   "10:20"
+  ],
+  "current": null,
+  "blind": "Everyone carries the same deep worth as you; treat them that way.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c035",
+   "c028",
+   "b053"
+  ]
+ },
+ {
+  "id": "b157",
+  "kind": "new",
+  "verses": [
+   "10:32"
+  ],
+  "current": null,
+  "blind": "In a disagreement, look for what's true, not just a way to win.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b033",
+   "b014",
+   "b006",
+   "b008"
+  ]
+ },
+ {
+  "id": "b158",
+  "kind": "new",
+  "verses": [
+   "10:36"
+  ],
+  "current": null,
+  "blind": "Your resolve and goodness are the best of you; tend them with care.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c078",
+   "b106",
+   "b051"
+  ]
+ },
+ {
+  "id": "b159",
+  "kind": "new",
+  "verses": [
+   "10:38"
+  ],
+  "current": null,
+  "blind": "Win with wisdom, not force, and keep confidences by saying nothing.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c084",
+   "b234"
+  ]
+ },
+ {
+  "id": "c057",
+  "kind": "rewrite",
+  "verses": [
+   "10:41"
+  ],
+  "current": "See every excellence you meet as a glimpse of something greater.",
+  "blind": "See brilliance in anyone, yourself included, as borrowed, not owned.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c035",
+   "c058"
+  ]
+ },
+ {
+  "id": "b161",
+  "kind": "new",
+  "verses": [
+   "10:42"
+  ],
+  "current": null,
+  "blind": "Once you see the whole, stop collecting details and live by it.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b162",
+  "kind": "new",
+  "verses": [
+   "11:3-4"
+  ],
+  "current": null,
+  "blind": "Ask plainly for what you want, but let others judge if you're ready.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b008",
+   "b143"
+  ]
+ },
+ {
+  "id": "b163",
+  "kind": "new",
+  "verses": [
+   "11:8"
+  ],
+  "current": null,
+  "blind": "To grasp something bigger, be willing to borrow a new way of looking.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "c058",
+  "kind": "rewrite",
+  "verses": [
+   "11:12-14"
+  ],
+  "current": "Let what is vaster than you humble you.",
+  "blind": "When something vast fills you with wonder, let it humble you.",
+  "same_verses": [
+   "b164"
+  ],
+  "similar_meaning": [
+   "b164",
+   "b020",
+   "c054",
+   "b138",
+   "c057"
+  ]
+ },
+ {
+  "id": "b164",
+  "kind": "new",
+  "verses": [
+   "11:14"
+  ],
+  "current": null,
+  "blind": "When something truly amazes you, let it humble you.",
+  "same_verses": [
+   "c058"
+  ],
+  "similar_meaning": [
+   "c058",
+   "b020",
+   "b265"
+  ]
+ },
+ {
+  "id": "b165",
+  "kind": "new",
+  "verses": [
+   "11:24-25"
+  ],
+  "current": null,
+  "blind": "When something overwhelms you, say so plainly and ask for help.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c002",
+   "b046",
+   "b155"
+  ]
+ },
+ {
+  "id": "b166",
+  "kind": "new",
+  "verses": [
+   "11:29"
+  ],
+  "current": null,
+  "blind": "Notice what you rush toward; eagerness doesn't mean it's good for you.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b038"
+  ]
+ },
+ {
+  "id": "b167",
+  "kind": "new",
+  "verses": [
+   "11:31"
+  ],
+  "current": null,
+  "blind": "When something frightens you, turn toward it and ask what it is.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "c059",
+  "kind": "rewrite",
+  "verses": [
+   "11:32-34"
+  ],
+  "current": "Play your part fully; larger forces carry the outcome.",
+  "blind": "Much was set in motion before you; do your part well and without fear.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c082"
+  ]
+ },
+ {
+  "id": "c060",
+  "kind": "rewrite",
+  "verses": [
+   "11:41-44"
+  ],
+  "current": "When you see you have wronged someone, apologize fully and plainly.",
+  "blind": "Notice where you've taken a loved one for granted, and say sorry.",
+  "same_verses": [
+   "b170"
+  ],
+  "similar_meaning": [
+   "c002"
+  ]
+ },
+ {
+  "id": "b170",
+  "kind": "new",
+  "verses": [
+   "11:44"
+  ],
+  "current": null,
+  "blind": "Ask forgiveness humbly, and forgive like someone who loves you would.",
+  "same_verses": [
+   "c060"
+  ],
+  "similar_meaning": [
+   "c071"
+  ]
+ },
+ {
+  "id": "b171",
+  "kind": "new",
+  "verses": [
+   "11:45-46"
+  ],
+  "current": null,
+  "blind": "When something grand is too much, it's okay to ask for the familiar.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b172",
+  "kind": "new",
+  "verses": [
+   "11:49-51"
+  ],
+  "current": null,
+  "blind": "After a scare, a gentle, familiar presence helps; be that for others.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b173",
+  "kind": "new",
+  "verses": [
+   "11:53-54"
+  ],
+  "current": null,
+  "blind": "Some things can't be earned; only wholehearted love opens those doors.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b174",
+  "kind": "new",
+  "verses": [
+   "11:55"
+  ],
+  "current": null,
+  "blind": "Do your work for something bigger than yourself, and hold no grudges.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b050",
+   "b079",
+   "c054",
+   "c009",
+   "c082",
+   "b098"
+  ]
+ },
+ {
+  "id": "b175",
+  "kind": "new",
+  "verses": [
+   "12:3-4"
+  ],
+  "current": null,
+  "blind": "Keep your impulses in check and let the good of others guide you.",
+  "same_verses": [
+   "c061"
+  ],
+  "similar_meaning": [
+   "b071",
+   "b106",
+   "c056",
+   "c020",
+   "b062",
+   "c092"
+  ]
+ },
+ {
+  "id": "c061",
+  "kind": "rewrite",
+  "verses": [
+   "12:2-5"
+  ],
+  "current": "Hold to concrete practice over abstract ideals.",
+  "blind": "Give your ideals a concrete, personal shape you can actually relate to.",
+  "same_verses": [
+   "b175"
+  ],
+  "similar_meaning": []
+ },
+ {
+  "id": "c062",
+  "kind": "rewrite",
+  "verses": [
+   "12:9-11"
+  ],
+  "current": "When the ideal is out of reach, take the step within reach.",
+  "blind": "If the ideal is out of reach, take the next step you can manage.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b046",
+   "c092",
+   "b247"
+  ]
+ },
+ {
+  "id": "b178",
+  "kind": "new",
+  "verses": [
+   "12:12"
+  ],
+  "current": null,
+  "blind": "Letting go of how things turn out brings peace, and right away.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c006",
+   "b088",
+   "c092",
+   "b099",
+   "c033",
+   "b183"
+  ]
+ },
+ {
+  "id": "c063",
+  "kind": "rewrite",
+  "verses": [
+   "12:13-14"
+  ],
+  "current": "Meet everyone with friendship and compassion; hold no one in hatred.",
+  "blind": "Hate no one, be kind to everyone, and forgive easily.",
+  "same_verses": [
+   "b180"
+  ],
+  "similar_meaning": [
+   "c071",
+   "c066",
+   "b108",
+   "b227"
+  ]
+ },
+ {
+  "id": "b180",
+  "kind": "new",
+  "verses": [
+   "12:14"
+  ],
+  "current": null,
+  "blind": "Be content with what you have and stand firm in what you believe.",
+  "same_verses": [
+   "c063"
+  ],
+  "similar_meaning": [
+   "c075",
+   "c056",
+   "b062",
+   "b198",
+   "b211",
+   "b088"
+  ]
+ },
+ {
+  "id": "c064",
+  "kind": "rewrite",
+  "verses": [
+   "12:15"
+  ],
+  "current": "Neither be agitated by the world nor agitate it.",
+  "blind": "Don't stir up trouble for others, and don't get thrown by theirs.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b231",
+   "b218",
+   "c034",
+   "c065",
+   "b043",
+   "c024"
+  ]
+ },
+ {
+  "id": "b182",
+  "kind": "new",
+  "verses": [
+   "12:16"
+  ],
+  "current": null,
+  "blind": "Want little, and don't wear yourself out chasing every new scheme.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b183",
+  "kind": "new",
+  "verses": [
+   "12:17"
+  ],
+  "current": null,
+  "blind": "Let good news and bad news pass through you without taking over.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b102",
+   "c011",
+   "b198",
+   "b075",
+   "b241",
+   "b062"
+  ]
+ },
+ {
+  "id": "c065",
+  "kind": "rewrite",
+  "verses": [
+   "12:18-19"
+  ],
+  "current": "Let neither praise nor blame move you from your center.",
+  "blind": "Be the same person to friends and rivals, under praise or criticism.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b111",
+   "c064",
+   "b062",
+   "c037",
+   "b206",
+   "b075"
+  ]
+ },
+ {
+  "id": "b185",
+  "kind": "new",
+  "verses": [
+   "13:6-7"
+  ],
+  "current": null,
+  "blind": "Desire and resentment pass through you like weather; you needn't obey.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c086",
+   "b066",
+   "b205",
+   "c036",
+   "c016"
+  ]
+ },
+ {
+  "id": "c066",
+  "kind": "rewrite",
+  "verses": [
+   "13:8-12"
+  ],
+  "current": "Measure your wisdom in humility, patience, and self-restraint.",
+  "blind": "Stay humble, do no harm, forgive easily, and be straight with people.",
+  "same_verses": [
+   "b187",
+   "b188",
+   "b189",
+   "b190"
+  ],
+  "similar_meaning": [
+   "c071",
+   "c063",
+   "b227",
+   "c078",
+   "c077",
+   "b106"
+  ]
+ },
+ {
+  "id": "b187",
+  "kind": "new",
+  "verses": [
+   "13:9"
+  ],
+  "current": null,
+  "blind": "Face aging and loss honestly; it shrinks today's worries to real size.",
+  "same_verses": [
+   "c066"
+  ],
+  "similar_meaning": []
+ },
+ {
+  "id": "b188",
+  "kind": "new",
+  "verses": [
+   "13:10"
+  ],
+  "current": null,
+  "blind": "Love your family fully, but don't make them your whole identity.",
+  "same_verses": [
+   "c066"
+  ],
+  "similar_meaning": []
+ },
+ {
+  "id": "b189",
+  "kind": "new",
+  "verses": [
+   "13:11"
+  ],
+  "current": null,
+  "blind": "Make regular time to be alone and quiet, so you can hear yourself.",
+  "same_verses": [
+   "c066"
+  ],
+  "similar_meaning": [
+   "c038",
+   "b132"
+  ]
+ },
+ {
+  "id": "b190",
+  "kind": "new",
+  "verses": [
+   "13:12"
+  ],
+  "current": null,
+  "blind": "Real wisdom shows in how you live, not in how much you know.",
+  "same_verses": [
+   "c066"
+  ],
+  "similar_meaning": [
+   "c085",
+   "b020",
+   "c052",
+   "b086",
+   "c012"
+  ]
+ },
+ {
+  "id": "b191",
+  "kind": "new",
+  "verses": [
+   "13:21"
+  ],
+  "current": null,
+  "blind": "The world decides what happens; you decide how you take it.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b192",
+  "kind": "new",
+  "verses": [
+   "13:22"
+  ],
+  "current": null,
+  "blind": "Whatever you keep clinging to slowly shapes who you become.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c050"
+  ]
+ },
+ {
+  "id": "b193",
+  "kind": "new",
+  "verses": [
+   "13:23"
+  ],
+  "current": null,
+  "blind": "Before you react, step back into the part of you that simply watches.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b096",
+   "c041",
+   "c012",
+   "b129",
+   "c000"
+  ]
+ },
+ {
+  "id": "c067",
+  "kind": "rewrite",
+  "verses": [
+   "13:24-26"
+  ],
+  "current": "Many paths lead to understanding; take the one that fits.",
+  "blind": "Pick the path to growth that fits you; don't look down on anyone else's.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b214",
+   "c028",
+   "b081"
+  ]
+ },
+ {
+  "id": "b195",
+  "kind": "new",
+  "verses": [
+   "13:28-29"
+  ],
+  "current": null,
+  "blind": "See the same life in everyone; hurting others is hurting yourself.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c042",
+   "b005",
+   "b219",
+   "b095",
+   "c037",
+   "b006"
+  ]
+ },
+ {
+  "id": "b196",
+  "kind": "new",
+  "verses": [
+   "13:30"
+  ],
+  "current": null,
+  "blind": "Much of what you do runs on habit; seeing that gives you room to choose.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b076",
+   "b142"
+  ]
+ },
+ {
+  "id": "b197",
+  "kind": "new",
+  "verses": [
+   "13:32-33"
+  ],
+  "current": null,
+  "blind": "Like the sky, your deepest self isn't stained by what passes through.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c052",
+   "b020",
+   "b250",
+   "b092",
+   "c048",
+   "b201"
+  ]
+ },
+ {
+  "id": "b198",
+  "kind": "new",
+  "verses": [
+   "14:5-6"
+  ],
+  "current": null,
+  "blind": "Enjoy clarity and happiness without clinging to them.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b183",
+   "b088",
+   "c036",
+   "b041",
+   "c012",
+   "b034"
+  ]
+ },
+ {
+  "id": "b199",
+  "kind": "new",
+  "verses": [
+   "14:7"
+  ],
+  "current": null,
+  "blind": "Busyness can be restlessness; more activity isn't the same as progress.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c043"
+  ]
+ },
+ {
+  "id": "b200",
+  "kind": "new",
+  "verses": [
+   "14:8-9"
+  ],
+  "current": null,
+  "blind": "Fog and oversleeping cloud your judgment; name the slump to climb out.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b201",
+  "kind": "new",
+  "verses": [
+   "14:10"
+  ],
+  "current": null,
+  "blind": "Your mood keeps shifting; don't mistake today's mood for who you are.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b126",
+   "b205",
+   "b197",
+   "c069"
+  ]
+ },
+ {
+  "id": "c068",
+  "kind": "rewrite",
+  "verses": [
+   "14:11-13"
+  ],
+  "current": "Know which state is driving you: clarity, restlessness, or dullness.",
+  "blind": "Notice if you're clear, restless, or dull; naming it is half the fix.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c069"
+  ]
+ },
+ {
+  "id": "c069",
+  "kind": "rewrite",
+  "verses": [
+   "14:16-17"
+  ],
+  "current": "Judge an act by what it leaves behind, not by what it promises.",
+  "blind": "Restless striving ends in stress; calm clarity moves you forward.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c085",
+   "c027",
+   "c068",
+   "c043",
+   "b253",
+   "c010"
+  ]
+ },
+ {
+  "id": "b204",
+  "kind": "new",
+  "verses": [
+   "14:19-20"
+  ],
+  "current": null,
+  "blind": "See that it's the mood acting, not the real you, and step outside it.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b126"
+  ]
+ },
+ {
+  "id": "b205",
+  "kind": "new",
+  "verses": [
+   "14:22-23"
+  ],
+  "current": null,
+  "blind": "When a mood comes or goes, don't fight it or pine; let it pass.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b126",
+   "b201",
+   "c041",
+   "c074",
+   "b185",
+   "c064"
+  ]
+ },
+ {
+  "id": "b206",
+  "kind": "new",
+  "verses": [
+   "14:24-25"
+  ],
+  "current": null,
+  "blind": "Let praise and criticism land with the same steadiness.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b111",
+   "c065"
+  ]
+ },
+ {
+  "id": "c070",
+  "kind": "rewrite",
+  "verses": [
+   "15:1-4"
+  ],
+  "current": "Cut entangling habits at the root, not branch by branch.",
+  "blind": "You don't have to understand a tangle to cut it and let go.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b075",
+   "b040",
+   "c091",
+   "c081",
+   "b029",
+   "b092"
+  ]
+ },
+ {
+  "id": "b208",
+  "kind": "new",
+  "verses": [
+   "15:5"
+  ],
+  "current": null,
+  "blind": "Let go of pride and clinging, and you'll see where you're really going.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b072",
+   "b259"
+  ]
+ },
+ {
+  "id": "b209",
+  "kind": "new",
+  "verses": [
+   "15:7-8"
+  ],
+  "current": null,
+  "blind": "You carry your mind everywhere; a new place won't change you inside.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c065",
+   "c050",
+   "b149",
+   "b197"
+  ]
+ },
+ {
+  "id": "b210",
+  "kind": "new",
+  "verses": [
+   "15:10-11"
+  ],
+  "current": null,
+  "blind": "Effort alone isn't enough without honest inner work.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b244",
+   "b077",
+   "b076",
+   "c007"
+  ]
+ },
+ {
+  "id": "b211",
+  "kind": "new",
+  "verses": [
+   "15:19-20"
+  ],
+  "current": null,
+  "blind": "Give your whole heart to what truly matters; the rest falls into place.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b142",
+   "c075",
+   "c080",
+   "c053",
+   "b180",
+   "c048"
+  ]
+ },
+ {
+  "id": "c071",
+  "kind": "rewrite",
+  "verses": [
+   "16:1-3"
+  ],
+  "current": "Practice the quiet virtues: gentleness, modesty, forgiveness.",
+  "blind": "Be honest, gentle, slow to anger, and quick to forgive.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c063",
+   "c066",
+   "b170",
+   "b259",
+   "c078",
+   "c077"
+  ]
+ },
+ {
+  "id": "b213",
+  "kind": "new",
+  "verses": [
+   "16:4"
+  ],
+  "current": null,
+  "blind": "Watch for arrogance and harshness; they creep in and make you smaller.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b214",
+  "kind": "new",
+  "verses": [
+   "16:5"
+  ],
+  "current": null,
+  "blind": "When you see your flaws, don't despair; grow the good already in you.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c067",
+   "c055",
+   "b116",
+   "b175",
+   "b071"
+  ]
+ },
+ {
+  "id": "b215",
+  "kind": "new",
+  "verses": [
+   "16:7-9"
+  ],
+  "current": null,
+  "blind": "Beware the cynical voice that says nothing matters; it leads to harm.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b216",
+  "kind": "new",
+  "verses": [
+   "16:10-12"
+  ],
+  "current": null,
+  "blind": "Wanting without limit brings worry without end; loosen your grip.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b040",
+   "c086",
+   "b092"
+  ]
+ },
+ {
+  "id": "c072",
+  "kind": "rewrite",
+  "verses": [
+   "16:13-15"
+  ],
+  "current": "More never satisfies for long; notice the endless wanting.",
+  "blind": "Stop tallying what you got and what's next; that ledger never rests.",
+  "same_verses": [
+   "b218"
+  ],
+  "similar_meaning": [
+   "b027"
+  ]
+ },
+ {
+  "id": "b218",
+  "kind": "new",
+  "verses": [
+   "16:15-17"
+  ],
+  "current": null,
+  "blind": "Do good quietly, not for the pleasure of being seen doing it.",
+  "same_verses": [
+   "c072"
+  ],
+  "similar_meaning": [
+   "b226",
+   "c022",
+   "c064",
+   "c082",
+   "b061"
+  ]
+ },
+ {
+  "id": "b219",
+  "kind": "new",
+  "verses": [
+   "16:18-20"
+  ],
+  "current": null,
+  "blind": "Contempt for others is contempt for the same life that lives in you.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b195"
+  ]
+ },
+ {
+  "id": "c073",
+  "kind": "rewrite",
+  "verses": [
+   "16:21-22"
+  ],
+  "current": "Abandon lust, anger, and greed for liberation.",
+  "blind": "Step back from craving, anger, and greed; they lead to your own misery.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b072",
+   "b066",
+   "b259"
+  ]
+ },
+ {
+  "id": "c074",
+  "kind": "rewrite",
+  "verses": [
+   "16:23-24"
+  ],
+  "current": "When impulse argues loudest, follow tested wisdom.",
+  "blind": "Don't let passing urges decide; anchor your choices in trusted wisdom.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b038",
+   "c052",
+   "c090",
+   "b205",
+   "b175",
+   "b062"
+  ]
+ },
+ {
+  "id": "c075",
+  "kind": "rewrite",
+  "verses": [
+   "17:2-3"
+  ],
+  "current": "You become what you place your faith in; choose it with care.",
+  "blind": "You become what you devote yourself to, so choose your faith carefully.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b144",
+   "b180",
+   "b211",
+   "c090",
+   "c050",
+   "c047"
+  ]
+ },
+ {
+  "id": "b223",
+  "kind": "new",
+  "verses": [
+   "17:4"
+  ],
+  "current": null,
+  "blind": "Your heroes show where you're heading, so admire people who are good.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b224",
+  "kind": "new",
+  "verses": [
+   "17:5-6"
+  ],
+  "current": null,
+  "blind": "Discipline isn't punishment; pushing your body to extremes hurts you.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b231",
+   "c086"
+  ]
+ },
+ {
+  "id": "c076",
+  "kind": "rewrite",
+  "verses": [
+   "17:8-10"
+  ],
+  "current": "Eat what builds life and cheerfulness, not what burns or deadens.",
+  "blind": "Eat fresh, wholesome food that leaves you strong and cheerful.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b104",
+   "c036"
+  ]
+ },
+ {
+  "id": "b226",
+  "kind": "new",
+  "verses": [
+   "17:11-13"
+  ],
+  "current": null,
+  "blind": "Do good because it's right, not for reward or applause.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c079",
+   "b218",
+   "c047",
+   "b071",
+   "c055",
+   "c064"
+  ]
+ },
+ {
+  "id": "b227",
+  "kind": "new",
+  "verses": [
+   "17:14"
+  ],
+  "current": null,
+  "blind": "Respect those who guided you, deal straightforwardly, and harm no one.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c066",
+   "c063"
+  ]
+ },
+ {
+  "id": "c077",
+  "kind": "rewrite",
+  "verses": [
+   "17:15"
+  ],
+  "current": "Speak only what is true, kind, useful, and calm.",
+  "blind": "Speak in ways that are true, kind, helpful, and calming.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c078",
+   "b088",
+   "c066",
+   "c071",
+   "b070",
+   "c092"
+  ]
+ },
+ {
+  "id": "c078",
+  "kind": "rewrite",
+  "verses": [
+   "17:16"
+  ],
+  "current": "Discipline the mind itself: calm, kind, and honest thought.",
+  "blind": "Tend your inner life: a calm mind, a kind heart, clean intentions.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c010",
+   "c018",
+   "c077",
+   "c066",
+   "b082",
+   "b158"
+  ]
+ },
+ {
+  "id": "b230",
+  "kind": "new",
+  "verses": [
+   "17:17-18"
+  ],
+  "current": null,
+  "blind": "Discipline done for praise fades; practice it for its own sake.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b231",
+  "kind": "new",
+  "verses": [
+   "17:19"
+  ],
+  "current": null,
+  "blind": "Don't let discipline become self-punishment or a weapon against others.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c064",
+   "b224",
+   "b006"
+  ]
+ },
+ {
+  "id": "c079",
+  "kind": "rewrite",
+  "verses": [
+   "17:20-22"
+  ],
+  "current": "Give because it is right, not for what returns to you.",
+  "blind": "Give freely to those in need, expecting nothing back.",
+  "same_verses": [
+   "b233"
+  ],
+  "similar_meaning": [
+   "b226",
+   "c019",
+   "c053",
+   "b081",
+   "b004"
+  ]
+ },
+ {
+  "id": "b233",
+  "kind": "new",
+  "verses": [
+   "17:22"
+  ],
+  "current": null,
+  "blind": "How you give matters; help given with condescension wounds.",
+  "same_verses": [
+   "c079"
+  ],
+  "similar_meaning": []
+ },
+ {
+  "id": "b234",
+  "kind": "new",
+  "verses": [
+   "17:24-25"
+  ],
+  "current": null,
+  "blind": "Begin with clear intention, then work without clutching at rewards.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b031",
+   "b077",
+   "c082",
+   "c007",
+   "b159",
+   "b079"
+  ]
+ },
+ {
+  "id": "c080",
+  "kind": "rewrite",
+  "verses": [
+   "17:28"
+  ],
+  "current": "Only what is done with sincerity counts.",
+  "blind": "Put your heart into what you give or do; half-hearted gestures fade.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b211",
+   "c053"
+  ]
+ },
+ {
+  "id": "c081",
+  "kind": "rewrite",
+  "verses": [
+   "18:5-6"
+  ],
+  "current": "When burdened, drop the attachment, not the work.",
+  "blind": "Keep doing good, but stop keeping score of what you get back.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b141",
+   "b237",
+   "b109",
+   "c070",
+   "c086",
+   "b055"
+  ]
+ },
+ {
+  "id": "b237",
+  "kind": "new",
+  "verses": [
+   "18:7-8"
+  ],
+  "current": null,
+  "blind": "Dropping a duty because it's hard isn't letting go; it's avoidance.",
+  "same_verses": [
+   "c082"
+  ],
+  "similar_meaning": [
+   "c086",
+   "c081"
+  ]
+ },
+ {
+  "id": "c082",
+  "kind": "rewrite",
+  "verses": [
+   "18:7-10"
+  ],
+  "current": "Do what ought to be done, pleasant or not.",
+  "blind": "Some things are simply yours to do; do them fully, without bargaining.",
+  "same_verses": [
+   "b237",
+   "b239"
+  ],
+  "similar_meaning": [
+   "b261",
+   "b076",
+   "c034",
+   "b234",
+   "b053",
+   "b174"
+  ]
+ },
+ {
+  "id": "b239",
+  "kind": "new",
+  "verses": [
+   "18:10"
+  ],
+  "current": null,
+  "blind": "Dull tasks and fun tasks alike just need doing; stop sorting them.",
+  "same_verses": [
+   "c082"
+  ],
+  "similar_meaning": []
+ },
+ {
+  "id": "b240",
+  "kind": "new",
+  "verses": [
+   "18:11"
+  ],
+  "current": null,
+  "blind": "You can't stop acting — but you can stop clutching at how it turns out.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b040"
+  ]
+ },
+ {
+  "id": "b241",
+  "kind": "new",
+  "verses": [
+   "18:14-16"
+  ],
+  "current": null,
+  "blind": "Every outcome has many causes; don't claim all the credit or blame.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c023",
+   "b075",
+   "b183",
+   "b102",
+   "c065"
+  ]
+ },
+ {
+  "id": "b242",
+  "kind": "new",
+  "verses": [
+   "18:20-21"
+  ],
+  "current": null,
+  "blind": "Look for what you share with people before what sets you apart.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b070",
+   "c056",
+   "c029",
+   "c000"
+  ]
+ },
+ {
+  "id": "b243",
+  "kind": "new",
+  "verses": [
+   "18:22"
+  ],
+  "current": null,
+  "blind": "Don't mistake one detail for the whole picture of a person.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b244",
+  "kind": "new",
+  "verses": [
+   "18:23-24"
+  ],
+  "current": null,
+  "blind": "Work done without craving or resentment sustains you.",
+  "same_verses": [
+   "c083"
+  ],
+  "similar_meaning": [
+   "c033",
+   "b031",
+   "b210",
+   "b198",
+   "b099"
+  ]
+ },
+ {
+  "id": "c083",
+  "kind": "rewrite",
+  "verses": [
+   "18:23-25"
+  ],
+  "current": "Before committing, weigh consequences, cost, and your capacity.",
+  "blind": "Before you dive in, ask what it will cost and who it might hurt.",
+  "same_verses": [
+   "b244"
+  ],
+  "similar_meaning": [
+   "b017"
+  ]
+ },
+ {
+  "id": "c084",
+  "kind": "rewrite",
+  "verses": [
+   "18:26"
+  ],
+  "current": "Work with enthusiasm and firmness, unmoved by success or failure.",
+  "blind": "Bring grit and enthusiasm, and don't let a win or loss knock you off.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b031",
+   "b159"
+  ]
+ },
+ {
+  "id": "b247",
+  "kind": "new",
+  "verses": [
+   "18:28"
+  ],
+  "current": null,
+  "blind": "When procrastination and gloom set in, take one small step anyway.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c062"
+  ]
+ },
+ {
+  "id": "c085",
+  "kind": "rewrite",
+  "verses": [
+   "18:30"
+  ],
+  "current": "Wisdom is knowing what to do and what to leave undone.",
+  "blind": "Real clarity is knowing what to do and what to leave alone.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c012",
+   "b190",
+   "c010",
+   "b086",
+   "b198",
+   "c069"
+  ]
+ },
+ {
+  "id": "b249",
+  "kind": "new",
+  "verses": [
+   "18:32"
+  ],
+  "current": null,
+  "blind": "When you're low, distrust logic that makes the wrong thing look right.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b089"
+  ]
+ },
+ {
+  "id": "b250",
+  "kind": "new",
+  "verses": [
+   "18:33-34"
+  ],
+  "current": null,
+  "blind": "Real determination steadies your mind; it isn't clinging to your wants.",
+  "same_verses": [
+   "c086"
+  ],
+  "similar_meaning": [
+   "b034",
+   "b092",
+   "b197",
+   "c044",
+   "b198",
+   "b109"
+  ]
+ },
+ {
+  "id": "c086",
+  "kind": "rewrite",
+  "verses": [
+   "18:33-35"
+  ],
+  "current": "Release fear, grief, and idleness; holding them is not strength.",
+  "blind": "Refusing to let go of fear or grief isn't strength; it's being stuck.",
+  "same_verses": [
+   "b250"
+  ],
+  "similar_meaning": [
+   "b237",
+   "b092",
+   "b185",
+   "b109",
+   "b072",
+   "b224"
+  ]
+ },
+ {
+  "id": "c087",
+  "kind": "rewrite",
+  "verses": [
+   "18:37-39"
+  ],
+  "current": "The best happiness is poison at first and nectar in the end.",
+  "blind": "Choose joys that are hard at first and sweet later, not the reverse.",
+  "same_verses": [
+   "b253"
+  ],
+  "similar_meaning": []
+ },
+ {
+  "id": "b253",
+  "kind": "new",
+  "verses": [
+   "18:39"
+  ],
+  "current": null,
+  "blind": "Zoning out and oversleeping feel like comfort but leave you duller.",
+  "same_verses": [
+   "c087"
+  ],
+  "similar_meaning": [
+   "c069"
+  ]
+ },
+ {
+  "id": "b254",
+  "kind": "new",
+  "verses": [
+   "18:40"
+  ],
+  "current": null,
+  "blind": "Everyone swings between clarity and sluggishness; be patient with all.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "c088",
+  "kind": "rewrite",
+  "verses": [
+   "18:45-46"
+  ],
+  "current": "Your own work, done wholeheartedly, is itself a form of devotion.",
+  "blind": "Doing your own everyday work wholeheartedly is how you grow.",
+  "same_verses": [],
+  "similar_meaning": [
+   "c045",
+   "c033"
+  ]
+ },
+ {
+  "id": "b256",
+  "kind": "new",
+  "verses": [
+   "18:47"
+  ],
+  "current": null,
+  "blind": "Better your own path walked imperfectly than another's imitated well.",
+  "same_verses": [
+   "c089"
+  ],
+  "similar_meaning": [
+   "c025"
+  ]
+ },
+ {
+  "id": "c089",
+  "kind": "rewrite",
+  "verses": [
+   "18:47-48"
+  ],
+  "current": "Fulfill your duty despite its imperfections.",
+  "blind": "All work has flaws, as fire has smoke; don't quit just for imperfection.",
+  "same_verses": [
+   "b256"
+  ],
+  "similar_meaning": [
+   "c025"
+  ]
+ },
+ {
+  "id": "b258",
+  "kind": "new",
+  "verses": [
+   "18:51-52"
+  ],
+  "current": null,
+  "blind": "Make room for quiet, eat moderately, and guard your words.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b259",
+  "kind": "new",
+  "verses": [
+   "18:53-54"
+  ],
+  "current": null,
+  "blind": "Loosen your grip on pride, anger, and greed, and you'll find calm.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b072",
+   "b208",
+   "c071",
+   "c073"
+  ]
+ },
+ {
+  "id": "b260",
+  "kind": "new",
+  "verses": [
+   "18:58"
+  ],
+  "current": null,
+  "blind": "Don't let pride stop you from listening to good advice.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b062",
+   "b033",
+   "c090",
+   "c065",
+   "b175",
+   "b102"
+  ]
+ },
+ {
+  "id": "b261",
+  "kind": "new",
+  "verses": [
+   "18:59-60"
+  ],
+  "current": null,
+  "blind": "If something is truly yours to do, take it up willingly.",
+  "same_verses": [
+   "c024"
+  ],
+  "similar_meaning": [
+   "c082",
+   "b053",
+   "b076",
+   "b049",
+   "c054",
+   "c034"
+  ]
+ },
+ {
+  "id": "c090",
+  "kind": "rewrite",
+  "verses": [
+   "18:63"
+  ],
+  "current": "Take in wise counsel fully; then decide for yourself.",
+  "blind": "Take in good advice, think it through, then make your own choice.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b062",
+   "b260",
+   "c075",
+   "c002",
+   "b046",
+   "b033"
+  ]
+ },
+ {
+  "id": "c091",
+  "kind": "rewrite",
+  "verses": [
+   "18:64-66"
+  ],
+  "current": "Do what you can; let go of the rest.",
+  "blind": "You don't have to carry every worry alone; set it down and trust.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b106",
+   "b055",
+   "c070",
+   "c082"
+  ]
+ },
+ {
+  "id": "b264",
+  "kind": "new",
+  "verses": [
+   "18:67"
+  ],
+  "current": null,
+  "blind": "Don't pour what matters most into someone who only wants to mock it.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "b265",
+  "kind": "new",
+  "verses": [
+   "18:68-69"
+  ],
+  "current": null,
+  "blind": "Pass on what truly helped you to someone eager to learn.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b070",
+   "b164"
+  ]
+ },
+ {
+  "id": "b266",
+  "kind": "new",
+  "verses": [
+   "18:72-73"
+  ],
+  "current": null,
+  "blind": "Once your doubts are genuinely cleared up, stop deliberating and act.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b033",
+   "b046",
+   "b055"
+  ]
+ },
+ {
+  "id": "b267",
+  "kind": "new",
+  "verses": [
+   "18:76-77"
+  ],
+  "current": null,
+  "blind": "Return often to the moments that changed you; they renew your joy.",
+  "same_verses": [],
+  "similar_meaning": []
+ },
+ {
+  "id": "c092",
+  "kind": "rewrite",
+  "verses": [
+   "18:78"
+  ],
+  "current": "Where wisdom and effort come together, things go well.",
+  "blind": "Seek good guidance, then do your part with skill.",
+  "same_verses": [],
+  "similar_meaning": [
+   "b178",
+   "b175",
+   "c002",
+   "b062",
+   "c090",
+   "c062"
+  ]
+ }
+]
