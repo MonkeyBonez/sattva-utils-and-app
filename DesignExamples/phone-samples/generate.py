@@ -49,7 +49,7 @@ def swap(old, new):
 swap("            Spacer()\n            guidanceButtonView\n", """            Spacer()
             Button { showingSamplePicker = true } label: { actionIcon(systemName: "list.bullet") }
                 .accessibilityLabel("Choose a lesson")
-                .sheet(isPresented: $showingSamplePicker) { SamplePicker { viewModel.setToVerseOfDay() } }
+                .sheet(isPresented: $showingSamplePicker) { SamplePicker(isOnExplanation: pager.isOnExplanation) { viewModel.setToVerseOfDay() } }
 """)
 swap("    @State private var showGuidanceSheet: Bool = false\n", "    @State private var showGuidanceSheet: Bool = false\n    @State private var showingSamplePicker = false\n")
 swap("begin(VerseLessonMap.index(chapter: verse.chapterNumber, verse: verse.verseNumber).flatMap {", "begin(Optional(SampleLesson.current.id).flatMap {")
@@ -59,7 +59,7 @@ swap("|| showingBookmarkList { return }", "|| showingBookmarkList || showingSamp
 # The fourth sample: the wheel opens onto the explanation.
 swap("                case .page:\n                    ExplanationPage(", """                case .page where isWheelSample:
                     let dx = geo.frame(in: .named("scroll")).minX
-                    ExplanationPage(explanation: explanation, colors: colors, top: 40, bottom: 100, onDefine: showDefinition)
+                    SpecialExplanationPage(explanation: explanation, colors: colors, onDefine: showDefinition)
                         .modifier(RevealedByWheel(wheel: wheel, session: session))
                         .offset(x: -dx)
                         .opacity(abs(dx) < geo.size.width - 0.5 ? 1 : 0)
@@ -77,5 +77,27 @@ swap("                .opacity(isUnderSheet ? 0 : 1)\n", """                .opa
                          ? max(0, 1 - 1.6 * abs(dx) / max(screenWidth, 1)) : 1)
 """)
 swap("        wheel.reset()\n", "        wheel.reset()\n        WheelOpening.shared.reset()\n")
+swap("            background.ignoresSafeArea()\n", """            background.ignoresSafeArea()
+            if isWheelSample, let session {
+                OpeningBackdrop(wheel: wheel, session: session, diameter: wheelDiameter, ink: foregroundColor,
+                                topInset: screenHeight - pageHeight - safeAreaBottom)
+            }
+""")
+assert view.count("        .foregroundStyle(foregroundColor)\n") == 2
+view = view.replace("        .foregroundStyle(foregroundColor)\n", "        .modifier(PageInk(color: foregroundColor, wheel: wheel, session: session))\n")
+swap("        .allowsHitTesting(!pager.isAnimating)\n", "        .allowsHitTesting(!pager.isAnimating)\n        .statusBarHidden(isWheelSample && WheelOpening.shared.look == .night && pager.isOnExplanation)\n")
+# The explanation stays in the book after the reader goes on, so that they can come back to it.
+swap("            wheel.showBriefly()\n        } else {\n            begin(nil)\n", """            if isWheelSample, pager.selectedIndex == session.verses.upperBound { WheelOpening.shared.settledBefore() }
+            wheel.showBriefly()
+        } else if isWheelSample {
+            if pager.selectedIndex > session.verses.upperBound { WheelOpening.shared.settledAfter() }
+            wheel.hide()
+        } else {
+            begin(nil)
+""")
+swap("            } else if forward {\n", """            } else if isWheelSample, pager.isOnExplanation, forward, WheelOpening.shared.hurry() {
+                return
+            } else if forward {
+""")
 (OUT / "VerseView.swift").write_text(view)
 print(len(lessons), "lessons")

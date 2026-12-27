@@ -3,55 +3,104 @@ import SwiftUI
 let sampleKind = Bundle.main.object(forInfoDictionaryKey: "SampleKind") as? String ?? "sheet"
 var isWheelSample: Bool { sampleKind == "wheel" }
 
-/// Four ways for the wheel to open onto the explanation.
-enum OpeningStyle: String, CaseIterable, Identifiable {
-    case fillThenOpen, spinThenOpen, openThenFill, together
+/// What happens after the first time, when the reader goes back to the verse and in again.
+enum Reentry: String, CaseIterable, Identifiable {
+    case follow, open, replay
     var id: String { rawValue }
-
     var name: String {
         switch self {
-        case .fillThenOpen: "A. Completes, then opens"
-        case .spinThenOpen: "B. Completes, spins, opens by itself"
-        case .openThenFill: "C. Opens, then completes"
-        case .together: "D. Completes while it opens"
+        case .follow: "1. Follows your finger"
+        case .open: "2. Already open"
+        case .replay: "3. Plays again"
         }
     }
-
     var detail: String {
         switch self {
-        case .fillThenOpen: "Your swipe fills the wheel, then carries you through its center"
-        case .spinThenOpen: "Your swipe fills it, it spins once, then takes you through its center"
-        case .openThenFill: "It frames the page, then its last step fills in around the text"
-        case .together: "Your swipe does both, and the wheel keeps turning behind the text"
+        case .follow: "The wheel opens and closes with the swipe, without the spin"
+        case .open: "The page fades in and out, without the wheel"
+        case .replay: "The wheel spins and opens every time"
         }
     }
-
-    /// The reader goes through the hub, so nothing of the wheel is left on the page.
-    var goesThrough: Bool { self == .fillThenOpen || self == .spinThenOpen }
 }
 
+enum PageLook: String, CaseIterable, Identifiable {
+    case plain, feather, frame, hub, night
+    var id: String { rawValue }
+    var name: String {
+        switch self {
+        case .plain: "1. Plain"
+        case .feather: "2. Feather"
+        case .frame: "3. Framed page"
+        case .hub: "4. Inside the wheel"
+        case .night: "5. Another world"
+        }
+    }
+    var detail: String {
+        switch self {
+        case .plain: "As it is now"
+        case .feather: "The logo on top, with everything centered"
+        case .frame: "A fine border with the logo set into it"
+        case .hub: "The wheel's center glows and turns slowly around the page"
+        case .night: "The wheel's center opens onto the opposite color"
+        }
+    }
+}
+
+/// The wheel fills with the swipe, spins once, then carries the reader through its center.
 @MainActor @Observable
 final class WheelOpening {
     static let shared = WheelOpening()
-    var style = OpeningStyle(rawValue: UserDefaults.standard.string(forKey: "opening_style") ?? "") ?? .fillThenOpen {
-        didSet { UserDefaults.standard.set(style.rawValue, forKey: "opening_style") }
+    var reentry = Reentry(rawValue: UserDefaults.standard.string(forKey: "reentry") ?? "") ?? .follow {
+        didSet { UserDefaults.standard.set(reentry.rawValue, forKey: "reentry") }
     }
-    // Seconds spent on the explanation. They stop, and don't restart, when the reader swipes away.
+    var look = PageLook(rawValue: UserDefaults.standard.string(forKey: "page_look") ?? "") ?? .feather {
+        didSet { UserDefaults.standard.set(look.rawValue, forKey: "page_look") }
+    }
+
+    private static let spinTime = 1.0
+    private static let openTime = 1.1
+    // Seconds spent on the explanation. They stop while the reader is swiping.
     @ObservationIgnored private var start: Date?
     @ObservationIgnored private var before = 0.0
     @ObservationIgnored private var seconds = 0.0
+    /// The wheel has opened once in this lesson.
+    var hasOpened: Bool { seconds >= Self.spinTime + Self.openTime }
 
-    func reset() { start = nil; before = 0; seconds = 0 }
+    func reset() { set(0) }
+
+    private func set(_ value: Double) { start = nil; before = value; seconds = value }
+
+    /// Back on the verse. An opening that was cut short starts over next time.
+    func settledBefore() {
+        if !hasOpened || reentry == .replay { reset() }
+    }
+
+    /// On past the explanation: coming back finds it open, even if the reader skipped the opening.
+    func settledAfter() { set(Self.spinTime + Self.openTime) }
+
+    /// A tap during the spin goes straight to the opening. False when there is nothing to hurry.
+    func hurry() -> Bool {
+        guard !hasOpened else { return false }
+        if seconds < Self.spinTime { before += Self.spinTime - seconds; seconds = Self.spinTime }
+        return true
+    }
 
     struct Phase {
         /// How much of the last step is filled.
         var fill = 0.0
         /// From its place above the verse to the middle of the screen.
         var center = 0.0
-        /// From there to its full size.
+        /// From there to its hub filling the screen.
         var open = 0.0
-        var opacity = 1.0
-        var text: Double { ease((open - 0.55) / 0.45) }
+        var wheelOpacity = 1.0
+        var page = 0.0
+        /// The page's own color, when it is behind the page rather than inside the hub.
+        var backdrop = 0.0
+        var pageScale = 1.0
+        /// The first time, the wheel stops in the middle to spin.
+        var pausesInMiddle = true
+        /// Degrees.
+        var spin = 0.0
     }
 
     func phase(wheel: LessonWheel, session: LessonSession, at date: Date) -> Phase {
@@ -59,39 +108,54 @@ final class WheelOpening {
             if since != start { start = since; before = seconds }
             seconds = max(before + date.timeIntervalSince(since), 0)
         }
-        let isLeaving = wheel.position > session.explanationPosition
         let near = max(0, 1 - abs(wheel.position - session.explanationPosition))
+        let isPast = wheel.position > session.explanationPosition
+        let fades = ease((near - 0.45) / 0.55)
         var phase = Phase()
-        switch style {
-        case .fillThenOpen:
-            phase.fill = ease(near / 0.4)
-            phase.open = ease((near - 0.35) / 0.65)
-            phase.center = phase.open
-        case .spinThenOpen:
+        if hasOpened, isPast || reentry != .follow {
+            // No shrinking: the page fades, and before it, the small wheel is back in its place.
+            phase.page = fades
+            phase.backdrop = fades
             phase.fill = ease(near)
-            phase.center = ease(near)
-            phase.open = ease((seconds - 1.0) / 1.1) * ease(near)
-        case .openThenFill:
-            phase.open = ease(near)
+            phase.wheelOpacity = isPast ? 0 : ease((0.45 - near) / 0.45)
+        } else if hasOpened {
+            phase.fill = ease(near / 0.35)
+            phase.open = ease((near - 0.2) / 0.8)
             phase.center = phase.open
-            phase.fill = ease((seconds - 0.1) / 0.9) * ease(near)
-        case .together:
-            phase.fill = near
-            phase.open = ease(near)
-            phase.center = phase.open
-        }
-        if isLeaving {
-            // Back to its place, still complete, and gone by the time the next verse arrives.
-            phase.fill = 1
-            phase.opacity = ease(near / 0.35)
+            phase.pausesInMiddle = false
+            phase.page = ease((phase.open - 0.72) / 0.28)
+            phase.pageScale = 0.7 + 0.3 * phase.open
+        } else {
+            let opened = ease((seconds - Self.spinTime) / Self.openTime)
+            phase.fill = isPast ? 1 : ease(near)
+            phase.spin = LessonWheel.spin(after: seconds, quickTurn: true)
+            phase.center = isPast ? 1 : ease(near)
+            phase.open = isPast ? opened : opened * ease(near)
+            phase.page = ease((phase.open - 0.55) / 0.45) * fades
+            phase.pageScale = 0.7 + 0.3 * phase.open
+            if isPast { phase.wheelOpacity = fades }
         }
         return phase
+    }
+
+    /// Where the wheel is drawn, and its outer ring's radius.
+    static func place(_ phase: Phase, diameter: CGFloat, topInset: CGFloat, in size: CGSize) -> (center: CGPoint, radius: CGFloat) {
+        let small = diameter / 2 / 1.17
+        let middle = phase.pausesInMiddle ? size.width * 0.36 : small
+        let large = 90 * hypot(size.width, size.height) / 2 * 1.15 / 15 // the hub is wider than the screen
+        let restingY = topInset + LessonWheel.topPadding + diameter / 2
+        return (CGPoint(x: size.width / 2, y: restingY + (size.height / 2 - restingY) * phase.center),
+                small * pow(middle / small, phase.center) * pow(large / middle, phase.open))
     }
 }
 
 private func ease(_ x: Double) -> Double {
     let t = min(max(x, 0), 1)
     return t * t * (3 - 2 * t)
+}
+
+private func circle(_ x: Double, _ y: Double, _ r: Double) -> Path {
+    Path(ellipseIn: CGRect(x: x - r, y: y - r, width: 2 * r, height: 2 * r))
 }
 
 /// `LessonWheelView`, drawn on the whole screen so that it can grow past its edges.
@@ -110,7 +174,7 @@ struct OpeningWheelView: View {
             Canvas { context, size in
                 draw(phase, at: timeline.date, in: &context, size: size)
             }
-            .opacity(phase.opacity)
+            .opacity(phase.wheelOpacity)
         }
         .ignoresSafeArea()
         .opacity(wheel.position > session.explanationPosition ? 1 : session.presence(at: wheel.position))
@@ -121,23 +185,13 @@ struct OpeningWheelView: View {
     }
 
     private func draw(_ phase: WheelOpening.Phase, at date: Date, in context: inout GraphicsContext, size: CGSize) {
-        let style = opening.style
         let small = diameter / 2 / 1.17
-        let corner = hypot(size.width, size.height) / 2
-        let large: CGFloat = switch style {
-        case .fillThenOpen, .spinThenOpen: 90 * corner * 1.15 / 15 // the hub is wider than the screen
-        case .openThenFill: 90 / 102 * (size.height / 2 - 16) // the rim runs along the top and bottom
-        case .together: size.width * 1.9 // the inner circles are around the text
-        }
-        let middle = style == .spinThenOpen ? size.width * 0.36 : small
-        let radius = small * pow(middle / small, phase.center) * pow(large / middle, phase.open)
+        let (center, radius) = WheelOpening.place(phase, diameter: diameter, topInset: topInset, in: size)
         let scale = radius / 90
-        let restingY = topInset + LessonWheel.topPadding + diameter / 2
-        context.translateBy(x: size.width / 2, y: restingY + (size.height / 2 - restingY) * phase.center)
+        context.translateBy(x: center.x, y: center.y)
         context.scaleBy(x: scale, y: scale)
 
-        // Behind text it is only a trace; on the way through, the last of it clears the page.
-        let ink = style.goesThrough ? 1 - ease((phase.open - 0.6) / 0.4) : 1 - 0.85 * phase.text
+        let ink = 1 - ease((phase.open - 0.6) / 0.4) // the last of it clears the page
         let weight = 1.5 * pow(78 / radius, 0.7)
         let bright = pow(small / radius, 0.7)
         let rimWidth = 4 * min(max(radius / 60, 0.7), 1) / scale
@@ -149,17 +203,16 @@ struct OpeningWheelView: View {
         let step = 360 / Double(steps)
         let gap = min(13, step * 0.4)
         let rimStyle = StrokeStyle(lineWidth: rimWidth, lineCap: .round)
-        let rimInk = style == .openThenFill ? 1 - 0.45 * phase.fill : ink
         for i in 0..<steps {
             let start = Double(i) * step + gap / 2, sweep = step - gap
-            context.stroke(arc(102, from: start, sweep: sweep), with: .color(color.opacity(0.2 * rimInk)), style: rimStyle)
+            context.stroke(arc(102, from: start, sweep: sweep), with: .color(color.opacity(0.2 * ink)), style: rimStyle)
             let fill = min(max(progress * Double(steps) - Double(i), 0), 1)
-            if fill > 0 { context.stroke(arc(102, from: start, sweep: sweep * fill), with: .color(color.opacity(rimInk)), style: rimStyle) }
+            if fill > 0 { context.stroke(arc(102, from: start, sweep: sweep * fill), with: .color(color.opacity(ink)), style: rimStyle) }
         }
 
         let turn = progress * 360
         let onPage = max(0, 1 - abs(wheel.position - session.explanationPosition))
-        context.rotate(by: .degrees(turn + wheel.spinAngle(at: date) * onPage + (style == .spinThenOpen ? 0 : phase.open * 60)))
+        context.rotate(by: .degrees(turn + (phase.pausesInMiddle ? phase.spin * onPage : phase.open * 60)))
         let faint = GraphicsContext.Shading.color(color.opacity(0.4 * ink))
         for (r, width) in [(90.0, 0.5), (75, 0.3), (30, 0.4), (15, 0.3)] {
             context.stroke(circle(0, 0, r), with: faint, lineWidth: width * weight)
@@ -187,13 +240,86 @@ struct OpeningWheelView: View {
         }
     }
 
-    private func circle(_ x: Double, _ y: Double, _ r: Double) -> Path {
-        Path(ellipseIn: CGRect(x: x - r, y: y - r, width: 2 * r, height: 2 * r))
-    }
-
     private func arc(_ r: CGFloat, from start: Double, sweep: Double) -> Path {
         Path { $0.addArc(center: .zero, radius: r, startAngle: .degrees(start - 90),
                          endAngle: .degrees(start + sweep - 90), clockwise: false) }
+    }
+}
+
+/// Behind the pages: what the wheel's center opens onto.
+struct OpeningBackdrop: View {
+    @Environment(\.colorScheme) private var colorScheme
+    let wheel: LessonWheel
+    let session: LessonSession
+    let diameter: CGFloat
+    let ink: Color
+    let topInset: CGFloat
+    private let opening = WheelOpening.shared
+
+    var body: some View {
+        if opening.look == .night || opening.look == .hub {
+            TimelineView(.animation) { timeline in
+                let phase = opening.phase(wheel: wheel, session: session, at: timeline.date)
+                Canvas { context, size in
+                    if opening.look == .night { night(phase, &context, size) } else { hub(phase, timeline.date, &context, size) }
+                }
+            }
+            .ignoresSafeArea()
+            .allowsHitTesting(false)
+            .accessibilityHidden(true)
+        }
+    }
+
+    private func night(_ phase: WheelOpening.Phase, _ context: inout GraphicsContext, _ size: CGSize) {
+        let paper = colorScheme == .light ? GraphicsContext.Shading.linearGradient(
+            Gradient(colors: [AppColors.greenPeacock, AppColors.bluePeacock]), startPoint: .zero, endPoint: CGPoint(x: 0, y: size.height))
+            : .color(AppColors.parchment)
+        if phase.backdrop > 0 {
+            context.opacity = phase.backdrop
+            context.fill(Path(CGRect(origin: .zero, size: size)), with: paper)
+        } else if phase.open > 0 {
+            let (center, radius) = WheelOpening.place(phase, diameter: diameter, topInset: topInset, in: size)
+            context.opacity = ease(phase.open / 0.12) * phase.wheelOpacity
+            context.fill(circle(center.x, center.y, radius * 15 / 90), with: paper)
+        }
+    }
+
+    /// The hub, its six small circles still turning, with light in the middle.
+    private func hub(_ phase: WheelOpening.Phase, _ date: Date, _ context: inout GraphicsContext, _ size: CGSize) {
+        guard phase.page > 0 else { return }
+        let middle = CGPoint(x: size.width / 2, y: size.height * 0.45)
+        let ring = size.height * 0.40
+        context.opacity = phase.page
+        context.fill(circle(middle.x, middle.y, ring), with: .radialGradient(
+            Gradient(colors: [.white.opacity(colorScheme == .light ? 0.55 : 0.09), .white.opacity(0)]), center: middle, startRadius: 0, endRadius: ring))
+        context.translateBy(x: middle.x, y: middle.y)
+        let line = GraphicsContext.Shading.color(ink.opacity(0.28))
+        context.stroke(circle(0, 0, ring), with: line, lineWidth: 1)
+        context.stroke(circle(0, 0, ring * 1.12), with: line, lineWidth: 0.6)
+        context.rotate(by: .degrees(date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 120) * 3))
+        for i in 0..<24 {
+            let a = Double(i) * .pi / 12
+            context.stroke(circle(cos(a) * ring * 1.06, sin(a) * ring * 1.06, ring * 0.035), with: line, lineWidth: 0.8)
+        }
+    }
+}
+
+/// Toolbar buttons change color with the page they are on.
+struct PageInk: ViewModifier {
+    @Environment(\.colorScheme) private var colorScheme
+    let color: Color
+    let wheel: LessonWheel
+    let session: LessonSession?
+
+    func body(content: Content) -> some View {
+        if isWheelSample, WheelOpening.shared.look == .night, let session {
+            TimelineView(.animation) { timeline in
+                let isInside = WheelOpening.shared.phase(wheel: wheel, session: session, at: timeline.date).page > 0.4
+                content.foregroundStyle(isInside ? (colorScheme == .light ? AppColors.parchment : AppColors.lightPeacock) : color)
+            }
+        } else {
+            content.foregroundStyle(color)
+        }
     }
 }
 
@@ -206,8 +332,96 @@ struct RevealedByWheel: ViewModifier {
         TimelineView(.animation) { timeline in
             let phase = WheelOpening.shared.phase(wheel: wheel, session: session, at: timeline.date)
             content
-                .scaleEffect(0.7 + 0.3 * phase.open)
-                .opacity(phase.text)
+                .scaleEffect(phase.pageScale)
+                .opacity(phase.page)
+        }
+    }
+}
+
+/// The explanation in each of the looks.
+struct SpecialExplanationPage: View {
+    @Environment(\.colorScheme) private var colorScheme
+    let explanation: LessonExplanation
+    let colors: PageColors
+    let onDefine: (GlossaryTerm) -> Void
+
+    var body: some View {
+        let look = WheelOpening.shared.look
+        switch look {
+        case .plain:
+            ExplanationPage(explanation: explanation, colors: colors, top: 40, bottom: 100, onDefine: onDefine)
+        case .feather, .hub:
+            scroll(sides: 34, top: 44, bottom: 100) { centered(feather: 84) }
+                .foregroundStyle(colors.ink)
+        case .night:
+            scroll(sides: 34, top: 44, bottom: 100) { centered(feather: 96) }
+                .foregroundStyle(colorScheme == .light ? AppColors.parchment : AppColors.lightPeacock)
+                .environment(\.colorScheme, colorScheme == .light ? .dark : .light)
+        case .frame:
+            scroll(sides: 44, top: 96, bottom: 122) { centered(feather: nil) }
+                .background { border }
+                .foregroundStyle(colors.ink)
+        }
+    }
+
+    private func scroll(sides: CGFloat, top: CGFloat, bottom: CGFloat, @ViewBuilder _ content: @escaping () -> some View) -> some View {
+        GeometryReader { geo in
+            ScrollView {
+                content()
+                    .padding(.horizontal, sides)
+                    .padding(.vertical, 12)
+                    .frame(maxWidth: .infinity, minHeight: max(geo.size.height - top - bottom, 0))
+            }
+            .scrollBounceBehavior(.basedOnSize)
+            .scrollIndicators(.hidden)
+            .padding(.top, top)
+            .padding(.bottom, bottom)
+        }
+    }
+
+    private func logo(_ size: CGFloat) -> some View {
+        Image("IconNoBackground").resizable().scaledToFit().frame(width: size, height: size).accessibilityHidden(true)
+    }
+
+    private func centered(feather: CGFloat?) -> some View {
+        let texts = [explanation.connection, explanation.body].compactMap { $0 }
+        let marks = Glossary.shared.marks(in: texts)
+        return VStack(spacing: 18) {
+            if let feather { logo(feather).padding(.bottom, -4) }
+            Text(explanation.lesson)
+                .font(.custom(Fonts.verseFontName, size: 28))
+                .fontWeight(.semibold)
+            HStack(spacing: 10) {
+                Rectangle().frame(width: 44, height: 0.8).opacity(0.4)
+                Text(explanation.reference).font(.custom(Fonts.supportingFontName, size: 16)).opacity(0.75)
+                Rectangle().frame(width: 44, height: 0.8).opacity(0.4)
+            }
+            ForEach(texts.indices, id: \.self) { i in
+                DefinableText(text: texts[i], marks: marks[i], onDefine: onDefine)
+                    .font(.custom(Fonts.verseFontName, size: 20))
+                    .lineSpacing(5)
+            }
+        }
+        .multilineTextAlignment(.center)
+        .fixedSize(horizontal: false, vertical: true)
+    }
+
+    /// Two fine lines, a bead in each corner, and the logo where the top line opens.
+    private var border: some View {
+        GeometryReader { geo in
+            let box = CGRect(x: 20, y: 62, width: geo.size.width - 40, height: geo.size.height - 62 - 92)
+            Canvas { context, _ in
+                context.clip(to: Path(CGRect(x: geo.size.width / 2 - 48, y: box.minY - 12, width: 96, height: 30)), options: .inverse)
+                let line = GraphicsContext.Shading.color(colors.ink.opacity(0.55))
+                context.stroke(Path(box), with: line, lineWidth: 1.2)
+                context.stroke(Path(box.insetBy(dx: 7, dy: 7)), with: line, lineWidth: 0.6)
+                for (x, y) in [(box.minX, box.minY), (box.maxX, box.minY), (box.minX, box.maxY), (box.maxX, box.maxY)] {
+                    context.fill(circle(x, y, 9), with: .color(colors.paperColor))
+                    context.stroke(circle(x, y, 9), with: line, lineWidth: 1)
+                    context.stroke(circle(x, y, 3.5), with: line, lineWidth: 0.8)
+                }
+            }
+            logo(76).position(x: geo.size.width / 2, y: box.minY + 4)
         }
     }
 }

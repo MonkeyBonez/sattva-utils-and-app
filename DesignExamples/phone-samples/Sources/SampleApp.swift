@@ -71,27 +71,27 @@ struct SampleLesson: Decodable, Identifiable {
 
 struct SamplePicker: View {
     @Environment(\.dismiss) private var dismiss
+    /// A new page design then shows at once, without reading the lesson again.
+    var isOnExplanation = false
     let onPick: () -> Void
 
     var body: some View {
         NavigationStack {
             List {
                 if isWheelSample {
-                    Section("How the wheel opens") {
-                        ForEach(OpeningStyle.allCases) { style in
-                            Button {
-                                WheelOpening.shared.style = style
-                                dismiss()
+                    Section("Page design") {
+                        ForEach(PageLook.allCases) { look in
+                            option(look.name, look.detail, isChosen: WheelOpening.shared.look == look) {
+                                WheelOpening.shared.look = look
+                                if !isOnExplanation { onPick() }
+                            }
+                        }
+                    }
+                    Section("Going back, then in again") {
+                        ForEach(Reentry.allCases) { reentry in
+                            option(reentry.name, reentry.detail, isChosen: WheelOpening.shared.reentry == reentry) {
+                                WheelOpening.shared.reentry = reentry
                                 onPick()
-                            } label: {
-                                HStack {
-                                    VStack(alignment: .leading, spacing: 3) {
-                                        Text(style.name).foregroundStyle(.primary)
-                                        Text(style.detail).font(.footnote).foregroundStyle(.secondary)
-                                    }
-                                    Spacer()
-                                    if WheelOpening.shared.style == style { Image(systemName: "checkmark") }
-                                }
                             }
                         }
                     }
@@ -108,6 +108,22 @@ struct SamplePicker: View {
             .navigationTitle("Lessons")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { Button("Close") { dismiss() } }
+        }
+    }
+
+    private func option(_ name: String, _ detail: String, isChosen: Bool, choose: @escaping () -> Void) -> some View {
+        Button {
+            dismiss()
+            choose()
+        } label: {
+            HStack {
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(name).foregroundStyle(.primary)
+                    Text(detail).font(.footnote).foregroundStyle(.secondary)
+                }
+                Spacer()
+                if isChosen { Image(systemName: "checkmark") }
+            }
         }
     }
 
