@@ -1,0 +1,173 @@
+{
+  "version": 1,
+  "audit": "v4-round2",
+  "results": [
+    {
+      "id": "wording 4:22",
+      "line": "Accept what comes, steady in success and failure.",
+      "choice": "Find contentment in your own life, free from comparison.",
+      "notes": ""
+    },
+    {
+      "id": "wording 6:40-45",
+      "line": "Trust that no good effort is ever wasted.",
+      "choice": "Pick up where you left off; what you've done still counts.",
+      "notes": ""
+    },
+    {
+      "id": "wording 6:7-8",
+      "line": "Keep an even mind through pleasure and pain.",
+      "choice": "Stay grounded, no matter what life throws at you.",
+      "notes": ""
+    },
+    {
+      "id": "wording 8:6-8",
+      "line": "Keep what matters most in mind through everything you do.",
+      "choice": "",
+      "notes": "You become what you set your mind on, so set it on what you want to become. (is this over char limit?)"
+    },
+    {
+      "id": "wording 16:5",
+      "line": "",
+      "choice": "Trust the good that is already in you.",
+      "notes": ""
+    },
+    {
+      "id": "wording 6:30",
+      "line": "",
+      "choice": "",
+      "notes": "There is divine and value in everything - maybe we can do something closer to this? "
+    },
+    {
+      "id": "wording 2:22-25",
+      "line": "",
+      "choice": "Leave this lesson out",
+      "notes": ""
+    },
+    {
+      "id": "wording 2:59",
+      "line": "",
+      "choice": "",
+      "notes": "\"Turn toward what matters most to let cravings (or something like this) fade.\""
+    },
+    {
+      "id": "wording 2:50",
+      "line": "",
+      "choice": "Be balanced and devoted in your work.",
+      "notes": ""
+    },
+    {
+      "id": "repeats",
+      "choice": "Yes, link all of them",
+      "notes": "Make weekly verse open to the one you view as better for the circumstances of communicating the lesson and someone reading it in only its own context."
+    },
+    {
+      "id": "lesson 16:1",
+      "line": "Meet life with a fearless and honest heart.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 16:2",
+      "line": "Let gentleness guide how you treat others.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 16:11-13",
+      "line": "Find contentment in what you already have.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 16:14-15",
+      "line": "Stay humble, even when you succeed.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 16:23-24",
+      "line": "Let wisdom, not impulse, guide your actions.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 17:3",
+      "line": "Choose well what you believe in, because it shapes you.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 17:5-6",
+      "line": "Be disciplined, but kind to your body.",
+      "choice": "Like",
+      "notes": "\"Be disciplined, but kind to yourself.\" is better"
+    },
+    {
+      "id": "lesson 17:8-10",
+      "line": "Eat what nourishes your body and mind.",
+      "choice": "Like",
+      "notes": "not sure how we'll handle explanation here as it is really prescirbing flavors with health which isn't how we want it to apply to modern life"
+    },
+    {
+      "id": "lesson 17:14",
+      "line": "Live honestly, and do no harm.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 17:15",
+      "line": "Say what is true, kind, and helpful.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 17:16",
+      "line": "Keep a calm mind and a kind heart.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 17:17-18",
+      "line": "Practice discipline for its own sake, not for praise.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 17:20-22",
+      "line": "Give without expecting anything in return.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 17:28",
+      "line": "Put your heart into whatever good you do.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 18:5-6",
+      "line": "Keep doing good, and let go of the reward.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 18:7-8",
+      "line": "Stay with your duties, even when they are hard.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 18:10",
+      "line": "Do the work you dislike as willingly as the work you enjoy.",
+      "choice": "Like",
+      "notes": ""
+    },
+    {
+      "id": "lesson 18:72-73",
+      "line": "Once your doubts are settled, act with conviction.",
+      "choice": "Like",
+      "notes": ""
+    }
+  ]
+}

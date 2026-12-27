@@ -56,8 +56,11 @@ def parse():
 
 def main():
     blocks = parse()
-    lines = {l["verses"][0]: l["line"] for p in sorted(TRIAL.glob("blind_ch??.json")) for l in json.loads(p.read_text())}
-    errors = [f"no lesson for {s}" for s in blocks if s not in lines]
+    trial = [l for p in sorted(TRIAL.glob("blind_ch??.json")) for l in json.loads(p.read_text())]
+    lines = {l["verses"][0]: l["line"] for l in trial}
+    # Other passages that teach the same lesson. Each needs its own explanation.
+    also = {a: l["verses"][0] for l in trial for a in l.get("also", [])}
+    errors = [f"no lesson for {s}" for s in blocks if s not in lines and s not in also]
     for s, b in blocks.items():
         texts = [b["explanation"], *b["connections"].values()]
         if not b["explanation"] or not b["connections"]:
@@ -66,9 +69,13 @@ def main():
             errors.append(f"{s}: em-dash")
     if errors:
         sys.exit("\n".join(errors))
-    lessons = {lines[s]: {"verses": s, **b} for s, b in blocks.items()}
+    lessons = {lines[s]: {"verses": s, **b} for s, b in blocks.items() if s in lines}
+    for s, main_span in also.items():
+        if s in blocks and main_span in blocks:
+            lessons[lines[main_span]].setdefault("also", {})[s] = blocks[s]
     missing = [f"{s}  {t}" for s, t in lines.items() if s not in blocks]
-    print(f"{len(blocks)} of {len(lines)} lessons explained, "
+    missing += [f"{s}  (also {m}) {lines[m]}" for s, m in also.items() if s not in blocks]
+    print(f"{len(lessons)} of {len(lines)} lessons and {len(set(also) & set(blocks))} of {len(also)} extra passages explained, "
           f"{sum(len(b['connections']) for b in blocks.values())} connections")
     print(f"{len(missing)} still to write:\n  " + "\n  ".join(missing))
     if "--write" in sys.argv:

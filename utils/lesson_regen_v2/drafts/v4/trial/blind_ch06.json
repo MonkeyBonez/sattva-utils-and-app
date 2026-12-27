@@ -1,14 +1,6 @@
 [
  {
   "verses": [
-   "6:1-4"
-  ],
-  "best_verse": "6:1",
-  "line": "Let go inwardly while still doing your part.",
-  "why_selected": "Krishna defines true renunciation as acting without depending on results, not abandoning action."
- },
- {
-  "verses": [
    "6:5-6"
   ],
   "best_verse": "6:5",
@@ -21,8 +13,9 @@
    "6:7-8"
   ],
   "best_verse": "6:7",
-  "line": "Keep an even mind through pleasure and pain.",
-  "why_selected": "The self-controlled person is described as balanced in heat and cold, pleasure and pain, honor and dishonor."
+  "line": "Stay grounded, no matter what life throws at you.",
+  "why_selected": "The self-controlled person is described as balanced in heat and cold, pleasure and pain, honor and dishonor.",
+  "source_note": "user pick, Dec 2026 audit round 2"
  },
  {
   "verses": [
@@ -78,6 +71,15 @@
  },
  {
   "verses": [
+   "6:30"
+  ],
+  "best_verse": "6:30",
+  "line": "Look for what is divine and valuable in everything.",
+  "why_selected": "Krishna is never apart from one who sees him everywhere and everything in him.",
+  "source_note": "added, Dec 2026 audit round 2"
+ },
+ {
+  "verses": [
    "6:35-36"
   ],
   "best_verse": "6:35",
@@ -89,7 +91,8 @@
    "6:40-45"
   ],
   "best_verse": "6:40",
-  "line": "Trust that no good effort is ever wasted.",
-  "why_selected": "Krishna assures that one who does good never comes to grief and progress carries forward."
+  "line": "Pick up where you left off; what you've done still counts.",
+  "why_selected": "Krishna assures that one who does good never comes to grief and progress carries forward.",
+  "source_note": "user pick, Dec 2026 audit round 2"
  }
 ]

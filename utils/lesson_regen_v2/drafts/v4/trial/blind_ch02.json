@@ -74,7 +74,11 @@
   "best_verse": "2:47",
   "line": "Act without attachment to the outcome.",
   "why_selected": "The Gita's most cited verse: one's concern is the action, not its fruits, and not inaction either.",
-  "source_note": "user pick: V1.1 original"
+  "source_note": "user pick: V1.1 original",
+  "also": [
+   "4:19-21"
+  ],
+  "weekly": "2:47"
  },
  {
   "verses": [
@@ -86,11 +90,24 @@
  },
  {
   "verses": [
+   "2:50"
+  ],
+  "best_verse": "2:50",
+  "line": "Be balanced and devoted in your work.",
+  "why_selected": "Names evenness of mind, devotion to yoga, and skill in action together.",
+  "source_note": "added, Dec 2026 audit round 2"
+ },
+ {
+  "verses": [
    "2:55-57"
   ],
   "best_verse": "2:55",
   "line": "Find your contentment within, not in what you desire.",
-  "why_selected": "Answering Arjuna's question, Krishna describes the person of steady wisdom as one satisfied in the Self, free of longing, fear, and anger."
+  "why_selected": "Answering Arjuna's question, Krishna describes the person of steady wisdom as one satisfied in the Self, free of longing, fear, and anger.",
+  "also": [
+   "3:17-18"
+  ],
+  "weekly": "2:55-57"
  },
  {
   "verses": [
@@ -99,6 +116,15 @@
   "best_verse": "2:58",
   "line": "Gently draw your senses back from what pulls at them.",
   "why_selected": "The tortoise verse and its neighbors teach withdrawing the senses from their objects, noting even the wise can be carried away."
+ },
+ {
+  "verses": [
+   "2:59"
+  ],
+  "best_verse": "2:59",
+  "line": "Turn toward what matters most to let cravings fade.",
+  "why_selected": "Holding back leaves the longing behind; it turns away only on seeing something higher.",
+  "source_note": "added, Dec 2026 audit round 2"
  },
  {
   "verses": [
