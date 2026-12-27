@@ -20,18 +20,18 @@ NEEDS = ["worry", "grief", "low", "anger", "conflict", "guilt", "worth", "tired"
 # Lead-ins for a lesson that has no line written for the reader's need. They stand in front of the
 # lesson's own explanation, so they must be true of any lesson.
 OPENERS = {
-    "worry": "You came here with something weighing on your mind. Take this slowly; it doesn't have to solve everything today.",
-    "grief": "You came here carrying something painful. Nothing here asks you to hurry past it.",
-    "low": "You came here feeling low. You don't need a reason for it, and you don't have to feel better by the end of this.",
-    "anger": "You came here with something that hurt or angered you. Those feelings make sense, and there is room for them here.",
-    "conflict": "You came here with something hard between you and someone else. Take whatever helps with your side of it.",
-    "guilt": "You came here with something you regret. It bothers you because you care, and that is a good place to start.",
-    "tired": "You came here worn out. Take only what helps, and leave the rest for another day.",
-    "worth": "You came here being hard on yourself. Try reading this the way you'd say it to a friend.",
-    "lost": "You came here looking for direction. This may not be the whole answer, but it can be a place to start.",
-    "alone": "You came here feeling alone. People have turned to these words in that same feeling for a very long time.",
-    "restless": "You came here feeling pulled around by a habit or a busy mind. You don't have to win the whole fight today.",
-    "good": "You came here with something good in your life. This is a way to stay close to it.",
+    "worry": "You came here with something weighing on your mind. Arjuna did too, and the Gita is the conversation that followed.",
+    "grief": "You came here carrying something painful. The Gita begins with someone in that same place, and Krishna stays with him through all of it.",
+    "low": "You came here feeling low. So did Arjuna, who sat down and couldn't go on, and that is where Krishna began to speak to him.",
+    "anger": "You came here with something that hurt or angered you. The Gita takes feelings like that seriously, and it returns to them again and again.",
+    "conflict": "You came here with something hard between you and someone else. The Gita is spoken between two armies, to a man who knew people on both sides.",
+    "guilt": "You came here with something you regret. Arjuna was troubled by right and wrong too, and Krishna never treats him as a bad person for it.",
+    "worth": "You came here being hard on yourself. Krishna spends the whole Gita speaking to someone who doubts himself, and he never stops believing in him.",
+    "tired": "You came here worn out. Arjuna had put down his bow and had nothing left when Krishna began to speak to him.",
+    "lost": "You came here looking for direction. The Gita starts the same way, with someone who can't tell which way is right.",
+    "alone": "You came here feeling alone. People have come to these words in that same feeling for a very long time.",
+    "restless": "You came here feeling pulled around by a habit or a busy mind. Arjuna told Krishna that his own mind was as hard to hold as the wind.",
+    "good": "You came here with something good in your life. The Gita has a great deal to say about joy, and about what makes it last.",
 }
 
 
