@@ -69,6 +69,8 @@ TERMS = [
  ("sankhyas", "Sankhyas", ["sankhyas"], [], "Followers of an old Indian philosophy that reaches freedom through knowledge."),
  ("vedanta", "Vedanta", ["vedanta"], [], "The teaching found at the end of the Vedas, India's oldest scriptures, about the ultimate reality."),
  ("fruit", "The fruit", [], ["the fruit"], "The fruit is the result of an action: what you hope to get out of it."),
+ ("opposites", "Pairs of opposites", [], ["pairs of opposites"],
+  "The ups and downs that pull us back and forth, like pleasure and pain, gain and loss, or praise and blame."),
  ("nine-gated", "The nine-gated city", [], ["nine-gated city"], "The human body. The gates are its nine openings, such as the eyes, ears and mouth."),
 
  # Practices and ritual
