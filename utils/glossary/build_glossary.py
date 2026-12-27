@@ -1,143 +1,125 @@
 #!/usr/bin/env python3
-"""Build the app's glossary.json from sattvic-definition-terms.md (SURE table only).
+"""Build the app's glossary.json.   python3 build_glossary.py [--write] [-v]
 
-Definitions are taken word for word from the table; FORMS says which words in the app's verse text
-open which entry. DRAFTS are Sanskrit words the verses show that the table doesn't cover, written to
-satisfy the governing rule and awaiting review.   python3 build_glossary.py [--write]
+Who it is for: someone who knows English but not the Gita, dropped into a verse at random. A word is
+listed only if that reader would have trouble following the verse without it, or would misread it.
+Each definition must make sense on its own: plain words, and no term that itself needs a definition.
+
+`sattvic-definition-terms.md` is the background research this list was cut down from.
 """
 import json, re, sys
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
-APP = HERE.parents[1] / "Bhagavad-Gita-Verses-iOS-App"
+APP = Path(__file__).resolve().parents[2] / "Bhagavad-Gita-Verses-iOS-App"
 OUT = APP / "Shared/Resources/glossary.json"
 
-# table title prefix -> (id, card title, Sanskrit forms, English forms)
-# Matching is whole-word. Forms starting with a capital match only that capitalisation, which is what
-# keeps "Self" apart from "self" and "Nature" apart from scenery.
-FORMS = [
- ("gunas", "gunas", "The gunas", ["gunas", "guna"], ["three qualities", "qualities of Nature", "three attributes", "qualities born of Nature"]),
- ("sattva / sattwic", "sattva", "Sattva", ["sattva", "sattvic"], []),
- ("rajas / rajasic", "rajas", "Rajas", ["rajas", "rajasic"], []),
- ("tamas / tamasic", "tamas", "Tamas", ["tamas", "tamasic"], []),
- ("dharma", "dharma", "Dharma", ["dharma", "dharmas"], []),
- ("swadharma", "swadharma", "Swadharma", ["swadharma"], ["one's own duty"]),
- ("karma yoga", "karma-yoga", "Karma yoga", ["karma yoga", "karma yogis", "karma yogi"], ["Yoga of action"]),
- ("karma", "karma", "Karma", ["karma"], []),
- ("yoga", "yoga", "Yoga", ["yoga", "yogic"], []),
- ("bhakti / devotion", "bhakti", "Devotion", ["bhakti"], ["devotion"]),
- ("jnana / knowledge", "jnana", "Knowledge", ["jnana", "jnanis", "jnani"], ["knowledge"]),
- ("atman / the Self", "atman", "The Self", ["atman"], ["Self"]),
- ("Brahman", "brahman", "Brahman", ["Brahman"], []),
- ("prakriti / Nature", "prakriti", "Nature", ["prakriti"], ["Nature"]),
- ("purusha / Spirit", "purusha", "Purusha", ["purusha"], ["Spirit"]),
- ("Purushottama", "purushottama", "The Supreme Person", ["purushottama"], ["Supreme Person"]),
- ("maya", "maya", "Maya", ["maya"], ["divine illusion"]),
- ("samsara", "samsara", "Samsara", ["samsara"], []),
- ("moksha / liberation", "moksha", "Liberation", ["moksha"], ["liberation"]),
- ("vairagya / dispassion", "vairagya", "Dispassion", ["vairagya"], ["dispassion"]),
- ("renunciation", "renunciation", "Renunciation", [], ["renunciation"]),
- ("attachment /", "attachment", "Attachment", [], ["attachment", "non-attachment", "detachment"]),
- ("equanimity", "equanimity", "Equanimity", [], ["equanimity"]),
- ("discrimination", "discrimination", "Discrimination", [], ["discrimination"]),
- ("the senses", "senses", "The senses", ["indriyas", "indriya"], ["senses"]),
- ("egoism", "egoism", "Egoism", ["ahamkara"], ["egoism"]),
- ("intellect", "intellect", "Intellect", ["buddhi"], ["intellect"]),
- ("desire (kama)", "desire", "Desire", ["kama"], ["desire"]),
- ("sacrifice", "sacrifice", "Sacrifice", ["yajna"], ["sacrifice"]),
- ("austerity", "austerity", "Austerity", ["tapas"], ["austerity", "austerities"]),
- ("faith", "faith", "Faith", ["shraddha"], ["faith"]),
- ("meditation", "meditation", "Meditation", ["dhyana"], ["meditation"]),
- ("Self-realisation", "self-realisation", "Self-realisation", [], ["Self-realisation", "Self-realization"]),
- ("steadfast", "steadfast", "Steadfast", ["sthitaprajna"], ["steady wisdom", "steadfast"]),
- ("delusion", "delusion", "Delusion", ["moha"], ["delusion"]),
- ("the Field and", "field", "The Field and its Knower", ["kshetra", "kshetrajna"], ["knower of the field", "knowers of the field"]),
- ("Om", "om", "Om", ["Om"], []),
- ("the Vedas", "vedas", "The Vedas", ["Vedas", "Veda"], []),
- ("surrender", "surrender", "Taking refuge", [], ["surrender", "take refuge", "taking refuge", "taken refuge", "refuge"]),
- # Sanskrit form only (governing rule, Dec 26 2026)
- ("samadhi", "samadhi", "Samadhi", ["samadhi"], []),
- ("sannyasa", "sannyasa", "Sannyasa", ["sannyasa", "sannyasi"], []),
- ("tyaga", "tyaga", "Tyaga", ["tyaga"], []),
- ("manas", "manas", "Manas", ["manas"], []),
- ("chitta", "chitta", "Chitta", ["chitta"], []),
- ("prana", "prana", "Prana", ["prana"], []),
- ("Sankhya", "sankhya", "Sankhya", ["sankhya", "sankhyas"], []),
- ("Vedanta", "vedanta", "Vedanta", ["vedanta"], []),
- ("the Upanishads", "upanishads", "The Upanishads", ["upanishads", "upanishad"], []),
- ("guru", "guru", "Guru", ["guru"], []),
- ("Avatara", "avatara", "Avatar", ["avatara", "avatar"], []),
- ("yuga", "yuga", "Yuga", ["yuga", "yugas"], []),
- ("loka", "loka", "Loka", ["loka", "lokas"], []),
- ("vyakta", "vyakta", "Vyakta", ["vyakta"], []),
- ("avyakta", "avyakta", "Avyakta", ["avyakta"], []),
- ("kshara", "kshara", "Kshara and akshara", ["kshara", "akshara"], []),
- ("dehin", "dehin", "Dehin", ["dehin"], []),
- ("jiva", "jiva", "Jiva", ["jiva", "jivanmukta"], []),
- ("nirvana", "nirvana", "Nirvana", ["nirvana"], []),
- ("dvandva", "dvandva", "Dvandva", ["dvandva", "dvandvas"], []),
- ("krodha", "krodha", "Krodha", ["krodha"], []),
- ("lobha", "lobha", "Lobha", ["lobha"], []),
- ("Vishvarupa", "vishvarupa", "Vishvarupa", ["vishvarupa"], []),
- ("vibhuti", "vibhuti", "Vibhuti", ["vibhuti", "vibhutis"], []),
- ("ahimsa", "ahimsa", "Ahimsa", ["ahimsa"], []),
-]
-DRAFTS = [
- ("yogi", "Yogi", ["yogi", "yogis"], "A person who follows a path of yoga: someone training mind and heart toward union with the Divine."),
- ("kalpa", "Kalpa", ["kalpa"], "A vast cosmic age, from the beginning of a universe to its end."),
- ("adhyatma", "Adhyatma", ["adhyatma"], "What concerns the inner Self; one's own essential nature."),
- ("adhibhuta", "Adhibhuta", ["adhibhuta"], "What concerns the material elements: the changing, physical side of existence."),
- ("adhidaiva", "Adhidaiva", ["adhidaiva"], "What concerns the gods: the divine powers at work behind nature."),
- ("adhiyajna", "Adhiyajna", ["adhiyajna"], "The Divine as the one present in, and receiving, every sacrifice."),
- ("apana", "Apana", ["apana"], "The outgoing, downward breath; the partner of prana."),
- ("abhyasa", "Abhyasa", ["abhyasa"], "Steady, repeated practice."),
- ("om-tat-sat", "Tat and Sat", ["Tat", "Sat"], "Tat means \"That\" (the Absolute) and Sat means \"the real, the good\"; with Om they name Brahman."),
- ("asat", "Asat", ["Asat"], "The unreal; something empty of truth or lasting worth."),
- ("kratu", "Kratu", ["Kratu"], "A kind of Vedic ritual offering."),
- ("vaisvanara", "Vaisvanara", ["Vaisvanara"], "The fire of life within the body that digests food."),
- ("soma", "Soma", ["Soma"], "A sacred plant juice drunk in Vedic rituals."),
- ("gayatri", "Gayatri", ["Gayatri"], "A sacred Vedic verse meter, and the well-known prayer composed in it."),
+# (id, card title, Sanskrit forms and names, English forms, definition)
+# Whole-word matching. A form starting with a capital matches only that capitalisation, which keeps
+# "Self" apart from "self". Sanskrit forms are marked first, and skipped where the verse itself
+# explains them: "Madhava (Krishna)". Use a longer phrase where a word has more than one meaning.
+TERMS = [
+ # Ideas
+ ("gunas", "The gunas", ["gunas", "guna"], ["three qualities", "qualities of Nature", "three attributes", "qualities born of Nature"],
+  "Three forces said to run through all of nature and every mind: clarity (sattva), restlessness (rajas) and dullness (tamas)."),
+ ("sattva", "Sattva", ["sattva", "sattvic"], [],
+  "Clarity, calm and goodness. One of three forces said to shape every mind, along with restlessness (rajas) and dullness (tamas)."),
+ ("rajas", "Rajas", ["rajas", "rajasic"], [],
+  "Restlessness, passion and craving. One of three forces said to shape every mind, along with clarity (sattva) and dullness (tamas)."),
+ ("tamas", "Tamas", ["tamas", "tamasic"], [],
+  "Dullness, laziness and confusion. One of three forces said to shape every mind, along with clarity (sattva) and restlessness (rajas)."),
+ ("dharma", "Dharma", ["dharma"], [],
+  "What is right, and what is yours to do: your duty, and the moral order that holds the world together."),
+ ("adharma", "Adharma", ["Adharma"], [], "What is wrong or unjust; the opposite of dharma, which is right and duty."),
+ ("swadharma", "Your own duty", ["swadharma"], ["one's own duty"],
+  "The work that fits your nature and your place in life, rather than someone else's."),
+ ("karma-yoga", "Karma yoga", ["karma yoga", "karma yogis"], ["Yoga of action"],
+  "The spiritual path of action: doing what needs doing without being driven by what you'll get for it."),
+ ("karma", "Karma", ["karma"], [], "What you do, and the way it comes back to shape your life later."),
+ ("yoga", "Yoga", ["yoga", "yogic"], [],
+  "Not physical exercise here. A spiritual path that joins a person with God, through action, devotion, knowledge or meditation."),
+ ("jnana", "Jnanis", ["jnanis"], [], "People who follow the path of spiritual knowledge: seeing for themselves who they really are."),
+ ("atman", "The Self", ["atman"], ["Self"],
+  "Not your personality or ego. The deepest you: an unchanging awareness that is not born and does not die."),
+ ("brahman", "Brahman", ["Brahman", "Brahmic"], [], "The one ultimate reality behind everything that exists, without beginning, end or form."),
+ ("prakriti", "Nature", ["prakriti"], ["Nature"],
+  "More than the outdoors: everything that is made of matter or that changes, including your own body and mind."),
+ ("purusha", "Spirit", ["purusha"], ["Spirit"], "The conscious part of a being, which watches and experiences but is not made of matter."),
+ ("unmanifest", "Unmanifest", ["avyakta"], ["unmanifested", "unmanifest"],
+  "Without any form that can be seen or sensed; the hidden state things come from and return to."),
+ ("field", "The field and its knower", [], ["knower of the field", "the field"],
+  "The field is your body and mind, and everything you can observe. Its knower is the awareness in you that observes."),
+ ("maya", "Maya", ["maya"], [], "God's mysterious power, which makes the passing world appear and hides what lies behind it."),
+ ("samsara", "Samsara", ["samsara"], [], "The cycle of being born, dying and being born again."),
+ ("moksha", "Moksha", ["moksha"], [], "Final freedom from the cycle of birth and death."),
+ ("discrimination", "Discrimination", [], ["discrimination"], "Not prejudice here. The ability to tell what is real and lasting from what isn't."),
+ ("samadhi", "Samadhi", ["samadhi"], [], "The deepest state of meditation, where the mind is completely still and absorbed."),
+ ("sannyasa", "Sannyasa", ["sannyasa", "sannyasi", "Sannyasins"], [], "Giving up possessions, home and worldly life for a spiritual one."),
+ ("tyaga", "Tyaga", ["tyaga"], [], "Letting go of the rewards of your work while still doing the work."),
+ ("abhyasa", "Abhyasa", ["abhyasa"], [], "Steady, repeated practice."),
+ ("sankhya", "Sankhya", ["sankhya", "sankhyas"], [], "An old Indian philosophy that reaches freedom through knowledge, by telling spirit apart from matter."),
+ ("vedanta", "Vedanta", ["vedanta"], [], "The teaching found at the end of the Vedas, India's oldest scriptures, about the ultimate reality."),
+ ("fruit", "The fruit", [], ["motive is the fruit"], "The fruit is the result of an action: what you hope to get out of it."),
+ ("nine-gated", "The nine-gated city", [], ["nine-gated city"], "The human body. The gates are its nine openings, such as the eyes, ears and mouth."),
+
+ # Practices and ritual
+ ("sacrifice", "Sacrifice", ["yajna"], ["sacrifice"],
+  "An offering to God or the gods: first a ritual gift placed in a fire, and in the Gita, anything done selflessly."),
+ ("austerity", "Austerity", ["tapas"], ["austerity", "austerities"],
+  "Choosing to go without comfort or indulgence as spiritual training for the body, speech or mind."),
+ ("om", "Om", ["Om"], [], "A sacred sound that stands for the ultimate reality, spoken in prayer and meditation."),
+ ("om-tat-sat", "Om Tat Sat", ["Tat", "Sat"], [], "Sacred words for the ultimate reality. Tat means \"That\"; Sat means \"what is real and good\"."),
+ ("asat", "Asat", ["Asat"], [], "Unreal or worthless; the opposite of Sat, \"what is real and good\"."),
+ ("vedas", "The Vedas", ["Vedas", "Brahmanic word"], [], "India's oldest sacred scriptures, a source of its hymns, rituals and philosophy."),
+ ("gayatri", "Gayatri", ["Gayatri"], [], "A famous verse form in India's oldest scriptures, and the prayer written in it."),
+ ("kratu", "Kratu", ["Kratu"], [], "A kind of ritual offering from ancient India."),
+ ("soma", "Soma", ["Soma"], [], "The juice of a sacred plant, drunk in ancient rituals."),
+ ("manes", "The manes", [], ["manes"], "The spirits of dead ancestors."),
+ ("brahmachari", "Brahmachari", ["Brahmachari"], [], "Someone living under a vow of celibacy and spiritual study."),
+ ("guru", "Guru", ["guru"], [], "A spiritual teacher."),
+ ("twice-born", "Twice-born", [], ["twice-born"],
+  "People of the upper classes in ancient India, whose religious initiation was seen as a second birth."),
+ ("prana", "Prana", ["prana"], [], "The breath, and the life-energy it carries through the body."),
+ ("apana", "Apana", ["apana"], [], "The downward, outgoing breath."),
+ ("vaisvanara", "Vaisvanara", ["Vaisvanara"], [], "The fire of life in the body that digests food."),
+ ("adhyatma", "Adhyatma", ["adhyatma"], [], "A person's own deepest nature."),
+ ("adhibhuta", "Adhibhuta", ["adhibhuta"], [], "The physical, changing side of existence."),
+ ("adhidaiva", "Adhidaiva", ["adhidaiva"], [], "The divine powers at work behind the world."),
+ ("adhiyajna", "Adhiyajna", ["adhiyajna"], [], "God as the one present in every offering."),
+ ("yuga", "Yuga", ["yugas"], [], "An age of the world, lasting many thousands of years."),
+ ("kalpa", "Kalpa", ["kalpa"], [], "The full lifetime of a universe, from its beginning to its end."),
+
+ # Who is who (NAMES: marked only when ideas leave room)
+ ("krishna", "Krishna", ["Kesava", "Janardana", "Madhava", "Madhusudana", "Hrishikesha", "Hrishikesa", "Varshneya", "Vaasudeva", "Hari", "slayer of Kesi"], [],
+  "Another name for Krishna, Arjuna's friend and chariot driver, who is God in human form."),
+ ("arjuna", "Arjuna", ["Partha", "Parantapa", "Gudakesa", "Dhananjaya", "O son of Kunti", "O son of Pritha", "O joy of the Kurus", "O best of the Bharatas", "O Lord of the Bharatas"], [],
+  "Another name for Arjuna, the warrior Krishna is speaking to."),
+ ("pandavas", "The Pandavas", ["Pandavas"], [], "Arjuna and his four brothers, one side in the war."),
+ ("kauravas", "The Kauravas", ["Kauravas", "Kaurava"], [], "Arjuna's cousins, the other side in the war."),
+ ("brahma", "Brahma", ["world of Brahma", "day of Brahma", "Brahma the Lord"], [], "Brahma is the god who creates each universe."),
+ ("vivasvan", "Vivasvan", ["Vivasvan"], [], "The sun god."),
+ ("manu", "Manu", ["Manu", "Manus"], [], "In Indian tradition, the first man and lawgiver. Each age of the world has its own Manu."),
+ ("vedic-gods", "Groups of gods", ["Adityas", "Rudras", "Vasus", "Maruts", "Asvins"], [], "Groups of gods from India's oldest scriptures."),
+ ("spirits", "Spirits", ["Yakshas", "Rakshasas", "Gandharvas"], [],
+  "Beings from Indian legend: Yakshas guard treasure, Rakshasas are fierce demons, and Gandharvas are heavenly musicians."),
 ]
 
-# Dotted only where a reader would be stuck or misled without the card (audit, Dec 26 2026). Sanskrit
-# words stay, by the governing rule. Of the English forms in FORMS, only these stay: they look
-# ordinary but mean something else here. "senses", "desire", "faith" and the like read fine as they are.
-ENGLISH_KEPT = {
- "Self", "Nature", "Spirit", "discrimination", "Yoga of action",
- "three qualities", "qualities of Nature", "three attributes", "qualities born of Nature",
- "knower of the field", "knowers of the field",
-}
-NOT_DOTTED = {"yogi"}   # already an everyday English word
+NAMES = {"krishna", "arjuna", "pandavas", "kauravas", "brahma", "vivasvan", "manu", "vedic-gods", "spirits"}
+
+
+def matches(form, text):
+    return re.search(r"(?<![\w-])" + re.escape(form) + r"(?![\w-])", text, 0 if form[0].isupper() else re.I)
 
 
 def main():
-    md = (HERE / "sattvic-definition-terms.md").read_text()
-    sure = md[md.index("## SURE"):md.index("## MAYBE")]
-    rows = []
-    for line in sure.splitlines():
-        cells = [c.strip() for c in line.strip().strip("|").split("|")]
-        if line.startswith("| **") and len(cells) >= 2:
-            rows.append((cells[0].replace("**", ""), cells[1]))
-    entries, used = [], set()
-    for prefix, id_, title, sa, en in FORMS:
-        hits = [i for i, r in enumerate(rows) if i not in used and r[0].lower().startswith(prefix.lower())]
-        # "karma" also prefixes "karma yoga"; the longer entry is listed first in FORMS
-        assert hits, f"no table row for {prefix}"
-        used.add(hits[0])
-        entries.append({"id": id_, "title": title, "definition": rows[hits[0]][1].replace("sattwic", "sattvic"),
-                        "sanskrit": sa, "english": en})
-    unused = [r[0] for i, r in enumerate(rows) if i not in used]
-    assert not unused, f"rows without forms: {unused}"
-    entries += [{"id": i, "title": t, "definition": d, "sanskrit": s, "english": [], "draft": True} for i, t, s, d in DRAFTS]
-    for e in entries:
-        e["english"] = [f for f in e["english"] if f in ENGLISH_KEPT]
-    entries = [e for e in entries if e["id"] not in NOT_DOTTED and e["sanskrit"] + e["english"]]
-    print(f"{len(entries)} terms kept of {len(rows)} table terms + {len(DRAFTS)} drafts")
     verses = json.loads((APP / "Shared/Resources/verses-formatted.json").read_text())
+    entries = [{"id": i, "title": t, "definition": d, "sanskrit": s, "english": e, "isName": i in NAMES} for i, t, s, e, d in TERMS]
     for e in entries:
-        n = sum(bool(re.search(r"\b" + re.escape(f) + r"\b", v["text"], 0 if f[0].isupper() else re.I))
-                for v in verses for f in [*e["sanskrit"], *e["english"]])
-        if "-v" in sys.argv: print(f"{n:4} {e['title']}")
+        hits = [v for v in verses if any(matches(f, v["text"]) for f in e["sanskrit"] + e["english"])]
+        if "-v" in sys.argv: print(f"{len(hits):4} {e['id']}: " + " ".join(f"{v['chapterNumber']}.{v['verseNumber']}" for v in hits[:12]))
+        if not hits: print(f"   0 {e['id']} appears in no verse")
+        dead = [f for f in e["sanskrit"] + e["english"] if hits and not any(matches(f, v["text"]) for v in verses)]
+        if dead and "-v" in sys.argv: print("      unused forms:", dead)
+    print(len(entries), "terms")
     if "--write" in sys.argv:
         OUT.write_text(json.dumps(entries, ensure_ascii=False, indent=1) + "\n"); print("wrote", OUT)
 
