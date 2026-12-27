@@ -52,7 +52,6 @@ def build_from_final_v2(
     final_path: Path,
     out_lessons_txt: Path,
     out_units_json: Path,
-    out_context_json: Path,
 ) -> None:
     data = json.loads(final_path.read_text(encoding="utf-8"))
     # Expect an array of cluster objects with fields: cluster_id, text, verses[], bestVerseForUnit[] (optional), best_verse (optional)
@@ -117,41 +116,17 @@ def build_from_final_v2(
     out_units_json.parent.mkdir(parents=True, exist_ok=True)
     out_units_json.write_text(json.dumps(mapping, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
-    # 3) lessons_context.json — the user-facing V2 extras, aligned to the SAME index order.
-    # `context` sets the scene before reading; `why` is the verses->lesson bridge. The app
-    # feeds `why` to the on-device explainer so its explanation is grounded in this lesson's
-    # actual reasoning instead of paraphrasing a bare one-liner.
-    context_rows: List[Dict[str, Any]] = []
-    for obj in items:
-        ctx = (obj.get("context") or "").strip()
-        why = (obj.get("why") or "").strip()
-        if not ctx or not why:
-            raise SystemExit(
-                f"Cluster {obj.get('cluster_id')} is missing context/why; "
-                "the app's explanation grounding requires both."
-            )
-        context_rows.append({
-            "cluster_id": int(obj.get("cluster_id", -1)),
-            "context": ctx.replace("\n", " "),
-            "why": why.replace("\n", " "),
-        })
-
-    out_context_json.parent.mkdir(parents=True, exist_ok=True)
-    out_context_json.write_text(json.dumps(context_rows, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Build lessons.txt and lesson_units.json from finalClusters_FINAL_v2.json")
     ap.add_argument("final_json", type=Path, help="Path to finalClusters_FINAL_v2.json")
     ap.add_argument("--out-lessons", type=Path, default=Path("utils/Scripts/Embeddings/lessons.txt"))
     ap.add_argument("--out-units", type=Path, default=Path("utils/Scripts/outputs/lesson_units.json"))
-    ap.add_argument("--out-context", type=Path, default=Path("utils/Scripts/outputs/lessons_context.json"))
     args = ap.parse_args()
 
-    build_from_final_v2(args.final_json, args.out_lessons, args.out_units, args.out_context)
+    build_from_final_v2(args.final_json, args.out_lessons, args.out_units)
     print(f"Wrote lessons.txt -> {args.out_lessons}")
     print(f"Wrote lesson_units.json -> {args.out_units}")
-    print(f"Wrote lessons_context.json -> {args.out_context}")
 
 
 if __name__ == "__main__":
