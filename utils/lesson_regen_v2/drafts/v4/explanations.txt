@@ -1,273 +1,276 @@
 # One block per confirmed V4 lesson, keyed by verse span. First line after the span is the static
 # explanation; "need:" lines connect the lesson to what the reader came for (see NEEDS in
 # build_explanations.py). Everything here is written ahead of time; the app never generates text.
+# Explanation style (user, Dec 27 2026): the background needed to follow the verses, what links them to
+# the lesson, and as little beyond that as possible. No advice, no "today". The need: lines are older
+# and don't follow this yet.
 @2:2-3
-Arjuna has dropped his bow and sunk down in tears on the battlefield. Krishna's first words call him back to his feet. Courage here is not the absence of fear. It is deciding that a shaken heart does not get the final say.
+Arjuna has dropped his bow and sat down in tears on the battlefield, unable to fight. These are Krishna's first words to him, and they are blunt: this weakness doesn't suit you, so stand up. He speaks this way because he knows that Arjuna is stronger than his despair.
 worry: You can feel afraid and still take the next step. Pick the smallest part of what you're dreading and begin there; courage often shows up after you start.
 worth: Krishna speaks this way because he knows Arjuna is stronger than he feels right now. The same can be true of you on a day when you don't believe it.
 tired: Rising doesn't have to mean doing everything today. It can mean one honest step from where you are.
 @2:6-8
-Arjuna has just seen people he loves on both sides of a war, and he can't tell whether it is right to fight or to walk away. He tells Krishna that his mind is confused and asks to be taught. Everything Krishna teaches in the Gita is his answer to that request.
+Arjuna sees people he loves on both sides of the war and can't tell whether it is right to fight or to walk away. He tells Krishna that he is confused and asks to be taught. Everything Krishna teaches in the Gita is his answer to that request.
 lost: You don't have to work this out by yourself. Tell someone you trust what's going on, even if it comes out muddled.
 tired: You may have been holding this up alone for a while. Asking for help is a way of looking after it, and after you.
 worth: Arjuna was one of the greatest warriors of his time, and he still said, "I'm confused." Not knowing takes nothing away from you.
 worry: You don't need a plan before you talk to someone. You can start by saying that you're worried.
 @2:13
-Arjuna can't bear the thought of losing people he loves in the war. Krishna begins with something Arjuna already knows: a child becomes an adult, an adult grows old, and life goes on through each change. He says that death, too, is a passage of this kind.
+Arjuna can't bear the thought of losing people he loves in the war. Krishna points to a change that everyone lives through: a child becomes an adult, and an adult grows old, and the person inside goes on. He says that death is a change of the same kind.
 lost: You have been through big changes before, even if they didn't feel like this one. You can take your time finding your feet in this one too.
 worry: You don't have to feel ready for what is changing. Most people grow into a change while they are living it.
 grief: You can miss how things were and still keep going. Change asks you to carry what you loved in a different way.
 good: This time in your life won't come in quite the same way again. Notice what you love about it while it's here.
 @2:14-15
-Krishna compares pleasure and pain to heat and cold: they arrive, they stay a while, and they pass. Holding them lightly doesn't mean you stop feeling them. It means you remember that no feeling is permanent.
+Krishna compares pleasure and pain to heat and cold. Each comes from contact with the world, and each has a beginning and an end. A person who remembers this still feels them, but isn't ruled by them.
 worry: The tightness you feel now is a season, not the whole year. You don't have to make it leave; you only have to let it move through.
 grief: This isn't asking you to hurt less. It is a promise that the sharpest part of pain changes, even when it seems it never will.
 good: Good times pass too, and knowing that can make you more present for them. Enjoy this one fully, without gripping it.
 low: Feeling low can seem like it was always here and always will be. It wasn't, and it won't.
 @2:26-28
-Arjuna is grieving for people he hasn't lost yet. Krishna points out that whatever is born will one day end, and that this part of life cannot be argued with. Acceptance doesn't mean liking what happened. It means no longer spending your strength fighting what can't be changed.
+Arjuna is grieving over deaths that haven't happened yet. Krishna says that whatever is born will die, and that grief can't change what is certain. The loss is still real, but fighting the fact of it adds a second pain to the first.
 grief: You can't argue with a loss, and you don't have to be at peace with it today. Letting it be real, a little at a time, leaves you more room to love what was.
 worry: Some of what you fear may be outside your control. Setting that part down frees you to look after the part that isn't.
 anger: Part of anger is the wish that it had gone another way. You can admit it was wrong and still stop fighting the fact that it happened.
 @2:31-33
-Arjuna wants to walk away from a war, though his side's cause is just. He is a warrior, and Krishna tells him that defending what is right is his duty, even now. Few of us will ever face a battle, but most of us will face a moment when staying quiet would be easier than standing up for what is right.
+Arjuna is a warrior, and his side's cause is just, but he wants to walk away. Krishna tells him that abandoning a just cause would itself be wrong. The verse is about a warrior's duty in battle, and the lesson takes from it the part that applies to everyone: doing what is right even when it is hard.
 anger: If you were wronged, you're allowed to say so. Standing up can begin with telling one person you trust, or with keeping yourself safe.
 conflict: You can be firm about what is right and still be decent to the other person. Say the true thing plainly, without trying to wound.
 worry: Doing the right thing can be frightening. You don't have to do it perfectly or all at once.
 @2:40
-Krishna promises that on this path nothing is wasted and no step is a step backward. Even a little sincere effort protects you, whether or not you can see the result yet.
+Krishna is introducing Arjuna to the path of action, and he begins with a promise. On this path, no effort is wasted and nothing done sincerely can do harm. Even a little of it helps.
 worth: Falling short doesn't erase what you've already built. The effort you made still counts, and you start again from there, not from zero.
 tired: You may not see what your effort has done, but it has not disappeared. A small amount today is enough.
 restless: One slip does not undo your progress. What you practiced before it is still yours to return to.
 guilt: One wrong turn doesn't cancel the good you've done. The next honest thing you do counts too.
 good: Hope like this has something solid under it. Every honest step you take from here will count.
 @2:41
-Krishna contrasts a mind with one clear aim to a mind whose thoughts branch in every direction. When you know what matters most, many smaller decisions get easier.
+Krishna compares two kinds of mind. One has a single aim, and the other branches endlessly from thought to thought without settling. A clear purpose is what gathers the mind together.
 lost: You don't need an answer to everything. Ask which one thing matters most in this season, and let the other choices line up behind it.
 restless: A scattered mind settles when it has somewhere to go. Choose one thing to give yourself to next, and let the rest wait.
 tired: Overwhelm is often too many aims at once. Naming the one that matters most gives you permission to put some of the others down.
 good: Focus like this is precious. Protect it by saying no to one thing that would scatter it.
 @2:47
-Arjuna is so afraid of what this war will bring that he can't act at all. Krishna tells him that the work is his to do, but the result was never his to control. When you stop measuring yourself by how things turn out, you can put your whole attention into what you are doing.
+Arjuna is so troubled by what this war may bring that he can't act at all. Krishna separates two things that Arjuna has tied together: the work, which is his to do, and the result, which isn't his to control. He adds that this is no reason to do nothing.
 worry: Much of worry lives in the outcome, which was never fully yours to control. Give your care to the part in front of you, and let the result be what it is.
 anger: You can do everything right and still be treated unfairly. What you gave was honest, and that part is still yours.
 worth: How something turns out is not a verdict on you. Your part is the honest effort, and that is something you can stand on.
 lost: Since no one can see how a choice will turn out, choose by what is right to do, not by which outcome you can guarantee.
 conflict: You can choose how you speak, but not how they answer. Say the honest, kind thing, and let the rest be theirs.
 @2:48
-Krishna describes yoga itself as evenness of mind: staying steady whether things go well or badly. You still care and still try, but your balance no longer depends on the score.
+This is one of the Gita's own definitions of yoga: evenness of mind. Krishna isn't asking Arjuna to stop caring about his work. He is asking him to do it without being lifted up by success or crushed by failure.
 worry: Picture it going well, then picture it going badly. In both, you are still you. That steadiness is something you can bring with you.
 anger: A setback can knock you flat or simply be a setback. Evenness gives you a moment to decide what it will mean.
 good: Success is easier to enjoy when you aren't leaning your whole weight on it. Take it in, and stay the same person.
 @2:50
-Krishna calls yoga "skill in action". The skill he means is an even mind: giving yourself to the work in front of you without being thrown by how it goes. Balance keeps devotion from wearing you out, and devotion keeps balance from turning into not caring.
+Krishna calls yoga "skill in action". The skill he means is an even mind, one that is devoted to the work and steady about how it goes. In the verse, balance and devotion belong together.
 good: Making something well is its own kind of joy. Give it your whole attention, and let it be finished when it's finished.
 tired: Devotion doesn't mean giving until nothing is left. Rest is part of doing this well for a long time.
 restless: Give one task your full attention for a short while. Care is easier to keep up when there is only one thing to care about.
 @2:55-57
-Arjuna asks what a truly wise person is like, and Krishna begins with this: they are content in themselves. When your peace comes from within, getting or missing what you want no longer decides your day.
+Arjuna has asked how to recognize a truly wise person. Krishna's answer begins inside: they are satisfied in themselves, so they don't need their desires to be met in order to be at peace. Good and bad fortune still come, but neither one decides how they are.
 restless: Wanting tells you that relief is in the next thing. Try pausing before you reach for it, and notice what is already all right.
 alone: Company matters, and it's natural to miss it. You can also become a kinder companion to yourself while you wait for it.
 worth: If your worth rises and falls with approval, it will never rest. There is a steadier place in you that no one hands out.
 @2:58-61
-Krishna's image is a tortoise drawing in its limbs. You can step back from what pulls at you, not because the world is bad, but because your attention is worth protecting.
+Krishna compares a wise person to a tortoise drawing in its limbs. The senses are strong enough to carry away even a wise mind, so steadiness comes from being able to draw them back. The tortoise isn't rejecting the world; it knows when to turn inward.
 restless: Make the pull a little harder to answer, and put some distance between you and it. Drawing back gently works better than fighting it.
 tired: Too much coming in wears a person down. Give your senses a quiet hour, and let your mind catch up with you.
 @2:59
-Krishna is honest about cravings: you can keep away from something and still long for it. He says the longing itself fades once you have seen something higher. Turning toward what matters most to you can do what willpower alone can't.
+Krishna points out that keeping away from something doesn't end the longing for it. The longing fades only when a person sees something higher. This is why the lesson is about what to turn toward, and not only what to avoid.
 restless: You don't have to fight the pull all day. When it comes, go to something that matters to you, even for ten minutes.
 low: Wanting something to take the feeling away makes sense. Reach for the thing that leaves you a little better afterward.
 @2:62-63
-Krishna traces how a passing thought becomes wanting, wanting becomes anger, and anger clouds judgment. The earlier you notice the chain, the easier it is to step out of it.
+Arjuna has asked what a wise person is like, and Krishna explains how people lose that steadiness. Thinking about something leads to attachment, attachment to desire, and desire to anger, until a person can no longer tell right from wrong. It all starts with a thought, which is the easiest place to stop it.
 restless: The moment to act is before the urge is strong. Notice the first thought, name it, and do something else with your hands.
 anger: Anger usually began earlier, as a small wish that wasn't met. If you can find that moment, you can choose differently next time.
 guilt: Looking back at how it started isn't about blame. It shows you the early point where a different choice is easiest.
 @2:64-66
-Krishna says that a person who moves among things without grabbing or pushing away becomes calm. Peace doesn't come from arranging life perfectly. It comes from needing it less to be a certain way.
+Krishna has just described how desire and anger can ruin a person. Here is the other way to live: moving through the same world without grabbing at some things or pushing others away. That is where peace comes from, and he says that there is no happiness without it.
 worry: Notice what you are bracing against. You can prepare for it without spending the whole day pushing it away.
 restless: You don't have to follow every pull or fight every push. Let one pass today and see how quickly it fades.
 good: This ease is worth noticing. It stays longest when you don't try to hold it in place.
 guilt: Going over it again and again won't change it. Do what you can to put it right, and then let your mind rest.
 grief: You don't have to push the sadness away, and you don't have to hold on to it to prove your love. Let it move at its own pace.
 @2:70-71
-The sea stays full and calm however many rivers pour into it. Krishna says peace comes to a person who can let desires arrive without being ruled by them, and who doesn't need everything to be "mine".
+Rivers keep pouring into the ocean, and it stays full and unmoved. Krishna says that a peaceful person is like this: desires come in, but they don't disturb what is there. What makes this possible is living without "mine" and without self-importance.
 restless: Wanting will keep flowing in; that part isn't a failure. You can feel it arrive without letting it move you.
 anger: Ask how much of the hurt is about what was "mine". Loosening that word, even slightly, can take some heat out of it.
 good: You can enjoy what you have without needing it to prove anything about you. That is what makes it light.
 @3:4-5
-Arjuna has been hoping to solve his trouble by walking away from it. Krishna tells him that no one becomes free by refusing to act, because no one can stop acting even for a moment. Freedom comes from how you act, not from getting out of it.
+Arjuna hopes that he can escape his trouble by refusing to act. Krishna says that this isn't possible, because no one can stop acting even for a moment. Freedom comes from how a person acts, and not from doing nothing.
 lost: Waiting for certainty is also a choice, and it has its own cost. One small step will teach you more than another week of weighing.
 low: When nothing feels worth starting, start something very small anyway. Motivation often follows movement.
 worry: Avoiding the thing can make it grow. A small action toward it usually shrinks it.
 restless: Waiting rarely makes a task smaller. Do five minutes of it badly; you can improve it once it exists.
 @3:6-7
-Krishna warns against a person who holds back on the outside while the mind keeps feasting. Real restraint is quieter: it begins with where you let your thoughts settle.
+Krishna describes someone who holds back on the outside while their mind stays fixed on what they want. He calls this false, because nothing has really changed. Restraint that starts in the mind is the real kind, and it leaves a person free to act.
 restless: Holding back is hard while the mind keeps rehearsing. Give your thoughts something better to rest on, and the holding gets lighter.
 anger: You may have kept the words in while still arguing in your head. Let the inner argument end too, when you're ready.
 @3:8-9
-Krishna asks Arjuna to do his work as an offering, not only for himself. When work serves something larger, it stops being only a burden or a way to get ahead.
+Krishna has told Arjuna that he can't avoid action. Now he says what kind of action doesn't tie a person down: work done as an offering, and not for oneself. The work can be the same; what changes is whom it is for.
 tired: Think of one person your effort helps. The work may be the same size, but it can feel less heavy when it is for someone.
 lost: Instead of asking only what you want to do, ask who you'd like to be useful to. The answer often points somewhere.
 @3:10-13
-Krishna describes life as a circle of giving: we are sustained by others and by the world, and we sustain them in turn. Giving back is how we take our place in that circle.
+In these verses, people make offerings to the gods, and the gods send what people need. Krishna uses this to describe life as a circle of giving. Someone who only takes from it is like a thief, because everything they enjoy came from others first.
 good: Gratitude wants somewhere to go. Pass some of this on to a person who helped make it possible.
 alone: Giving is one way back into the circle. A small kindness to someone nearby can open a door for both of you.
 grief: What they gave you is still with you. When you're ready, passing some of it on is one way to honor it.
 @3:17-18
-Krishna describes a person who is at rest in themselves and doesn't depend on anyone or anything to feel complete. That contentment is not something to earn. It is something to come back to.
+Krishna has been telling Arjuna that everyone must act, and here he describes the one exception: a person who is completely content within. They have nothing left to gain and depend on no one for their happiness.
 alone: You are allowed to want people around you. In the meantime, there is a place in you that is not empty, and you can visit it.
 worth: You may be waiting to feel like enough once you achieve something. This teaching suggests that you can begin from enough.
 restless: The next thing may please you, but it can't complete you. Sit for a minute without it and see what's there.
 @3:19
-Krishna says to keep doing the work that is yours, without clinging to it. Doing a thing because it needs doing is simpler, and often calmer, than doing it for what it might bring.
+Krishna has explained that everyone has work to do and that no one can escape action. This is his conclusion: do what needs to be done, but without clinging to it. The work gets done either way, and the attachment is the part that weighs on a person.
 tired: Let go of doing it perfectly or being thanked for it. Just do what needs doing next, and then rest.
 worry: Set aside how it will be received. Ask only what needs doing now, and do that.
 low: Pick one small thing that needs doing today, like the dishes or a short walk. You don't have to feel like it for it to count.
 grief: Today, only the next small thing needs doing. The rest can wait, and so can the people asking for it.
 @3:20-24
-Arjuna is someone people look up to, and Krishna reminds him that they will follow what they see him do. You teach by how you live, whether or not you mean to.
+Arjuna is a leader, and Krishna reminds him that people follow what a leader does. He offers himself as an example: he has nothing left to gain, yet he keeps working so that others won't go astray. How a person lives teaches something, whether or not they mean it to.
 conflict: Someone may be learning from how you handle this, even now. Repairing things after a hard moment is also an example worth setting.
 guilt: You don't have to be flawless to be a good example. Owning a mistake shows others how it's done.
 @3:25-26
-Krishna asks the wise not to unsettle people who are still learning, but to encourage them by example. Real help starts from where someone is, not from where you think they should be.
+Krishna has been explaining a high ideal, which is to act without attachment. Here he tells the wise not to unsettle people who aren't there yet. They help more by working beside them and doing it well than by telling them that they are wrong.
 conflict: The person testing your patience may be further back on the road than you hoped. Meeting them there works better than pulling.
 alone: Closeness often grows when we stop trying to fix each other. Be curious about where the other person is.
 @3:27-28
-Krishna says that every action comes from many forces of nature working together, though the ego thinks, "I am the doer." Seeing this loosens both pride and blame.
+Krishna says that every action comes from many forces of nature working together: the body, the senses, and the world around them. The ego takes all of this and says, "I am the doer." Seeing how much else is involved leaves less room for pride.
 guilt: You are not the only cause of how things went. Take your honest share of it, and put down the rest.
 anger: Many things led to this moment, and not all of them were about you. You can speak up about it without bitterness.
 good: Many hands and a little luck helped bring you here. Remembering them makes success feel warmer.
 conflict: What happened between you had more than one cause. Own your part without taking on all of it.
 @3:30
-Krishna asks Arjuna to hand his actions over to something higher and to act without feverish hope or worry. The task stays the same, but the inner strain falls away.
+Krishna tells Arjuna to hand his actions over to him and to fight without hope, selfishness, or "mental fever". The fever is the worry about how things will turn out. The task in front of Arjuna stays the same, but he can meet it with a calm mind.
 worry: Anxious hope is still anxiety. Do the preparing, then hand over the part you can't do anything about.
 tired: Some of the weight may be the task, and some may be the strain around it. See if you can put the second one down.
 @3:33-34
-Krishna notes that people act according to their nature, and that likes and dislikes lie in wait along the way. Knowing who you are is different from obeying every pull you feel.
+Krishna separates two things that can feel alike. One is a person's nature, which even the wise follow. The other is the pull of liking and disliking, which lives in the senses. He calls the second an enemy, because it can lead a person away from the first.
 lost: Set the loud wants and fears aside for a moment. What remains when they go quiet is a better guide.
 restless: This pull is not the same as who you are. You can notice it and still go the way you meant to.
 @3:35
-Arjuna is a warrior who has talked of giving it all up and living on charity. Krishna says it is better to do your own duty imperfectly than someone else's perfectly. A borrowed life never quite fits, however well you perform it.
+Arjuna is a warrior who has said that he would rather give it all up and live on charity. Krishna tells him that his own duty, done imperfectly, is better than someone else's done well. A path that belongs to someone else is never quite safe, however good it looks.
 lost: You may do someone else's plan well and still feel lost in it. Your own way can be uneven and still be right for you.
 worth: You're comparing your rough beginning with someone else's polish. Your path only asks that you walk it.
 anger: Envy often measures you against a path that isn't yours. Their success takes nothing from your own.
 @3:37-41
-Arjuna asks something most of us have wondered: why do people do wrong even when they don't want to, as if something were pushing them? Krishna answers that it is desire, and the anger that comes with it. He calls desire a fire that is never satisfied, and says it hides our wisdom the way smoke hides a flame. The wisdom is still there underneath.
+Arjuna has just asked why people do wrong even when they don't want to, as if something were forcing them. Krishna's answer is desire, and the anger that comes with it. He compares it to a fire that is never satisfied: feeding it only makes it grow.
 anger: Anger makes one side of things very loud. Wait for the smoke to clear before you decide what this means.
 restless: Even Arjuna asks why we do what we don't want to do. The craving is covering your judgment for a while; it hasn't replaced it.
 guilt: Something clouded you, and you acted from inside the cloud. That explains it without excusing it, and it can clear.
 @3:42-43
-Krishna describes an order within us: the senses, then the mind, then understanding, and deepest of all the Self. When the deeper part leads, the louder parts settle.
+Krishna has just named desire as the enemy, and now he says where the strength to face it comes from. He describes layers in a person: the senses, then the mind, then the understanding, and deepest of all the Self. Each layer can be steadied by the one beneath it.
 restless: The urge is loud, but it isn't the deepest thing in you. Ask what the steadier part of you wants tonight.
 worry: Beneath the racing thoughts there is a part of you that is simply watching them. Rest there for a few breaths.
 @4:10
-Krishna says that many people have found their way to him by letting go of attachment, fear, and anger. The three are linked: we fear losing what we cling to, and we grow angry when it is taken.
+Krishna says that many people have reached him by becoming free of attachment, fear, and anger. The three are connected. People fear losing what they are attached to, and they get angry when it is taken away.
 anger: Under anger there is often a fear of losing something. Naming what you're afraid of can soften the rest.
 worry: Ask what you are afraid to lose. Holding it a little more loosely can quiet the fear around it.
 @4:11
-Krishna says that however people approach him, he meets them, because every path is his. If the divine can welcome so many ways of seeking, we can be generous about them too.
+Krishna says that however people come to him, he meets them there, because every path is his. If God welcomes people on every path, there is little reason for us to look down on anyone's.
 conflict: You don't have to agree with someone to respect that they are trying. That bit of room can change a conversation.
 alone: People who live differently from you may still have a place for you. Begin with curiosity.
 @4:14-15
-Krishna says that action does not bind him because he has no craving for its fruit, and that seekers before Arjuna worked in this same spirit. You are joining a long line of people who simply kept going.
+Krishna says that action doesn't bind him, because he wants nothing from it. People who understood this long ago kept on working in the same spirit. He asks Arjuna to do the same, as one more person in a long line.
 tired: Others have stood where you are, worn out and unsure, and kept on with what was theirs to do. You are in good company.
 lost: When you can't see far ahead, look at people you admire and how they kept working. Then do the next piece of yours.
 @4:16-18
-Krishna says that even the wise are puzzled by what action really is, and that a clear person can find stillness while acting. Calm doesn't have to wait until the work is over.
+Krishna says that even the wise are confused about what action really is. A wise person can see inaction in action, which means that they can be busy on the outside and still within. Stillness, in this sense, doesn't depend on having nothing to do.
 tired: Rest may be a while off, but you can find small stillness inside the day. Do one thing at a time, with one full breath before the next.
 restless: A busy mind can grow quiet inside a simple task. Give your whole attention to something ordinary.
 worry: You don't need to clear your schedule to feel calm. Slow down inside what you're already doing.
 @4:18
-Krishna says that a wise person sees action even in inaction. Standing still, staying silent, and putting something off all have effects of their own.
+This verse is a riddle: the wise see inaction in action, and action in inaction. The second half is where the lesson comes from. Holding back also has consequences, so it is a kind of action too. Arjuna is facing exactly this, since refusing to fight would also decide something.
 lost: Not deciding feels safe, but it is also a decision. If staying is right, choose it on purpose.
 tired: Rest can be a choice too, not a failure to act. If you need to stop, stop on purpose and without guilt.
 @4:19-21
-Krishna describes a person who is always content and depends on nothing, fully active yet free of grasping. They don't need the result in order to be all right.
+Krishna is describing what a wise person's actions look like from the inside. They are fully active, but they want nothing for themselves from what they do, so they are content however it turns out.
 worry: You can want this to go well without needing it in order to be all right. Those are two different things.
 good: Contentment like this doesn't come from having everything in place. Notice that it is here now, and let that be enough.
 @4:22
-Krishna describes a person who is content with what comes to them, free from envy, and steady whether they succeed or fail. Comparing takes you out of your own life and into someone else's. Contentment brings you back.
+Krishna is describing someone who acts without being bound by what they do. They are content with whatever comes, free from envy, and steady in success and failure. Envy comes from measuring your life against someone else's, so contentment and comparison don't go together.
 anger: If it's hard to see someone else have what you wanted, that is a very human feeling. You can feel it, and still turn back to what is good in your own life.
 worth: You see your own life up close, and everyone else's from a distance. It was never a fair comparison.
 restless: Wanting what others have can keep you searching. Name one thing in your day that you wouldn't trade.
 good: This is yours. It doesn't have to be better than anyone else's to be good.
 @4:23-24
-Krishna describes work done as an offering, in which the giver, the gift, and the act all belong to something larger. Any ordinary task can be done in that spirit.
+Krishna is describing a fire ritual, in which butter is poured into the flames as an offering. To a wise person, he says, the butter, the fire, and the one offering it are all God. Work done in this spirit becomes an offering too.
 tired: Everyday work can feel invisible. Treated as an offering, even the smallest part of it has meaning.
 good: You have something to give right now. Let your work today be a way of saying thank you.
 @4:33
-Krishna says that offering understanding is worth more than offering things, because all action finds its completion in wisdom. What you learn from your effort outlasts the effort itself.
+Krishna has been describing different kinds of offerings that people make. He says that an offering of wisdom is greater than any offering of things, because all action leads to understanding in the end. What a person learns from an effort can outlast its result.
 guilt: Even this can teach you something. Ask what you understand now that you didn't before.
 anger: Something in this hurt, and it may also have shown you something. Keep what you learned, even while you put the anger down.
 @4:34
-Krishna tells Arjuna to seek out those who see clearly, and to come with humility and honest questions. Learning starts when we can say, "I don't know yet."
+Krishna has just praised wisdom above every other offering, and here he says how to find it: go to those who have seen the truth, serve them, and ask. In his time, a student would bow down before a teacher. The bow stands for humility, which is what makes it possible to learn.
 lost: You don't have to work this out alone. Think of one person whose judgment you trust, and ask them plainly.
 worth: Not knowing everything is not a failing. It makes you a learner, and asking is how learners grow.
 good: Follow that curiosity. Find someone who knows more than you do, and ask them your best question.
 @4:35
-Krishna says that with real understanding you will see all beings in yourself, and in the divine. The line between "me" and "them" grows thinner.
+Krishna is telling Arjuna what wisdom will do for him. He will no longer be confused in this way, because he will see all beings in himself, and in God. The people around him will stop looking so separate from him.
 alone: The people around you carry worries and hopes much like your own. You are less separate from them than it feels.
 anger: The person who hurt you wants to be safe and loved, as you do. Seeing that doesn't excuse them, but it can loosen the grip on you.
 conflict: They may be as hurt or as stubborn as you feel. Remembering that can make the first message easier to send.
 grief: Almost everyone you pass has lost someone or something they loved. You are not alone in this, even when it feels private.
 @4:36-38
-Krishna says that even someone who has done great wrong can cross over it on the raft of understanding. Your past is something you can learn from, and you don't have to keep living inside it.
+Arjuna is afraid of doing something unforgivable. Krishna tells him that even the worst wrongdoer can cross over it all on the raft of understanding. Wisdom, he says, burns away the past as a fire burns wood, and it comes to a person in time.
 guilt: Guilt can show you what matters to you. Once you have understood it and made what repair you can, you're allowed to go forward.
 restless: What happened before does not decide what happens next. Learn what it has to show you, and begin again.
 @4:39
-Krishna says that a person with faith, devotion, and mastery over the senses gains wisdom, and that wisdom soon brings peace. Peace is what grows from a way of living.
+Krishna lays out a path in three steps. Faith, devotion, and self-control lead to wisdom, and wisdom leads to peace. In this view, peace comes as the result of a way of living.
 lost: You may be looking for peace first and direction second. Try a steady practice, and let both grow from it.
 restless: Settling down takes a little trust and a little practice. Neither has to be perfect to start working.
 @4:40-42
-Arjuna is still torn about what to do. Krishna warns that endless doubt leaves a person with no peace anywhere, and tells him to cut through it with understanding and stand up. Doubt is a question that wants an answer, not a place to live.
+Krishna is ending a long teaching, and Arjuna is still torn. Krishna says that someone who only doubts finds no happiness anywhere, and he calls understanding the sword that cuts through doubt. Then he tells Arjuna to get up. Questions are welcome in the Gita, but they are meant to lead somewhere.
 lost: Write down what you would need to know to decide. Find out what you can, then give yourself a date to act.
 worth: Test the doubt against what you actually know about yourself. Then do the next thing, even with a little of it left.
 @5:1-6
-Arjuna asks whether it is better to give up action or to act. Krishna answers that acting while letting go inside is the easier and better way. You can stay in your life and still put down the weight of it.
+Arjuna is confused because Krishna has praised both giving up action and doing it. He asks which one is better. Krishna says that both lead to the same place, but that acting is the better way. What needs to be given up is hatred and craving, and that can happen in the middle of an ordinary life.
 tired: Letting go doesn't mean walking away from people who need you. It means releasing the idea that all of it rests on you.
 lost: You may not need to leave everything to feel free. See first what changes when you loosen your grip on it.
 grief: Life keeps asking things of you, even now. You can do a few of them and still be grieving. One doesn't cancel the other.
 @5:7-9
-Krishna describes a clear-minded person who sees, hears, and works while thinking, "I do nothing at all." Without the ego's running commentary, action becomes lighter.
+Krishna describes how a wise person experiences ordinary life. While seeing, hearing, eating, or walking, they think, "I do nothing at all." The body and senses are doing their work, and the person doesn't turn it into a story about themselves.
 worth: Feeling not good enough often comes from watching yourself. Turn your attention back to what you're doing, and the watcher grows quiet.
 worry: Much of the fear is about how you will look. Put your attention on what you're there to give.
 @5:10-12
-A lotus leaf sits in water without getting wet. Krishna says a person can work in the world the same way, giving fully without being soaked by the need for reward.
+A lotus grows in water, but its leaves don't get wet. Krishna says that a person can live in the world in the same way, by working without being attached to the reward. He says that this brings lasting peace, while chasing the reward ties a person down.
 anger: It's fine to say that you deserved better. But don't let how they acted spoil the good in what you gave.
 tired: Wanting thanks and not getting it is exhausting. See if you can give this one freely, and look for care elsewhere too.
 @5:18
-Krishna says that the wise look at a scholar, a cow, an elephant, and an outcast and see the same worth in each. Status is only the surface.
+In Arjuna's time, a learned priest had the highest standing, and an outcaste had the lowest. Krishna names both, along with a cow, an elephant, and a dog, and says that the wise see them all as equal. Rank belongs to the surface, and worth lies deeper.
 worth: This includes you. The worth you easily see in others is not missing in you.
 alone: You belong among other people as much as anyone does. Nothing about you puts you beneath them.
 conflict: You can disagree with what someone did and still remember that their worth equals yours.
 good: You know your own worth right now. It's a good day to help someone else see theirs.
 @5:20
-Krishna describes someone who isn't swept up by good news or thrown by bad news. The feelings come, but they don't take over.
+Krishna is describing someone whose peace rests in something that doesn't change. Pleasant and unpleasant things still happen to them. They just aren't carried away by the one or knocked down by the other.
 worry: Whatever comes tomorrow, you can meet it from the same place. Practice now with one slow breath.
 good: Let the good be good without needing it to stay. Steadiness is what helps joy last.
 low: A flat day isn't a sign that you're doing life wrong. You can be steady on this kind of day too.
 grief: Some hours will be gentle and some will be awful. You don't have to be ready for either one, only honest about which this is.
 @5:21-22
-Krishna says that pleasures which come from outside have a beginning and an end, so they can't hold us up for long. The joy found within doesn't run out in the same way.
+Krishna compares two kinds of happiness. One comes from contact with outside things, so it starts and ends with them, and the ending hurts. The other is found within, and he says that it has no end.
 restless: The relief is real, but it's short, and it leaves you wanting again. Try something quieter that still feels good an hour later.
 good: Notice which parts of this happiness depend on circumstances and which come from within. Feed the second kind.
 @5:23
-Krishna says that a person who can withstand the surge of desire and anger is truly at peace. He doesn't say that the surge won't come, only that you can stay standing until it passes.
+Krishna doesn't say that a wise person never feels desire or anger. He says that the impulse comes, and that they can withstand it. He calls such a person happy, because the feeling passes through without taking over.
 anger: The surge usually passes if you don't feed it. Step away, breathe, and speak after it has moved through.
 restless: An urge is a wave. It rises, peaks, and falls, even if you do nothing about it.
 conflict: The next hard talk will have a moment when you want to strike back. If you can wait through it, the talk can go somewhere new.
 @5:25
-Krishna says that people who find lasting peace are those who delight in the good of all beings. Caring for others is part of how we become whole.
+Krishna is describing people who have found complete freedom. They have mastered themselves, and they care about the good of all beings. He puts the two together: inner freedom shows up as care for others.
 alone: One way through loneliness is to be of some use to someone. It can be as small as asking how they are and really listening.
 good: When life is good, there is more to share. Let your happiness make someone else's day easier.
 tired: You are one of the beings whose welfare matters. Include yourself in the care you give.
 low: Doing something kind for someone can bring a little light into a grey day. Keep it small, and let it be enough.
 @6:1-4
-Krishna says that a true renunciate is not the one who stops working but the one who does what is needed without leaning on the result. The letting go happens inside.
+In Arjuna's time, people who gave up worldly life also gave up its work and its rituals. Krishna says that this alone doesn't make someone holy. The one who has truly let go is the person who still does their duty but doesn't depend on what comes of it.
 tired: You can keep caring and still let go of controlling how it all goes. That second part is often what wears us out.
 worry: Do your part, and practice leaving the rest alone. You can be responsible without carrying everything.
 @6:5-6
-Krishna says that your own self can be your friend or your enemy. How you speak to yourself decides which one you wake up with.
+Krishna says that the self can be its own friend or its own enemy. It is a friend to someone who has learned to guide their own mind, and it works against someone who hasn't. Others can help, but this part is up to each person.
 worth: Listen to how you've been talking to yourself. Try the words you would use with a friend in the same spot.
 tired: Start by being on your own side. One kind act toward yourself today is a real beginning.
 restless: Harshness rarely ends a habit. Be the friend who helps you up and says, "Let's try again."
@@ -276,379 +279,379 @@ low: When you feel low, it's easy to turn on yourself. Stay on your own side tod
 guilt: Punishing yourself doesn't help the person you hurt. Be honest with yourself, then be a friend to yourself while you put it right.
 grief: Be the friend you need right now. Eat something, rest, and let someone help if they offer.
 @6:7-8
-Krishna describes someone at peace in cold and heat, pleasure and pain, honor and dishonor. Their calm comes from knowing themselves, so it doesn't rise and fall with the day.
+Krishna describes someone who stays balanced through heat and cold, pleasure and pain, honor and dishonor. Even gold and a lump of earth look the same to them. They are steady because what satisfies them is within, where these changes don't reach.
 worry: Praise or criticism may come, and neither one changes who you are. Let that be the ground you stand on.
 grief: An even mind can still be a sad one. Here it means letting the hard hours come and go without fighting each one.
 @6:9
-Krishna praises the person who keeps the same goodwill toward friends, strangers, and even enemies. This doesn't mean trusting everyone equally. It means not letting anyone turn you bitter.
+Krishna lists every kind of person in someone's life: friends, enemies, relatives, strangers, good people and bad ones. He praises whoever can meet them all with the same mind. It doesn't mean treating everyone the same way, only that no one is met with ill will.
 anger: You can step back from someone and still not wish them harm. That goodwill protects your heart more than theirs.
 alone: Offer a little warmth without first deciding who deserves it. Friendships often begin that way.
 conflict: You can hold your view and still wish them well. That leaves a door open, even if neither of you is ready to use it.
 @6:10-15
-Krishna gives practical advice: find a quiet, clean place, sit steadily, and gather the mind. Stillness is something you make room for, not something you wait to feel.
+Krishna is teaching Arjuna how to meditate, and his advice is practical: a clean, quiet place, a steady seat, and a straight back. These details have one purpose, which is to help the mind settle. Stillness needs time and a place of its own.
 restless: Keep it simple: the same place, the same time, a few minutes. You don't have to be good at it.
 worry: Ten quiet minutes won't remove the problem, but they can change the mind that meets it.
 tired: You need time that asks nothing of you. Even a few minutes, protected, can help.
 grief: Give the sadness a quiet place to be. A few minutes alone with it can be easier than holding it back all day.
 @6:16-17
-Krishna says that this path isn't for those who eat, sleep, or work too much, or too little. Balance in ordinary things is what makes the deeper things possible.
+Krishna is still teaching meditation when he adds a warning. It won't work for someone who eats or sleeps too much, or for someone who eats or sleeps too little. In the Gita, going to extremes is not a sign of devotion.
 tired: Begin with the basics: food, sleep, a little rest between efforts. They are part of the path, not a break from it.
 restless: You don't have to fix everything at once. Bring one thing back to a size that leaves you well.
 worth: Being hard on your body or your schedule won't make you worthier. Steady, moderate care is the better way.
 low: Start with the plain things: a meal, some sleep, a little time outside. They won't fix everything, but they give you something to stand on.
 @6:18-22
-Krishna compares a settled mind to a lamp in a place with no wind. In that quiet there is a contentment that even great sorrow can't fully shake.
+Krishna compares a settled mind to a lamp in a place with no wind, where the flame doesn't flicker. He is describing what meditation leads to: a quiet joy that a person finds within. Once they have found it, he says, even heavy sorrow doesn't shake them.
 grief: You may not feel this today, and that's all right. Beneath the grief there is a quiet that it hasn't destroyed.
 good: You have touched some of this contentment already. Quiet time is how you learn the way back to it.
 alone: Being by yourself can become a kind of company. Start with a few minutes of not filling the silence.
 low: You may not feel content right now, and you don't have to pretend. Sit quietly for a minute and see if any part of you is at rest.
 @6:23-26
-Krishna knows that the mind will wander. His instruction is simply to bring it back, patiently, as many times as it takes. The returning is the practice.
+Krishna expects the mind to wander, even in meditation. His instruction is to bring it back whenever it does, little by little and without losing heart. The wandering isn't treated as a failure. It is part of the practice.
 restless: Wandering doesn't mean that you're doing it wrong. Each time you notice and come back, you have done the exercise.
 worry: Your mind will go back to the worry. Bring it home without scolding it, again and again.
 grief: Your mind will go back to them, or to how it used to be, many times a day. That isn't failing. Come back gently when you can.
 good: Patience like this is a gift to the people around you. Offer it to someone who needs a little more time.
 @6:29-32
-Krishna describes seeing yourself in every being and feeling their joy and pain as if they were your own. Compassion comes naturally when the other person no longer seems so separate.
+This is what Krishna says a person sees when their mind has become still. They see the same Self in everyone, so other people's joy and pain feel like their own. He calls this the highest kind of yogi.
 alone: You're not the only one feeling this right now. Reaching out to one person may help you both.
 conflict: For a moment, imagine the day from the other side. You don't have to agree with it to understand it.
 good: Joy grows when you can feel other people's too. Let someone else's good news make you happy today.
 @6:30
-Krishna says that whoever sees him everywhere, and sees everything in him, is never separated from him. The divine here isn't somewhere far away that you have to reach. It is in the people, places, and small things already around you.
+Krishna is God speaking in human form, and "Me" in this verse means God. He says that a person who sees him everywhere, and sees everything in him, is never separated from him. The divine isn't somewhere else in this verse. It is already here, in whatever a person is looking at.
 alone: Loneliness can make the whole world feel far away. Look for one thing near you that is alive, or beautiful, or kind, and keep it company for a minute.
 grief: The love you knew was part of something larger, and that hasn't left the world. You may catch sight of it where you don't expect to.
 low: You don't have to feel anything special. Look closely at one small thing, and let that be enough for now.
 good: Notice how much around you is worth loving right now. You can come back to this way of seeing on harder days.
 @6:35-36
-Arjuna complains that the mind is as hard to hold as the wind. Krishna agrees that it is hard, and says that it can be done with practice and letting go.
+Arjuna has just complained that the mind is as hard to control as the wind. Krishna agrees with him. But he says that it can be done with two things together: steady practice, and letting go of what pulls the mind away.
 restless: Even Arjuna found this nearly impossible, and he was told to keep practicing. A few minutes a day is how it changes.
 worry: You can't order your mind to stop worrying, but you can train it. Practice coming back to what is here.
 @6:40-45
-Arjuna fears that someone who tries and falls away will be lost. Krishna answers that no one who does good comes to a bad end, and that they pick up where they left off.
+Arjuna asks what happens to someone who tries sincerely and then falls away. He is afraid that they lose everything. Krishna says that no one who does good comes to a bad end. Even in another life, he says, they begin with what they had already learned.
 restless: What you have already practiced is still part of you. You aren't back at the start; you are continuing.
 worth: Falling away is common enough that Arjuna asked about it. The answer he got was full of hope.
 tired: When you can't see progress, trust that your good efforts are still working underneath.
 guilt: You slipped, and the care you showed before still counts. Go back to it.
 @7:11
-Krishna says that he is the strength in the strong when it is free from craving and attachment. Strength is at its best when it isn't trying to grab something.
+Krishna is telling Arjuna where he can be found in the world. In strong people, he says, he is their strength when it is free of craving and attachment. The same strength can grasp for things or be free of that, and only the second kind is divine.
 conflict: You can be firm without being harsh. Ask what you'd say if you weren't trying to win.
 good: Your confidence is a gift. Use it to serve, and it will stay clean.
 @7:27-28
-Krishna says that wanting and disliking cast a kind of spell, and that under it we don't see things as they are. Clear sight begins when we notice the spell.
+Krishna says that everyone is born into a kind of confusion, caused by wanting some things and disliking others. These likes and dislikes color everything a person looks at. People who get past them, he says, can finally see him clearly.
 lost: Fear and wanting each tell a story about where to go. Set both aside for an hour and look at the plain facts.
 conflict: Strong dislike makes a person look simpler than they are. There may be more here than you can see right now.
 @8:6-8
-Krishna says that we move toward whatever we think about most. So he asks Arjuna to keep him in mind at all times, even in the middle of a battle. The mind goes back to what it knows, so give it something worth going back to.
+Krishna is talking about the moment of death. He says that a person goes toward whatever is in their mind at the end, and that this will be whatever they thought about most in life. So he asks Arjuna to keep his mind on him at all times, even in battle.
 restless: What you keep returning to gets stronger. Choose one good thing to go back to each time your mind wanders.
 lost: Picture the person you'd like to be a few years from now. What do they think about most?
 grief: What you loved can stay with you through ordinary days. Remembering is one way of keeping what matters.
 worth: The way you talk to yourself is practice for who you become. Practice something kinder.
 @9:26
-Krishna says that a leaf, a flower, a fruit, or a little water is enough when it is offered with love. The size of the gift was never the point.
+In Arjuna's time, worship could mean large and costly rituals. Krishna says that he accepts a leaf, a flower, a fruit, or a little water when it is offered with love. What matters is the love behind the gift, not its size.
 worth: You may think that what you have isn't much. Given with care, it is enough.
 tired: You can't do everything, and you don't have to. One small thing done with love is enough for today.
 alone: A small, sincere gesture is enough to begin. A note, a cup of tea, a hello.
 grief: Light a candle, say their name, or write down one memory. Small things done with love are enough.
 @9:27-28
-Krishna asks that everything Arjuna does, from eating to working to giving, be done as an offering. No part of life is too ordinary to have meaning.
+Krishna has just said that he accepts even a leaf offered with love. Now he goes further and includes everything: eating, giving, working, and worship. When all of it is an offering, no part of life is too ordinary to matter.
 tired: The endless small tasks can feel like nothing. Offered to something greater, each one becomes a way of loving.
 lost: Purpose may not be somewhere else. Try bringing it to what is already in your hands.
 good: This is a good time to live with thanks. Let even the simple parts of today be your offering.
 @9:30-31
-Krishna says that even someone who has lived badly should be counted as good once they have truly resolved to change. What you turn toward matters more than where you have been.
+Krishna says that even someone who has done terrible things should be counted as good once they have truly turned toward him. He gives the reason: they have made the right resolve. The change begins with the decision, and the rest follows soon after.
 guilt: You're not your worst moment. Make amends where you can, and let your resolve show in what you do next.
 restless: You have changed direction before, and you can again. It starts with the next choice, not a perfect record.
 @10:8-9
-Krishna describes people who love the same truth, talk about it together, and take joy in it. Some kinds of growth only happen in company.
+Krishna is describing the people who love him. They talk about him together and teach one another, and this makes them happy. Their growth happens in each other's company.
 alone: Look for people who care about what you care about. A class, a group, or a regular place is often where it starts.
 lost: Talk it through with someone who wants good things for you. Their questions may show you what you already know.
 good: Share what is lighting you up. Joy like this grows when it's passed around.
 @10:10-11
-Krishna promises that to those who stay loving and steady he gives understanding, like a lamp lit from within. Clarity often comes to us along the way.
+Krishna is speaking of people who worship him steadily and with love. He says that he lights a lamp of understanding inside them, and the darkness goes. The love comes first here, and the clarity comes after it.
 lost: You don't need the whole answer before you begin. Stay close to what you love, and the way will get clearer.
 grief: Love didn't end with the loss. Keep loving in whatever way you can, and let the light come back slowly.
 low: You may not feel much today. Keep doing one thing you love, even without the spark, and give the feeling time to come back.
 @10:41
-Arjuna asks where in the world he can see Krishna, and Krishna gives a long list that includes the sun and the ocean. Then he sums it up: whatever is glorious, beautiful, or strong comes from a spark of his splendor. Greatness anywhere can remind us of something sacred.
+Arjuna has asked how he can recognize Krishna in the world. Krishna gives him a long list of examples, such as the sun among lights and the ocean among waters, and then sums it up. Anything glorious or powerful shows a small part of his splendor.
 anger: Someone else's gift is not taken from you. See if you can admire it for a moment, and notice what that does to the envy.
 good: What is moving you right now is worth pausing for. Let yourself be amazed by it.
 @11:32-34
-Arjuna has asked to see who Krishna really is, and the vision is overwhelming: Krishna appears as Time itself, which brings everything to an end. He tells Arjuna that larger forces are already at work, and asks him to play his part in them. You are responsible for your part, not for the whole.
+Arjuna has asked to see Krishna's true form, and Krishna appears as Time, which brings everything to an end. He says that the outcome of this war is already decided, and that Arjuna is only his instrument. Arjuna still has a part to play, but the result doesn't rest on him.
 worry: You were never carrying the outcome by yourself. Prepare well, show up, and let the rest be shared.
 tired: You've been acting as if everything depends on you. Your part is enough, and some of this can be put down.
 guilt: Many things shaped how this turned out. Look honestly at your part, and don't take on the rest.
 @11:41-44
-Krishna has just shown Arjuna his full divine form, and Arjuna realizes who his friend has been all along. He remembers the careless things he said while they joked and ate together, and asks to be forgiven as a friend forgives a friend. An honest apology can be that simple: say what you did, and ask.
+Krishna has just shown Arjuna his divine form, and Arjuna realizes who his friend has been all along. He remembers joking with him and speaking carelessly, and he asks for forgiveness, as a friend would ask a friend. He says what he did, and he asks.
 guilt: You don't need perfect words. Name what you did and that you're sorry, and let them take whatever time they need.
 conflict: You can apologize for your part without settling who was more wrong. It may be the first easy breath either of you has taken.
 @11:55
-After the great vision, Krishna sums up the way to him: act with devotion, free of attachment, with no hatred toward any creature. Ill will is the one thing to leave behind.
+Arjuna has just seen Krishna's divine form and been overwhelmed by it. Krishna ends by saying who can reach him: someone who acts for him, lets go of attachment, and has no hatred for any creature. He makes no exceptions, even though they are speaking on a battlefield.
 anger: You can protect yourself and still refuse to carry hatred. Letting go of ill will is a gift to your own peace.
 alone: Old hurts can keep us closed off. Putting one down may make room for someone new.
 conflict: You may be right, and still be tired of being at odds. Letting go of ill will doesn't mean you agree.
 @12:6-8
-Krishna asks Arjuna to rest his mind and understanding on him, and promises to lift him up. When your mind is set on what matters, the smaller storms lose some of their force.
+Arjuna has asked which kind of worship is best. Krishna answers that he quickly lifts up those who keep their minds set on him. For him, the matter is simple: wherever the mind rests, that is where the person lives.
 worry: Your mind keeps returning to what might go wrong. Give it something truer to return to.
 lost: When everything seems equally urgent, come back to what you love and trust most. Decide from there.
 grief: When everything has changed, hold on to one thing that still matters to you. It can be very small.
 @12:9-10
-Krishna is practical here: if you can't hold your mind steady, practice; if you can't do that, simply work for good. There is always a next step that you can manage.
+Krishna has just asked Arjuna to keep his mind fixed on him, and he knows how hard that is. So he offers an easier step, and then an easier one after that. Each of them still leads to the goal.
 tired: If the full version is too much today, do a smaller one. It still counts.
 worth: Falling short of the ideal doesn't rule you out. Krishna keeps offering an easier step until one fits.
 restless: Don't measure yourself against perfect. Take the step that is small enough to repeat tomorrow.
 low: If a full day feels like too much, find the smallest piece that matters to you. Little by little is a real way forward.
 @12:11-12
-Krishna says that letting go of the fruits of action brings peace right away. It's the needing that weighs us down, more than the doing.
+Krishna has been offering Arjuna one easier step after another. The last one is to keep working, but to give up the need for a reward. He says that peace follows this immediately, because the needing is what disturbs it.
 anger: It didn't go the way it should have, and that is a real disappointment. Peace doesn't have to wait until it's put right.
 worry: Try asking, "What would I do here if I didn't need it to go a certain way?" Then do that.
 tired: Notice how much energy goes into needing it to turn out a certain way. You could use some of it to rest.
 @12:13
-Krishna begins his portrait of the person he loves with this: no hatred, only friendliness and compassion. Kindness is not a small virtue here. It comes first.
+Krishna is beginning a description of the people who are dear to him. The first things he names are having no hatred, and being friendly and compassionate toward everyone. Kindness comes before any ritual or knowledge.
 anger: Kindness doesn't mean pretending it didn't hurt. It means not letting the hurt choose your next words.
 worth: "Every being" includes you. Offer yourself the kindness you'd give to anyone else who was struggling.
 alone: Someone near you may be waiting for a kind word too. You could be the one who goes first.
 guilt: Be kind to the person you hurt by telling them the truth. Be kind to yourself by not turning one act into who you are.
 good: Let this warmth reach someone who might not expect it. Kindness is easiest to give when you're full of it.
 @12:14
-Arjuna has asked Krishna which of his devotees know him best. Part of the answer is this picture of someone Krishna loves: content, steady, and settled in their resolve. Contentment here is active. It means meeting each day as it comes and finding something in it to be glad about.
+Krishna is describing the people who are dear to him, and here he calls them "ever content". The word "ever" matters. Their contentment doesn't wait for things to go well, because it comes from devotion and a settled mind.
 good: You're already doing this. Notice what makes today enough, and it will be easier to find again on a harder day.
 restless: Before you reach for more, name one thing that is already good. Wanting gets quieter when it's seen.
 @12:15
-Krishna describes someone who doesn't disturb the world and isn't disturbed by it. Peace runs in both directions: what you give out, and what you let in.
+Krishna is still describing the people who are dear to him. This one doesn't upset the world, and the world doesn't upset them. The peace goes both ways, and it leaves them free of anger, fear, and worry.
 anger: You can decide how far this gets inside you. And you can decide not to pass it on to the next person.
 worry: The world will go on being noisy. You can choose how much of the noise to bring home.
 tired: Notice what disturbs your peace most often. One boundary there may help more than another hour of sleep.
 conflict: Ask what you could do to make this a little calmer. It may be a softer word, or it may be a clear limit.
 @12:18-19
-Krishna loves the person who is the same in honor and disgrace, warmth and cold, and who is at home anywhere. If your peace doesn't hang on one place or one thing, it can travel with you.
+Krishna is finishing his description of the people who are dear to him. They are the same when they are praised or blamed, and he even calls them "homeless". He means that they don't need a certain place, or certain things, to feel at peace.
 alone: It takes time to feel at home with people or in a place. Part of home is already with you, in how you live each day.
 worth: Praise lifts us and blame sinks us, but neither one knows us fully. Let your peace rest on something steadier.
 @13:8-12
-Asked what wisdom is, Krishna lists ways of living: humility, patience, honesty, not harming. Real knowledge is something that people can see in how you treat them.
+Arjuna has asked Krishna what knowledge is. Krishna doesn't list facts or scriptures. He lists qualities, such as humility, patience, honesty, and not harming anyone. In the Gita, knowledge is something that a person lives.
 worth: You don't need to know everything to be good at this. Humility and patience already count as wisdom.
 anger: This is one of the moments where wisdom gets to be lived. Patience here is worth more than being right.
 guilt: Wisdom here can be very simple. Say what you did, say you're sorry, and don't add a reason.
 conflict: Try listening once without preparing your answer. Being patient isn't the same as giving in.
 @13:28-29
-Krishna says that a person sees truly when they see the same divine presence in every being. Someone who sees this way doesn't harm others, because it would be harming themselves.
+Krishna says that the same God lives in every being, and that seeing this is what it means to see truly. A person who sees it doesn't harm others, because they recognize the same presence in others and in themselves.
 alone: The same light is in you and in the strangers you pass. That is a quiet kind of belonging.
 worth: That light isn't given to some and withheld from others. It's in you, on this day too.
 anger: It may be very hard to see in this person right now. You can still remember that it's there.
 @14:5-9
-Krishna explains that three qualities of nature hold us: clarity, restlessness, and dullness. Even clarity can bind us when we cling to feeling good. Noticing what holds you is how you begin to loosen it.
+Krishna says that three forces run through every person: dullness, restlessness, and clarity. Dullness holds people through laziness, and restlessness through constant activity. The surprise is the third. Even clarity can hold a person, when they become attached to feeling happy.
 low: Heaviness is a state that visits everyone. Name it without judging it, then see if one small movement shifts it.
 restless: Notice when you're being driven and not choosing. That moment of noticing is already a little freedom.
 good: Enjoy this clear stretch, and hold it lightly. You are more than your good days, too.
 @14:10-13
-Krishna describes how clarity, restlessness, and dullness take turns within us, and how to recognize each one. Like weather, they shift, and it helps to know what today's is.
+Krishna has just named three forces that run through every person: clarity, restlessness, and dullness. Here he says that they take turns, and he describes the signs of each. No state is permanent, and each one can be recognized when it comes.
 low: Today may simply be a low, heavy day inside. That's weather, not a verdict on you, and it will move.
 worry: Restlessness makes everything look urgent. Naming it as today's weather can give you a little room.
 lost: Big decisions are best made in clear weather. If you're stormy or foggy today, it may be wise to wait.
 grief: Grief changes from hour to hour. A lighter moment doesn't mean you've forgotten, and a heavy one doesn't mean you're going backward.
 @14:19-20
-Krishna says that when you see that it is nature's qualities doing the moving, and know what lies beyond them, you become free. You can have a mood without being carried off by it.
+Krishna has explained that people are moved by three forces of nature: clarity, restlessness, and dullness. A person becomes free, he says, when they see that these forces are doing the moving, and that something in them is beyond all three. The moods still come, but they aren't who the person is.
 anger: This mood is strong, and it will want to act. You can watch it from slightly above and let it pass.
 low: Low moods tell convincing stories. You don't have to believe this one while it's here.
 @14:22-25
-Arjuna asks how you can recognize a person who is no longer ruled by their moods. Krishna describes someone who doesn't hate a state when it comes or long for it when it goes. They sit like a calm witness and let life move.
+Arjuna has asked how to recognize someone who has gone beyond their moods. Krishna says that such a person doesn't hate a state of mind when it comes, or long for it when it goes. They watch it as if they were sitting to one side.
 grief: Let the sadness come when it comes, and let it ease when it eases. Neither one is a betrayal of the person you love.
 good: You don't have to hold on tightly for this to have been real. Enjoy it now, and trust that you can meet what comes next.
 worry: Fighting the feeling often makes it bigger. Try letting it be here, without needing it to leave.
 low: You don't need a reason to feel this way, and you don't need to argue with it. Let it be here, and let it leave in its own time.
 @15:3-5
-Krishna compares our entanglements to a great tree whose roots must be cut with detachment. Pride and attachment are two of the deepest roots, and life is freer without them.
+Krishna compares life in the world to a great tree with deep, tangled roots. The axe that cuts through them is non-attachment. He says that people who are free of pride and attachment reach a place where these roots no longer hold them.
 anger: Ask whether some of this hurt is pride. If it is, letting go of that part may be easier than you think.
 restless: What has a hold on you grew over time, and it has a root. Look for what it gives you, and begin there.
 guilt: Pride may be what makes the apology hard. Put it down for a minute, and say the plain thing.
 conflict: Someone usually has to go first. If pride is all that's in the way, it could be you.
 @16:1
-Krishna lists the qualities that lead a person toward freedom, and fearlessness and a pure heart come first. The two help each other: when you have nothing to hide, there is less to be afraid of.
+Krishna is listing the qualities of a person who is growing toward the divine. The list is long, and it opens with fearlessness and a pure heart. Honesty is on it too. These belong together, since someone with nothing to hide has less to fear.
 worry: You can be scared and still be honest. Saying what is true, even just to yourself, can take some of the fear out of it.
 worth: You don't have to be louder, or different. Being honest about who you are is already brave.
 good: This boldness can take you somewhere. Let honesty steer it, and go.
 @16:2
-Gentleness and compassion are on Krishna's list of the qualities that lead a person toward freedom, right beside courage and strength. Being gentle with people takes strength, and it changes what can happen between you.
+Krishna is listing the qualities of a person who is growing toward the divine. Many of them are about how that person treats others: they do no harm, they are honest, and they are gentle and compassionate toward all beings.
 conflict: You can say a hard thing in a soft voice. Decide what needs saying, and leave out what would only hurt.
 anger: You don't have to pretend that you aren't angry. Give it a little time, so that the words you choose are ones you can stand by.
 good: Let someone feel this warmth from you today. One kind word is enough.
 @16:3
-Krishna counts forgiveness among the qualities of a noble heart, alongside vigor, patience, and freedom from pride. Forgiving is a kind of strength, and it frees the one who does it.
+Krishna is finishing his list of the qualities of a person who is growing toward the divine. Forgiveness is there next to energy, courage, and freedom from hatred. In this company, it reads as a strength.
 anger: Forgiving doesn't mean it was fine, or that trust comes back at once. It means that you stop carrying it. Take the time you need.
 guilt: Let this include yourself. Say sorry where it's owed, and then let forgiveness come to you as well.
 conflict: You can forgive someone and still need things to change. Both can be said in the same talk.
 @16:5
-Krishna has just described the best and the worst in people. Then he turns to Arjuna and tells him not to grieve, because he was born with the good ones. It is a small kindness in the middle of a stern chapter.
+Krishna has just compared divine qualities with cruel and arrogant ones. Then he stops to reassure Arjuna, telling him not to grieve, because he was born with the divine ones. The goodness was already there, before Arjuna had done anything to prove it.
 worth: Being hard on yourself can make the good in you difficult to see. Think of one kind thing you did without being asked. That was you, too.
 guilt: This bothers you because you care about doing right. That care is part of the good in you, and it can help you repair what you can.
 low: You may not be able to feel the good in you today. It is still there when you can't feel it.
 @16:11-13
-These verses are a portrait of people who are never satisfied: they gain one thing today and are already counting on the next. Krishna is showing where endless wanting leads. The way out is to enjoy what is already here.
+Krishna is describing people ruled by greed, and in the last verse he speaks in their voice: this is mine now, and that will be mine next. Their wanting has no end, so they are never satisfied with what they have. The lesson is the opposite of the way they live.
 restless: The next thing may feel good for a while, and then there will be another. Look at something you have now that you once hoped for.
 worry: Some worry comes from trying to secure every part of the future. Name one thing that is enough today.
 good: There is plenty to enjoy right now. Let yourself have it before you plan what comes next.
 @16:14-15
-Here Krishna speaks in the voice of someone drunk on success, who asks, "Who is my equal?" He calls this kind of thinking deluded. It forgets how much of any success comes from other people and from luck.
+Krishna is describing people ruled by greed, and here he speaks in their voice: "Who is my equal?" He ends by calling them deluded. The lesson is the opposite of their boast.
 good: Be proud of this, and enjoy it. Then think of someone who helped, and tell them.
 conflict: Needing to be right can make it hard to hear each other. You can keep your view and still be curious about theirs.
 @16:17
-Krishna describes people who give and perform good deeds only to be seen. A gift from the heart needs no audience.
+Krishna is describing people full of pride in their wealth. They make offerings, but only so that others will see them do it. He says that these are offerings in name only, because the heart isn't in them.
 alone: Closeness grows from small, sincere things more than impressive ones. Give what is real.
 good: You have something to share just now. Give some of it quietly, and enjoy that no one knows.
 @16:21-22
-Krishna calls lust, anger, and greed three gates that lead a person to ruin, and says that whoever turns away from them does what is good for themselves. Each one promises relief and takes your freedom.
+Krishna has been describing people who are ruined by their own desires. He sums up the cause as three gates to hell: lust, anger, and greed. The hell he means is one that people bring on themselves, and walking away from the gates is good for the person who does it.
 restless: You know this pull and where it leads. Turning from it once is an act of care for yourself.
 anger: Anger can feel like strength, but it costs you most of all. You can put it down for your own sake.
 @16:23-24
-Krishna warns that following every impulse brings neither happiness nor fulfillment, and he tells Arjuna to let the scriptures guide him. Whatever wisdom you trust, it helps to know what you stand by before the impulse arrives.
+Krishna has just warned about lust, anger, and greed. He says that following impulse brings neither happiness nor success, and he tells Arjuna to let the scriptures guide him. The scriptures stand for wisdom that has been tested over time, which an impulse has not.
 restless: The pull is strongest in the moment. Decide now, while it's quieter, what you'll do the next time it comes.
 lost: Think of the values, or the people, that have steered you well before. What would they say about this?
 anger: The first thing you want to do may feel good for a minute. Wait until you can ask what you'd stand by tomorrow.
 @17:3
-Krishna says that people are made of their faith: what you trust and look up to slowly becomes who you are. That includes what you believe about yourself.
+Arjuna has asked about people who have faith but don't follow the scriptures. Krishna answers that everyone has faith in something, and that people are made of it: "as a person's faith is, so are they." What someone believes in becomes who they are.
 worth: If you keep telling yourself that you aren't good enough, you can start to live as if it were true. Try believing something kinder, even if it feels strange at first.
 lost: Ask what you believe in most, underneath what others expect of you. Let that help you choose.
 @17:5-6
-Krishna speaks against people who punish their bodies to impress others or prove something. He says that he lives in the body too, so hurting it hurts him. Discipline is meant to help you grow, and it needs kindness to work.
+Some people in Arjuna's time starved or hurt their bodies to show how holy they were. Krishna condemns this. He says that he lives in the body too, so torturing it hurts him. Real discipline doesn't need cruelty.
 worth: You live in this body, and it deserves care as it is. Do one kind thing for it today that has nothing to do with changing it.
 tired: Pushing harder isn't always the disciplined choice. Rest may be what your body is asking for.
 restless: A slip doesn't call for punishment. Go back to your plan with the patience you'd give a friend.
 guilt: Punishing yourself doesn't repair anything. Put that energy into one thing that helps.
 @17:8-10
-Krishna describes foods by what they do to us: some leave a person strong and cheerful, and others leave them uncomfortable or dull. The same kind of noticing works for more than food. When you pay attention to how something leaves you feeling, you can keep choosing what is good for you.
+Krishna describes foods by what they do to us: some bring strength and cheer, and others bring pain or dullness. The lesson takes this beyond food. How something leaves you feeling can show you whether it is good for you.
 tired: Think about what has given you energy lately, and what has taken it away. Do a little more of the first today.
 low: On a low day, it helps to know what usually does you some good. Pick one small thing like that, even if you don't feel like it yet.
 restless: Ask how you feel an hour later, as well as in the moment. That answer can help the next time you feel the pull.
 good: Notice what helped bring this feeling on. You can make more room for it.
 @17:14
-Krishna describes the discipline of the body, and it includes being straightforward and harming no one. Discipline isn't only about what you deny yourself. It also shows in how safe other people are around you.
+Krishna is explaining what real self-discipline looks like, after condemning people who hurt their own bodies. For the body, he names respect, purity, honesty, and not harming anyone. Discipline here is about how a person treats others as much as themselves.
 guilt: Tell the truth about what happened, first to yourself. Then choose the next step that does the least harm.
 conflict: You can be completely honest without trying to wound. Say what is true, and stop there.
 lost: When you can't tell what to do, rule out anything dishonest or harmful. What's left is often clearer.
 @17:15
-Krishna gives us good tests for what we say: is it true, is it kind, and does it help? He treats speaking this way as a practice, which means that you can get better at it.
+Krishna is explaining what real self-discipline looks like, and he includes the way a person speaks. Disciplined words are true, pleasant, and helpful, and they don't upset people. He asks for all of these at once, which is what makes it a discipline.
 conflict: Before you talk, try saying it once to yourself. If it's true but not kind, look for another way to put it.
 anger: The sharpest words often come first. Wait until you can say it in a way that helps.
 worth: Try these questions on the way you talk to yourself. Most harsh thoughts don't pass.
 guilt: If you said something you regret, you can go back to it. "I'm sorry I said it that way" is true, kind, and helpful.
 @17:16
-Krishna counts a calm mind and a good heart as disciplines, like any other training. Nobody has them all the time. They grow with practice.
+Krishna is explaining what real self-discipline looks like. He has covered the body and speech, and now he turns to the mind. He names calm, kindness, and self-control, which means that they can be practiced like any other discipline.
 worry: Breathe out slowly, and let your shoulders drop. You only have to be calm for this one breath.
 anger: Let the heat settle before you decide anything. A calm mind can still say no.
 restless: A busy mind isn't a failure. Give it a few quiet minutes today, and a few more tomorrow.
 good: Enjoy how settled this feels. Let some of it reach the people around you.
 @17:17-18
-Krishna compares two people doing the same practice. One does it with faith and asks for nothing. The other does it to be admired, and that kind doesn't last, because it needs someone watching.
+Krishna has described discipline of the body, speech, and mind. Now he says that the reason behind it matters. Done with faith and no thought of reward, it is pure. Done to win praise, it doesn't last, because it depends on other people watching.
 restless: Choose something small enough to keep doing when nobody sees it. Those are the habits that stay.
 tired: It takes a lot of energy to look good for other people. Ask which parts of this you would do anyway, and start there.
 worth: Praise comes and goes, and it was never a good measure of you. Do one thing today because it matters to you.
 @17:20-22
-The best gift, Krishna says, is given simply because it is right to give, with nothing expected back. A gift like that leaves both people free.
+Krishna compares three ways of giving. The purest is a gift to someone who can give nothing back, made because giving is right. A gift that expects something in return, or is given grudgingly, is a kind of trade, and one given with contempt is worse.
 good: Think of someone who wouldn't expect anything from you, and surprise them.
 conflict: Keeping score wears people down. Do one kind thing without adding it to the count.
 tired: If giving has left you empty, you're allowed to pause. A small gift given freely is better than a big one you resent.
 @17:28
-Krishna ends his teaching on faith by saying that even good deeds are empty when there is no faith behind them. What you do matters, and so does the heart you bring to it.
+Krishna has been explaining that worship, giving, and discipline can each be done well or badly. He ends with this: without faith, none of them has any value. The heart behind a good act is part of what makes it good.
 tired: You can't put your heart into everything. Choose one thing today that deserves it, and let the rest be ordinary.
 low: Your heart may not be in much right now, and that's all right. Do one small thing for someone or something you care about.
 good: This energy deserves something good to go into. Choose it on purpose.
 @18:5-6
-Some teachers in Arjuna's time said that the way to freedom was to give up action altogether. Krishna disagrees. Keep giving and keep practicing, he says, because these make us better, and let go of what you hoped to get for them.
+Arjuna has asked what it really means to give things up. Some teachers of the time said that a person should give up action completely. Krishna disagrees: good works should go on, because they make a person better. What should be given up is the attachment and the wish for a reward.
 tired: Put down the reward you were hoping for, and see if the work feels lighter. If it doesn't, you may need rest more than resolve.
 anger: If you feel unappreciated, that is a real hurt. The good you did is still good, whether or not anyone said so.
 good: You have something to give right now. Do it for the joy of it, without waiting to see what comes back.
 @18:7-8
-Krishna says that letting go is different from walking away. Dropping what is yours to do because it is hard doesn't bring freedom. This is about duties that are truly yours, and not about staying where you are being hurt.
+Krishna is explaining the difference between letting go and giving up. Someone who drops their duty because it is painful hasn't let go of anything, he says. They have only avoided something hard. He is speaking of duties that are truly one's own.
 tired: Staying with it doesn't mean doing it all alone, or all today. Ask which part is truly yours, and get help with the rest.
 restless: Hard tasks look biggest before you start. Give this one ten minutes.
 lost: Ask whether you want to leave because it's wrong for you, or because it's hard right now. Those two lead to different places.
 @18:9
-Krishna describes the clearest way to let go: do the work because it ought to be done, and leave behind both the clinging and the wish for a reward. The work stays the same, but there is less to carry.
+Near the end of the Gita, Krishna explains what it really means to let go. It doesn't mean giving up the work. It means doing it simply because it ought to be done, and giving up the attachment and the wish for a reward.
 tired: Do the next thing simply because it's next. You don't have to feel inspired.
 restless: You don't have to wait until you feel like it. Pick the thing that needs doing, and do the first piece.
 @18:10
-Krishna describes someone who doesn't hate an unpleasant task or cling to a pleasant one. Some work will never be fun. It gets lighter when you stop arguing with it.
+Krishna is describing a person who has truly let go. They don't hate unpleasant work, and they don't cling to pleasant work. They have stopped sorting their duties by how much they enjoy them.
 restless: Start with the part you like least, for just a few minutes. The dread is often worse than the task.
 tired: Not every task needs you to be in a good mood. Do this one plainly, and then rest.
 @18:13-15
-Krishna names five things behind every action. The person acting is only one of them, and another belongs to the divine. You can give your part fully and still know that the outcome never rested on you alone.
+Krishna is explaining that no action has only one cause. He names five: the body, the person acting, the senses, the many forces at work in them, and the divine. A person's own effort is one part of what happens, and never all of it.
 worry: Much of what happens next depends on things other than you. Do your part, and leave room for the rest.
 guilt: You had a part in this, and so did other things. Own your part honestly, without taking on all of it.
 good: Your part in this was real, and so was everyone else's. Thank someone who shared it.
 @18:20-22
-Krishna describes three ways of seeing. The clearest sees one life in all beings. The others see only separate things, or take one small part for the whole. The first way makes it hard to dismiss anyone.
+Krishna describes three ways of seeing. The clearest sees one life shared by all beings. The second sees only how they differ, and the third takes one small thing for the whole. The lesson follows the first.
 conflict: One hurtful moment can start to look like the whole person. Look for the rest of them, too.
 alone: You may feel cut off, but the life in you is the same life in everyone you pass. Say hello to one of them today.
 @18:25
-Krishna says that action begun in confusion, without regard for consequence, harm, or one's own capacity, comes from darkness. A pause before acting is an act of care.
+Krishna is describing three ways of acting, and this is the worst of them. It begins in confusion, with no thought for the results, the harm it may do, or whether the person is able to do it. The lesson is the care that is missing here.
 lost: Write down what this would cost, who it would touch, and what you'd need. The choice may look clearer on paper.
 anger: Before you send it or say it, imagine tomorrow morning. A short wait costs very little.
 restless: Think ahead to how you'll feel an hour after. That version of you deserves a say.
 guilt: Now you can see what it cost. Let that guide what you do next, more than what you call yourself.
 conflict: Before the next argument, ask what winning it would cost. Sometimes the relationship matters more than the point.
 @18:26-28
-Krishna praises the person who works with firmness and enthusiasm, free of ego, unshaken by success or failure. Steady enthusiasm lasts longer than excitement.
+Krishna describes three kinds of workers. One is driven by reward and swings between joy and sorrow, and another is lazy and puts things off. The best is full of energy and enthusiasm but unaffected by success or failure. Their energy lasts because it doesn't depend on the result.
 worry: Bring your energy to the work and let the verdict take care of itself. You can be eager and calm at once.
 anger: Someone else's choices don't have to decide how you work or who you are. Keep your energy for what you care about.
 good: This is a good time to build. Let your energy be steady, so that it's still here next month.
 @18:30-32
-Krishna says that a clear understanding knows when to act and when to hold back, and what to fear and what not to. This clarity can be sought, and it grows with use.
+Krishna describes three kinds of understanding. The clearest knows what should be done and what shouldn't, and what is worth fearing. The others get this partly wrong, or completely backward. This is the clarity that Arjuna has been missing since the battle began.
 lost: Ask two questions: what is mine to do here, and what isn't? Clarity often starts with the second one.
 worry: Some fears are warnings, and others are only noise. Sorting one from the other is a skill, and you can practice it now.
 @18:33-35
-Krishna contrasts a firm will with one that won't let go of sleep, fear, grief, and pride. Steadiness lifts us above both the pull to give up and the pull to cling.
+Krishna describes three kinds of determination. One keeps the mind and senses steady. Another holds on tightly for the sake of a reward, and the last holds on to sleep, fear, and despair. Being determined isn't enough; it matters what a person is holding on to.
 tired: Sometimes the body needs rest, and sometimes the heaviness only wants more of itself. Be honest and gentle about which this is.
 restless: It's hard to choose well when you're worn down. Decide while your will is fresh, and make the good choice the easy one.
 @18:36-39
-Krishna says that the best happiness can feel like poison at first and turn to nectar in the end, while easy pleasure often goes the other way. How something begins isn't how it ends.
+Krishna describes three kinds of happiness. One is like poison at first and like nectar in the end, because it takes practice. Another is the reverse: sweet at the start and bitter later. The third is the dull comfort of sleep and laziness. How something begins doesn't show how it will end.
 restless: The hard part often comes first, and it doesn't last. What you're working toward gets sweeter with time.
 lost: Of the choices in front of you, one may be harder now and better later. That's worth noticing.
 @18:45-46
-Krishna says that a person finds fulfillment by giving themselves to their own work, and that work itself can be worship. You don't have to leave your daily life to live a sacred one.
+Krishna is talking about ordinary work, the kind that each person has to do. He says that doing it can be a way of worshipping God, who is present in everything. No one has to leave their daily life in order to live a sacred one.
 lost: Meaning may come from how you do your work as much as from which work you do. Try both questions.
 tired: What you do each day for others is already a form of devotion. Let that be true even when no one says it.
 good: The way you do things is part of what you have to give. Enjoy using it on something that matters.
 @18:47-48
-Krishna says that every undertaking has some flaw, as fire has smoke, and that your own path is still the one to walk. An imperfect life that is truly yours is better than a perfect copy.
+Arjuna has thought about leaving his duty for a life that looks purer. Krishna says that his own work, done imperfectly, is better than someone else's done well. Every path has its faults, he adds, just as every fire has some smoke.
 worth: Everyone's path has smoke in it, even those that look clean from a distance. Keep walking yours.
 lost: You may be waiting for a choice without any downside. There isn't one, so choose the path that is yours.
 @18:49-53
-Krishna describes someone ready for the deepest peace: they have let go of ego, force, pride, and the sense of "mine". What you hold lightly can't pull you off balance.
+Krishna is describing someone who is ready for the deepest peace. They have let go of ego, force, anger, and greed, and of the feeling that things are "mine". He links the two: people are at peace when there is nothing they need to own or control.
 worry: Much of this may be out of your hands. Loosen your grip on the part you can't control, and see what eases.
 grief: Love doesn't need to own. You can go on loving someone deeply without being able to keep them.
 anger: Trying to control how others act is exhausting. Put that down, and look after your own response.
 conflict: You can't make them see it your way. You can say your piece clearly, and then stop pulling.
 @18:54
-Krishna says that a person at peace neither grieves nor craves, and is the same toward all beings. An open heart is easier when you aren't guarding or wanting something.
+Krishna is describing a person who has reached the deepest peace. They don't grieve or crave, so they have nothing to protect or gain from anyone. This is what allows them to be the same toward every being.
 alone: You can be open before you feel certain of being welcomed. Try it with one person today.
 anger: Staying open doesn't mean staying in harm's way. It means that this hurt won't close you to everyone else.
 conflict: See if you can meet them as they are today, not only as they were in your last fight.
 @18:59-60
-At the start, Arjuna said that he would not fight. Krishna tells him that his own nature will move him, whatever he decides out of ego. Things go better when we understand how we're made and work with it.
+At the beginning, Arjuna said that he would not fight. Krishna tells him that this decision came from his ego and won't hold, because he is a warrior by nature. A person's nature will show itself one way or another, so it is better to work with it.
 lost: Notice what you keep coming back to, even when no one is asking you to. That says something about where you belong.
 worth: You may be forcing yourself into someone else's shape. Ask what your own way of doing this would be.
 restless: Build your plan around how you really are, not how you wish you were. It's more likely to hold.
 good: You're at your best when you work with your own nature. Notice what comes easily to you, and make more room for it.
 @18:63
-After all his teaching, Krishna doesn't give an order. He tells Arjuna to think it over fully and then do as he chooses. Good guidance gives the choice back to you.
+Krishna has finished teaching. He is God, and Arjuna has asked him what to do, but he doesn't give an order. He tells Arjuna to think it over fully and then to do as he wishes. The choice was always going to be Arjuna's.
 lost: Listen to the advice and think it through. Then trust yourself to choose, because this one is yours.
 worth: Krishna trusted Arjuna to decide, even after watching him fall apart. You can be trusted with your life, too.
 guilt: You already know a good deal about what went wrong. Think about what would really help, and then choose to do it.
 @18:66
-This comes near the very end. Arjuna began in tears, afraid that he would do wrong whatever he chose. After all his teaching, Krishna tells him to take refuge in him, promises to free him from every wrong, and says, "Do not grieve."
+This is close to the last thing Krishna says. Arjuna began in tears, afraid that he would do wrong whatever he chose. Krishna tells him to take refuge in him, promises to free him from every wrong, and says not to grieve. After all the teaching about what to do, it ends in trust.
 worry: Do the part that is yours to do today. What is left after that was never something worry could settle.
 tired: You have been carrying a lot. You're allowed to set some of it down, even with things unfinished.
 grief: You don't have to be strong every minute. Let something or someone hold you up for a while.
 guilt: There comes a point when you have owned it and done what you could. You're allowed to stop punishing yourself.
 @18:67
-Krishna has finished teaching, and he tells Arjuna not to press these words on anyone who has no wish to listen or who would mock them. Arjuna himself was taught only after he asked. Wisdom helps most when someone is ready for it.
+Krishna has finished teaching, and he tells Arjuna not to share it with anyone who doesn't want to listen or who would mock it. Arjuna himself was taught only after he asked. Wisdom can't be given to someone who isn't open to it.
 conflict: You may be right and still be too early. Let them know you're there, and give them room to come to you.
 tired: It isn't your job to convince everyone. Save your care for the places where it is wanted.
 @18:72-73
-Arjuna began by dropping his bow, too sad and confused to go on. Now, after all his questions, Krishna asks whether the confusion is gone, and Arjuna answers that he is free from doubt and ready to act. He took the time to ask first.
+Arjuna began the Gita confused and unable to act. Now, after all his questions, Krishna asks whether his confusion is gone. Arjuna says that it is, and that he is ready to act. His conviction comes at the end of the questions, not in place of them.
 lost: You may still be in the asking part, and that part counts. When the answer is clear enough, take the first step.
 worry: You may never feel completely certain. Ask whether you know enough to take one step.
 good: You know what you want to do. Go and do it with your whole heart.
 @18:76-77
-The Gita is told to us by Sanjaya, who describes everything on the battlefield to a blind king. Now the conversation is over, and he says that each time he remembers it he is filled with wonder and rejoices again. What moved you once can move you again when you go back to it.
+The story of the Gita is told by Sanjaya, who has been describing the battlefield to a blind king. The conversation is over, and he says that each time he remembers it, he is filled with wonder and joy again. The memory is enough to bring it back.
 good: Take a moment to really remember this one: where you were, and what it felt like. You'll be able to come back to it.
 low: You don't have to feel wonder today. Go near something that has moved you before, a song or a place, and ask nothing more of it.
