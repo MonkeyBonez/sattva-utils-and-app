@@ -1,6 +1,6 @@
 # Weekly lesson order
 
-The first 12 are chosen by hand. After week 12, people with bookmarks get every other lesson from here.
+The first 12 are chosen by hand. After week 4, people with bookmarks get every other lesson from here.
 
 
 ## The first 12
@@ -75,64 +75,64 @@ The first 12 are chosen by hand. After week 12, people with bookmarks get every 
 62. Work with steady enthusiasm, whether you succeed or fail. *(Work)*
 63. Keep the welfare of all beings at heart. *(Others)*
 64. Let your peace not depend on where you are or what you have. *(Equanimity)*
-65. Find stillness in the midst of action. *(Work)*
-66. See yourself in every being, and every being in you. *(Others)*
-67. Meet the pleasant and unpleasant with a steady mind. *(Equanimity)*
-68. Turn toward what matters most to let cravings fade. *(Desire)*
-69. Hold no ill will toward any living being. *(Others)*
-70. Move through life without clinging or aversion, and find peace. *(Equanimity)*
-71. Let your wisdom show in how you live, not just what you know. *(Wisdom)*
-72. Let gentleness guide how you treat others. *(Others)*
-73. You become what you set your mind on, so set it on what you want to be. *(Mind)*
-74. Meet your work with a calm mind, free of anxious hope. *(Work)*
-75. Recognize the same light in every living being. *(Others)*
-76. Seek a heart free of attachment, fear, and anger. *(Equanimity)*
-77. Find freedom through action, not by avoiding it. *(Work)*
-78. Make quiet time to gather and steady the mind. *(Mind)*
-79. Choose well what you believe in, because it shapes you. *(Wisdom)*
+65. Choose well what you believe in, because it shapes you. *(Wisdom)*
+66. Find stillness in the midst of action. *(Work)*
+67. Recognize the same light in every living being. *(Others)*
+68. Meet the pleasant and unpleasant with a steady mind. *(Equanimity)*
+69. Turn toward what matters most to let cravings fade. *(Desire)*
+70. Hold no ill will toward any living being. *(Others)*
+71. Move through life without clinging or aversion, and find peace. *(Equanimity)*
+72. Find freedom through action, not by avoiding it. *(Work)*
+73. Let gentleness guide how you treat others. *(Others)*
+74. Make quiet time to gather and steady the mind. *(Mind)*
+75. Seek a heart free of attachment, fear, and anger. *(Equanimity)*
+76. See yourself in every being, and every being in you. *(Others)*
+77. Meet your work with a calm mind, free of anxious hope. *(Work)*
+78. Let your wisdom show in how you live, not just what you know. *(Wisdom)*
+79. You become what you set your mind on, so set it on what you want to be. *(Mind)*
 
 ## Last: harder verses
 
 80. Keep doing your work, as those before you did. *(Work)*
-81. Give back in return for all you receive. *(Giving and the sacred)*
-82. When you feel lost, ask for guidance. *(Wisdom)*
-83. Live above sloth and attachment. *(Desire)*
-84. Offer your work in service of something larger than yourself. *(Work)*
-85. Meet what comes without resisting, and what goes without longing. *(Equanimity)*
-86. Let all your efforts ripen into understanding. *(Wisdom)*
-87. Act without the pride of being the sole doer. *(Work)*
-88. See past your desires and aversions. *(Desire)*
-89. Stay humble, even when you succeed. *(Growing)*
-90. Accept what can't be changed; fighting it only adds pain. *(Equanimity)*
+81. When you feel lost, ask for guidance. *(Wisdom)*
+82. Live above sloth and attachment. *(Desire)*
+83. Act without the pride of being the sole doer. *(Work)*
+84. Once your doubts are settled, act with conviction. *(Wisdom)*
+85. Give back in return for all you receive. *(Giving and the sacred)*
+86. Keep doing good, and let go of the reward. *(Work)*
+87. Walk your own path, even if you do it imperfectly. *(Growing)*
+88. Learn to read your inner weather as it shifts. *(Mind)*
+89. Offer your work in service of something larger than yourself. *(Work)*
+90. Meet what comes without resisting, and what goes without longing. *(Equanimity)*
 91. Let restraint begin in the mind. *(Desire)*
-92. Learn to read your inner weather as it shifts. *(Mind)*
-93. Keep doing good, and let go of the reward. *(Work)*
-94. Keep company with those who help you grow. *(Others)*
-95. Seek peace through wisdom, and wisdom through devotion and self-mastery. *(Wisdom)*
-96. Practice discipline for its own sake, not for praise. *(Growing)*
-97. Meet every being with the same open heart. *(Others)*
-98. Once your doubts are settled, act with conviction. *(Wisdom)*
-99. Be balanced and devoted in your work. *(Work)*
-100. Let go of lust, anger, and greed. *(Desire)*
-101. Notice what holds you: sloth, action, even your own happiness. *(Mind)*
-102. Walk your own path, even if you do it imperfectly. *(Growing)*
-103. Find contentment in what you already have. *(Equanimity)*
-104. Let your strength be free of craving and attachment. *(Desire)*
-105. Seek the clarity to know what should and shouldn't be done. *(Wisdom)*
-106. Put your heart into whatever good you do. *(Giving and the sacred)*
-107. Stay with your duties, even when they are hard. *(Work)*
-108. Share your wisdom with those who are ready to hear it. *(Others)*
-109. Keep loving steadily, and you will come to see clearly. *(Giving and the sacred)*
-110. To find peace, do your duty without the burden of needing its reward. *(Work)*
-111. Work with your own nature instead of against it. *(Growing)*
-112. Hold things lightly, without needing to own or control them. *(Equanimity)*
-113. Stay above the moods that move you. *(Mind)*
-114. Give from the heart, not for show. *(Giving and the sacred)*
-115. Clear your doubts with understanding, then rise and act. *(Wisdom)*
-116. Keep your mind set on what truly matters. *(Mind)*
-117. Let go inwardly, and keep doing your part in the world. *(Work)*
-118. Be disciplined, but kind to yourself. *(Growing)*
-119. Live free of pride and attachment. *(Equanimity)*
-120. Follow your true nature, not the pull of your senses. *(Desire)*
-121. Let your deepest self steady your mind and senses. *(Mind)*
-122. Let wisdom, not impulse, guide your actions. *(Wisdom)*
+92. Seek peace through wisdom, and wisdom through devotion and self-mastery. *(Wisdom)*
+93. Give from the heart, not for show. *(Giving and the sacred)*
+94. See past your desires and aversions. *(Desire)*
+95. Keep company with those who help you grow. *(Others)*
+96. Accept what can't be changed; fighting it only adds pain. *(Equanimity)*
+97. Let all your efforts ripen into understanding. *(Wisdom)*
+98. Notice what holds you: sloth, action, even your own happiness. *(Mind)*
+99. Stay humble, even when you succeed. *(Growing)*
+100. Hold things lightly, without needing to own or control them. *(Equanimity)*
+101. Meet every being with the same open heart. *(Others)*
+102. Let go of lust, anger, and greed. *(Desire)*
+103. Seek the clarity to know what should and shouldn't be done. *(Wisdom)*
+104. Find contentment in what you already have. *(Equanimity)*
+105. To find peace, do your duty without the burden of needing its reward. *(Work)*
+106. Work with your own nature instead of against it. *(Growing)*
+107. Keep loving steadily, and you will come to see clearly. *(Giving and the sacred)*
+108. Stay above the moods that move you. *(Mind)*
+109. Clear your doubts with understanding, then rise and act. *(Wisdom)*
+110. Be balanced and devoted in your work. *(Work)*
+111. Let your strength be free of craving and attachment. *(Desire)*
+112. Let wisdom, not impulse, guide your actions. *(Wisdom)*
+113. Let go inwardly, and keep doing your part in the world. *(Work)*
+114. Be disciplined, but kind to yourself. *(Growing)*
+115. Put your heart into whatever good you do. *(Giving and the sacred)*
+116. Stay with your duties, even when they are hard. *(Work)*
+117. Follow your true nature, not the pull of your senses. *(Desire)*
+118. Share your wisdom with those who are ready to hear it. *(Others)*
+119. Let your deepest self steady your mind and senses. *(Mind)*
+120. Live free of pride and attachment. *(Equanimity)*
+121. Practice discipline for its own sake, not for praise. *(Growing)*
+122. Keep your mind set on what truly matters. *(Mind)*

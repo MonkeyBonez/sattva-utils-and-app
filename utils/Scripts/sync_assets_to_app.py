@@ -43,8 +43,8 @@ ASSET_PAIRS = [
         "Bhagavad-Gita-Verses-iOS-App/Shared/Inference/swift/verse_to_lesson.json",
     ),
     (
-        "utils/Scripts/outputs/cold_start_map.json",
-        "Bhagavad-Gita-Verses-iOS-App/Shared/Inference/swift/cold_start_map.json",
+        "utils/Scripts/outputs/weekly_lessons.json",
+        "Bhagavad-Gita-Verses-iOS-App/Shared/Inference/swift/weekly_lessons.json",
     ),
     (
         "utils/Scripts/outputs/feeling_lessons.json",

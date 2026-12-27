@@ -17,8 +17,6 @@ import audit_data
 import build_explanations as B
 
 OUT = HERE.parent / "Scripts/outputs"
-# The first weeks for someone without bookmarks: the V4 lines closest to the twelve V2 starters, in the same order.
-STARTERS = ["2:47", "2:62-63", "6:5-6", "17:15", "2:41", "5:23", "6:35-36", "10:41", "18:36-39", "2:6-8", "18:47-48", "18:66"]
 # In the feeling map, but left out of the final set.
 DROPPED = {"2:20-25"}
 
@@ -58,14 +56,10 @@ def main():
     assert len(set(texts)) == len(texts)
     path = OUT / "Final V4/finalClusters_V4.json"
     path.write_text(json.dumps(lessons, ensure_ascii=False, indent=1) + "\n")
-    by_main = {l["main"]: l for l in lessons}
-    starters = [{"cluster_id": by_main[s]["cluster_id"], "position": n, "text": by_main[s]["text"],
-                 "best_verse": by_main[s]["verses"][0].split("-")[0]} for n, s in enumerate(STARTERS, 1)]
-    (OUT / "Final V4/cold_start_lessons_v4.json").write_text(json.dumps({"lessons": starters}, ensure_ascii=False, indent=1) + "\n")
     f = feelings(lessons)
     (OUT / "feeling_lessons.json").write_text(json.dumps(f, ensure_ascii=False, separators=(",", ":")) + "\n")
     print(f"{len(lessons)} lessons, {sum(len(l['verses']) for l in lessons)} passages, "
-          f"{len(f['wheel'])} wheel feelings, {len(f['color'])} color feelings, {len(starters)} starters")
+          f"{len(f['wheel'])} wheel feelings, {len(f['color'])} color feelings")
 
 
 if __name__ == "__main__":
