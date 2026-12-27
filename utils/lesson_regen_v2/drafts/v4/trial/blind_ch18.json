@@ -20,7 +20,7 @@
    "18:9"
   ],
   "best_verse": "18:9",
-  "line": "Do what needs doing simply because it should be done.",
+  "line": "Do your duty simply because it is yours to do.",
   "why_selected": "True renunciation is defined as doing obligatory work merely because it ought to be done."
  },
  {
@@ -28,7 +28,7 @@
    "18:10"
   ],
   "best_verse": "18:10",
-  "line": "Meet pleasant and unpleasant tasks with an even heart.",
+  "line": "Do the work you dislike as willingly as the work you enjoy.",
   "why_selected": "The wise one neither hates an unpleasant task nor clings to a pleasant one."
  },
  {
@@ -36,7 +36,7 @@
    "18:13-17"
   ],
   "best_verse": "18:16",
-  "line": "Do your part without seeing yourself as the only doer.",
+  "line": "Do your part, and remember you never act alone.",
   "why_selected": "Many causes shape every action, and one free of the egoistic sense of doership is not bound."
  },
  {
@@ -52,7 +52,7 @@
    "18:25"
   ],
   "best_verse": "18:25",
-  "line": "Weigh the cost and your own strength before you act.",
+  "line": "Weigh the consequences before you act.",
   "why_selected": "Action taken without regard for consequences, harm, or one's ability is called the darkest kind."
  },
  {
@@ -76,7 +76,7 @@
    "18:33-35"
   ],
   "best_verse": "18:33",
-  "line": "Hold your mind steady with patient, unwavering resolve.",
+  "line": "Live above sloth and attachment.",
   "why_selected": "The best firmness steadily holds mind and senses, rather than clinging to fear, grief, and despair."
  },
  {
@@ -100,7 +100,7 @@
    "18:47-48"
   ],
   "best_verse": "18:47",
-  "line": "Follow your own path, even if you walk it imperfectly.",
+  "line": "Follow your path, even if you walk it imperfectly.",
   "why_selected": "One's own duty, even done imperfectly, is better than another's done well, and should not be abandoned for its faults."
  },
  {
@@ -108,7 +108,7 @@
    "18:49-53"
   ],
   "best_verse": "18:53",
-  "line": "Hold things lightly, without needing to call them mine.",
+  "line": "Hold things lightly, without needing to own or control them.",
   "why_selected": "The path to peace is letting go of desire, ego, and the sense of 'mine'."
  },
  {
@@ -137,10 +137,37 @@
  },
  {
   "verses": [
+   "18:66"
+  ],
+  "best_verse": "18:66",
+  "line": "When you have done all you can, let go and trust.",
+  "why_selected": "Krishna's closing promise: take refuge in me, and do not grieve.",
+  "source_note": "added, Dec 2026 audit"
+ },
+ {
+  "verses": [
+   "18:67"
+  ],
+  "best_verse": "18:67",
+  "line": "Share your wisdom with those who are ready to hear it.",
+  "why_selected": "Krishna tells Arjuna not to give this teaching to someone who has no wish to listen or who mocks it.",
+  "source_note": "added, Dec 2026 audit"
+ },
+ {
+  "verses": [
    "18:72-73"
   ],
   "best_verse": "18:73",
   "line": "Once your doubts are settled, act with conviction.",
   "why_selected": "The dialogue culminates in Arjuna's doubts dispelled and his resolve to act, as the teaching intends."
+ },
+ {
+  "verses": [
+   "18:76-77"
+  ],
+  "best_verse": "18:77",
+  "line": "Return often to what fills you with wonder.",
+  "why_selected": "Sanjaya remembers the dialogue again and again, and each time is filled with wonder and joy.",
+  "source_note": "added, Dec 2026 audit"
  }
 ]

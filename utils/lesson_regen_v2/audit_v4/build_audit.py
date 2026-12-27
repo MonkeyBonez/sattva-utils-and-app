@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Check audit_data.py against the lesson files and build audit.html (choices autosave; Export saves JSON)."""
+"""Check audit_data.py against the lesson files and build audit.html (choices autosave; Export saves JSON).
+
+A record of the lessons as they were on Dec 26 2026. The answers (audit_answers.json) have since been
+applied to the drafts, so this no longer runs against them; round2.py is the follow-up."""
 import collections, json, re, sys
 from pathlib import Path
 

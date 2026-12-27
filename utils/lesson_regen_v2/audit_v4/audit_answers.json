@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "audit": "v4",
+  "results": [
+    {
+      "id": "add 11:41-44",
+      "verses": "11:41-44",
+      "line": "When you have hurt someone, say so and ask to be forgiven.",
+      "choice": "yes",
+      "notes": ""
+    },
+    {
+      "id": "add 2:20-25",
+      "verses": "2:20-25",
+      "line": "Hold on to what death cannot take from those you love.",
+      "choice": "unsure",
+      "notes": "\"Hold on\" is very against the other learnings of almost letting go. Also this can be interpreted badly ex: \"Should I kill xyz....\" "
+    },
+    {
+      "id": "add 6:30",
+      "verses": "6:30",
+      "line": "Remember that you are never truly alone.",
+      "choice": "unsure",
+      "notes": "I like the feeling but we can put a more positive spin on it rather than just like \"Remember that you are never truly alone.\" that can be like almost creepy in some sense."
+    },
+    {
+      "id": "add 16:5",
+      "verses": "16:5",
+      "line": "Don't lose heart; there is real good in you.",
+      "choice": "unsure",
+      "notes": "\"Don't lose heart; there is real good in you\" I like it but maybe it should be more like either real good in all (humans)? we can discuss it im not sure which one is better."
+    },
+    {
+      "id": "add 2:6-8",
+      "verses": "2:6-8",
+      "line": "When you feel lost, ask for guidance.",
+      "choice": "yes",
+      "notes": "great, explanations should give background on what is happening here so someone understands the story and then connects it to the lesson (hopefully all explanations are built like this - alert me if not)"
+    },
+    {
+      "id": "add 18:66",
+      "verses": "18:66",
+      "line": "When you have done all you can, let go and trust.",
+      "choice": "yes",
+      "notes": ""
+    },
+    {
+      "id": "add 2:13",
+      "verses": "2:13",
+      "line": "Meet change as a natural part of life.",
+      "choice": "yes",
+      "notes": ""
+    },
+    {
+      "id": "add 2:31-33",
+      "verses": "2:31-33",
+      "line": "Stand up for what is right, even when it is hard.",
+      "choice": "yes",
+      "notes": ""
+    },
+    {
+      "id": "add 2:59",
+      "verses": "2:59",
+      "line": "Let go of a craving by finding something better.",
+      "choice": "unsure",
+      "notes": "\"Let go of a craving by finding something better.\" its about letting go but by focusing on what matters or something rather than just \"finding something better\""
+    },
+    {
+      "id": "add 2:50",
+      "verses": "2:50",
+      "line": "Do your work with skill and care.",
+      "choice": "unsure",
+      "notes": "\"Do your work with skill and care.\" --> I think its more of do your work with care/devotion and balance. Maybe: Be balanced and devoted in your work."
+    },
+    {
+      "id": "add 18:76-77",
+      "verses": "18:76-77",
+      "line": "Return often to what fills you with wonder.",
+      "choice": "yes",
+      "notes": ""
+    },
+    {
+      "id": "add 18:67",
+      "verses": "18:67",
+      "line": "Share your wisdom with those who want to hear it.",
+      "choice": "unsure",
+      "notes": "rather than who want to hear it lets do those who are ready (to hear it)"
+    },
+    {
+      "id": "reword 6:18-22",
+      "verses": "6:18-22",
+      "line": "Find the quiet in you that sorrow can't shake.",
+      "now": "Find contentment within yourself.",
+      "choice": "unsure",
+      "notes": "Find the quiet in you that nothing/the world can't shake will be better"
+    },
+    {
+      "id": "reword 4:22",
+      "verses": "4:22",
+      "line": "Be content with what comes to you, and free of envy.",
+      "now": "Accept what comes, steady in success and failure.",
+      "choice": "unsure",
+      "notes": "I like the vibe a lot its like J.Cole 2014 FHD Love yours. I think it would be good to say something along those lines. like Find contentment, (Free from/away from) comparison (and material). we can see a few different ideas for this."
+    },
+    {
+      "id": "reword 6:40-45",
+      "verses": "6:40-45",
+      "line": "When you fall off the path, begin again; nothing is lost.",
+      "now": "Trust that no good effort is ever wasted.",
+      "choice": "unsure",
+      "notes": "I like the line but the \"nothing is lost\" can be communicated more precisely to show like what you've done has still benefited "
+    },
+    {
+      "id": "reword 6:29-32",
+      "verses": "6:29-32",
+      "line": "Feel another's joy and pain as if they were your own.",
+      "now": "See yourself in every being, and every being in you.",
+      "choice": "no",
+      "notes": ""
+    },
+    {
+      "id": "reword 6:7-8",
+      "verses": "6:7-8",
+      "line": "Stay the same person in praise and in blame.",
+      "now": "Keep an even mind through pleasure and pain.",
+      "choice": "unsure",
+      "notes": "I prefer something like stay grounded irreagurdless of what life throws at you "
+    },
+    {
+      "id": "reword 8:6-8",
+      "verses": "8:6-8",
+      "line": "Fill your mind with what you want to grow toward.",
+      "now": "Keep what matters most in mind through everything you do.",
+      "choice": "unsure",
+      "notes": "I prefer something like you are/will become what you think/set your mind on. Something liek that - we can see different options."
+    },
+    {
+      "id": "wording 4:36-38",
+      "verses": "4:36-38",
+      "line": "No mistake puts you beyond learning your way back.",
+      "now": "Let deeper understanding free you from your past.",
+      "choice": "yes",
+      "notes": ""
+    },
+    {
+      "id": "wording 12:9-10",
+      "verses": "12:9-10",
+      "line": "When the ideal is out of reach, take the step within reach.",
+      "now": "Work toward what truly matters, even if it is little by little.",
+      "choice": "yes",
+      "notes": ""
+    },
+    {
+      "id": "wording 10:8-9",
+      "verses": "10:8-9",
+      "line": "Keep company with those who help you grow.",
+      "now": "Enlighten one another, and delight in growing together.",
+      "choice": "yes",
+      "notes": ""
+    },
+    {
+      "id": "wording 3:37-41",
+      "verses": "3:37-41",
+      "line": "Feeding a craving never satisfies it.",
+      "now": "Recognize desire and anger as what clouds your wisdom.",
+      "choice": "yes",
+      "notes": ""
+    },
+    {
+      "id": "wording 2:26-28",
+      "verses": "2:26-28",
+      "line": "Accept what can't be changed; fighting it only adds pain.",
+      "now": "Meet what cannot be avoided with acceptance.",
+      "choice": "yes",
+      "notes": ""
+    },
+    {
+      "id": "remove 3:17-18",
+      "verses": "3:17-18",
+      "line": "Find your contentment within.",
+      "choice": "yes",
+      "notes": ""
+    },
+    {
+      "id": "remove 4:19-21",
+      "verses": "4:19-21",
+      "line": "Act without clinging to results, resting content within.",
+      "choice": "unsure",
+      "notes": "For these ones that are just repeat that are still good and actually apply this lesson - should we make them subsets of the lesson and in guidance mode user may be sent there?"
+    },
+    {
+      "id": "remove 4:23-24",
+      "verses": "4:23-24",
+      "line": "Do your work as an offering to something larger.",
+      "choice": "",
+      "notes": ""
+    },
+    {
+      "id": "remove 5:7-9",
+      "verses": "5:7-9",
+      "line": "Act fully, free of the ego of being the doer.",
+      "choice": "",
+      "notes": ""
+    },
+    {
+      "id": "remove 6:1-4",
+      "verses": "6:1-4",
+      "line": "Let go inwardly while still doing your part.",
+      "choice": "",
+      "notes": ""
+    },
+    {
+      "id": "remove 18:9",
+      "verses": "18:9",
+      "line": "Do your duty simply because it is yours to do.",
+      "choice": "",
+      "notes": ""
+    },
+    {
+      "id": "remove 18:13-17",
+      "verses": "18:13-17",
+      "line": "Do your part, and remember you never act alone.",
+      "choice": "",
+      "notes": ""
+    },
+    {
+      "id": "remove 18:20-22",
+      "verses": "18:20-22",
+      "line": "See the same life in every being.",
+      "choice": "",
+      "notes": ""
+    }
+  ]
+}

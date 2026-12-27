@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Gita lessons: last choices</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ef;color:#263d35;font:16px/1.6 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:28px 20px 80px}
+h1{font:30px/1.25 Georgia,serif;margin:0 0 8px}h2{font:24px/1.3 Georgia,serif;margin:46px 0 4px}
+.bar{position:sticky;top:0;z-index:1;background:#f7f5ef;border-bottom:1px solid #d9dbcf;padding:10px 0;display:flex;align-items:center}.bar span{flex:1}
+.item{padding:24px 0;border-bottom:1px solid #d9dbcf}.item p{margin:6px 0}.ref{font-size:13px;font-weight:700;color:#55625b}.small,details{font-size:14px;color:#55625b}summary{cursor:pointer}
+.line{font:22px/1.4 Georgia,serif;color:#1f3a2f}.verse{font:15px/1.7 Georgia,serif}
+button{font:inherit;padding:8px 15px;border:1px solid #9aa89f;border-radius:8px;background:#fff;color:#263d35;cursor:pointer;text-align:left}
+button[aria-pressed=true],#export{background:#355d48;border-color:#355d48;color:#fff}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 10px}.opts.tall{flex-direction:column}.tall button:not(:last-child){font:19px/1.4 Georgia,serif}
+textarea{width:100%;font:inherit;padding:8px 10px;border:1px solid #c3c9bd;border-radius:8px;background:#fff;color:inherit}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{text-align:left;vertical-align:top;padding:8px 12px 8px 0;border-bottom:1px solid #d9dbcf}th{font-size:13px;color:#55625b}
+:focus-visible{outline:3px solid #c98a2b;outline-offset:2px}</style></head><body><main>
+<h1>Gita lessons: last choices</h1><p>Pick a line, or write your own in the notes. My pick is first each time. Answers save in this browser as you go.</p>
+<div class="bar"><span id="progress" role="status"></span><button id="export">Export</button></div><div id="list"></div></main><script>
+const ITEMS=__DATA__,KEY='gita-lesson-audit-round2';let saved={};try{saved=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n},list=document.getElementById('list');
+const update=()=>{try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}document.getElementById('progress').textContent=ITEMS.filter(i=>saved[i.id]?.choice).length+' of '+ITEMS.length+' answered'};
+const G={wording:['Pick the wording',''],repeats:['Repeats: your “subset” idea','Each repeat stops being its own lesson, and its verses join the main lesson. Guidance and the weekly verse can still open on them, with an explanation written for those verses. Should I do this for all eight?'],
+lessons:['Chapters 16 to 18: lessons you haven’t rated','These are the rest of set 3, so you can skip that page.']};
+let last='';for(const d of ITEMS){if(d.group!==last){last=d.group;list.append(el('h2','',G[last][0]));if(G[last][1])list.append(el('p','',G[last][1]))}
+ const s=saved[d.id]??={choice:'',notes:''},b=el('section','item');if(d.ref)b.append(el('div','ref',d.ref));
+ if(d.line)b.append(el('p','line',d.line));if(d.now)b.append(el('p','small','Now: '+d.now));
+ if(d.verses){const long=d.verses.length>3,v=el(long?'details':'div');if(long)v.append(el('summary','','Read the verses'));d.verses.forEach(([r,t])=>v.append(el('p','verse',r+'  '+t)));b.append(v)}
+ if(d.why)b.append(el('p','small',d.why));
+ if(d.table){const t=el('table'),h=el('tr');['Repeat','Joins'].forEach(x=>h.append(el('th','',x)));t.append(h);d.table.forEach(([a,al,m,ml])=>{const r=el('tr');r.append(el('td','',al+' ('+a+')'),el('td','',ml+' ('+m+')'));t.append(r)});b.append(t)}
+ const row=el('div','opts'+(d.group==='wording'?' tall':''));d.options.forEach(o=>{const c=el('button','',o);c.setAttribute('aria-pressed',s.choice===o);c.onclick=()=>{s.choice=s.choice===o?'':o;[...row.children].forEach(x=>x.setAttribute('aria-pressed',x.textContent===s.choice));update()};row.append(c)});
+ const n=el('textarea');n.rows=1;n.placeholder='Notes, or your own wording';n.value=s.notes;n.setAttribute('aria-label','Notes for '+(d.ref||d.id));n.oninput=()=>{s.notes=n.value;update()};b.append(row,n);list.append(b)}
+document.getElementById('export').onclick=()=>{const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,audit:'v4-round2',results:ITEMS.map(d=>({id:d.id,line:d.line||d.now,...saved[d.id]}))},null,2)],{type:'application/json'}));a.download='gita-lesson-round2-answers.json';a.click()};update();
+</script></body></html>

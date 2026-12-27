@@ -1,4 +1,4 @@
-# V4 blind-read policy (revision 3, Nov 2026)
+# V4 blind-read policy (revision 4, Dec 2026)
 
 You are distilling the Bhagavad Gita into everyday lessons, working only from verse text.
 Each lesson is one short line a person could carry through their week.
@@ -69,3 +69,17 @@ A lesson must be something the passage itself teaches, not advice you could infe
   "When outmatched, notice the fear; it makes the other side look bigger."
   becomes "Recognize fear, or it can consume you."
 - No em-dashes. Keep it under 72 characters; shorter is usually better.
+
+## 3. From the user's Dec 2026 feedback (ch. 14-18)
+
+- **Name the actual teaching.** Don't swap it for a general inner state. "Hold your mind
+  steady with patient, unwavering resolve" (disliked) → "Live above sloth and attachment."
+- **Say how to live, not what you are.** "Remember that you are more than the moods that
+  move through you" → "Stay above the moods that move you."
+- **Drop the second item if the line works without it.** "Weigh the cost and your own
+  strength before you act" → "Weigh the consequences before you act."
+- **Cut words that add nothing**, such as "own" in "your own path".
+- **Keep any second clause plain.** "…without needing to call them mine" → "…without
+  needing to own or control them."
+- Liked as written: 18:26-28, 18:30-32, 18:36-39, 18:45-46, 18:54, 18:59-60, 18:63.
+  18:47-48 was liked with "own" removed.
