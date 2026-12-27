@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Gita lessons: full audit</title><style>
+:root{--ink:#263d35;--soft:#55625b;--line:#d9dbcf;--deep:#355d48}
+*{box-sizing:border-box}body{margin:0;background:#f7f5ef;color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:860px;margin:auto;padding:28px 20px 80px}
+h1{font:30px/1.25 Georgia,serif;margin:0 0 8px}h2{font:24px/1.3 Georgia,serif;margin:44px 0 6px}
+nav{position:sticky;top:0;z-index:2;background:#f7f5ef;border-bottom:1px solid var(--line);padding:10px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:inherit;font-size:15px;padding:7px 14px;border:1px solid #9aa89f;border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true],button[aria-selected=true],#export{background:var(--deep);border-color:var(--deep);color:#fff}
+#progress{margin-left:auto;font-size:14px}
+.item{padding:22px 0;border-bottom:1px solid var(--line)}.ref{font-size:13px;font-weight:700;color:var(--soft)}
+.line{font:22px/1.4 Georgia,serif;color:#1f3a2f;margin:4px 0}.item p{margin:6px 0}.small{font-size:14px;color:var(--soft)}
+.draft{background:#eceee3;border-radius:8px;padding:10px 13px}
+details{font-size:14px;color:var(--soft);margin:6px 0}summary{cursor:pointer}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 8px}
+textarea,input[type=search]{width:100%;font:inherit;padding:8px 10px;border:1px solid #c3c9bd;border-radius:8px;background:#fff;color:inherit}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px;margin:12px 0}
+th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--soft)}
+td div+div{margin-top:4px}.alt{color:var(--soft);font-size:14px}
+.g{white-space:nowrap;font-size:13px;font-weight:600;padding:2px 9px;border-radius:12px;background:#dfe9dc;color:#28503a}
+.g.gap{background:#f3d9d0;color:#7a2d17}.g.note,.g.sort{background:#f7e6c6;color:#744a10}
+.new{font-size:12px;font-weight:600;color:#7a2d17}
+:focus-visible{outline:3px solid #c98a2b;outline-offset:2px}[hidden]{display:none!important}
+@media(max-width:600px){th,td{min-width:120px}}
+</style></head><body><main>
+<h1>Gita lessons: full audit</h1>
+<p>I compared the original 396 lessons, the 77 in the app now, the 93 in the V3 set and the {{lessons}} new ones, then checked every explanation and every feeling the app offers. Nothing has been changed yet.</p>
+<nav role="tablist"><span id="tabs" class="row" style="margin:0"></span><span id="progress" role="status"></span><button id="export">Export</button></nav>
+<section id="decide"><h2>Your decisions</h2><p>These are the only things I need from you. Answers save in this browser as you go.</p><div id="decisions"></div></section>
+<section id="feel" hidden><h2>Every feeling</h2>
+<p>The lessons I'd show for each feeling, best first. Of the 72 on the wheel, {{w_good}} have a good lesson, verse and explanation. {{w_note}} have the right lesson, but no explanation that fits. {{w_sort}} are sorted into the wrong group. {{w_gap}} are missing the lesson itself.</p>
+<div class="row" id="filter"></div><div class="scroll"><table id="wheel"></table></div>
+<h2>What people type</h2><div class="scroll"><table id="typed"></table></div></section>
+<section id="less" hidden><h2>All {{lessons}} new lessons</h2><p>Open a lesson to see how the older sets said it.</p><input type="search" id="q" placeholder="Search lessons, old wording or verses" aria-label="Search lessons"><div class="scroll"><table id="lessons"></table></div>
+<h2>Old ideas I'd leave out</h2><div class="scroll"><table id="left"></table></div></section>
+<section id="exp" hidden><h2>Explanations to fix</h2><p>98 lessons have an explanation, with {{notes}} notes for what someone came with. These {{fixes}} need a change. Most assume details the reader may not have shared, such as a job, a phone or a new city.</p><div id="fixes"></div>
+<h2>Lessons with no explanation yet</h2><p>I held these back because their lessons are still in review.</p><ul id="missing"></ul></section>
+</main><script>
+const D=__DATA__,KEY='gita-lesson-audit-v4';let saved={};try{saved=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
+const G={good:'Good',note:'Needs explanation',sort:'Wrong group',gap:'Lesson missing'};
+const update=()=>{try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}$('progress').textContent=D.decisions.filter(d=>saved[d.id]?.choice).length+' of '+D.decisions.length+' decided'};
+const tabs=[['decide','Decisions'],['feel','Feelings'],['less','Lessons'],['exp','Explanations']];
+for(const [id,label] of tabs){const b=el('button','',label);b.setAttribute('role','tab');b.setAttribute('aria-selected',id==='decide');
+ b.onclick=()=>{tabs.forEach(([o],i)=>{$(o).hidden=o!==id;$('tabs').children[i].setAttribute('aria-selected',o===id)});scrollTo(0,0)};$('tabs').append(b)}
+const intro={'Add':'Missing lessons I recommend adding','Could add':'Worth a look, but not essential','Reword':'Lessons that repeat another one, but whose verses say something of their own','Older wording':'Older wording that may be better','Remove as a repeat':'Repeats I would remove'};
+let last='';for(const d of D.decisions){
+ if(d.group!==last){$('decisions').append(el('h2','',intro[d.group]));last=d.group}
+ const s=saved[d.id]??={choice:'',notes:''},b=el('div','item');b.append(el('div','ref',d.ref),el('p','line',d.line));
+ if(d.now)b.append(el('p','small','Now: '+d.now));if(d.keep)b.append(el('p','small','Keeping '+d.keep[0]+': '+d.keep[1]));
+ b.append(el('p','',d.why));if(d.who)b.append(el('p','small','Helps with: '+d.who));if(d.old)b.append(el('p','small','Old wording: '+d.old));
+ if(d.draft)b.append(el('p','draft',d.draft));
+ const v=el('details');v.append(el('summary','','Read the verses'));for(const [r,t] of d.verses)v.append(el('p','',r+'  '+t));b.append(v);
+ const row=el('div','row'),opts=[['yes',d.yes],['no',d.no],['unsure','Unsure']];
+ for(const [k,l] of opts){const c=el('button','',l);c.setAttribute('aria-pressed',s.choice===k);c.onclick=()=>{s.choice=s.choice===k?'':k;[...row.children].forEach((x,i)=>x.setAttribute('aria-pressed',opts[i][0]===s.choice));update()};row.append(c)}
+ const n=el('textarea');n.rows=1;n.placeholder='Notes, or your own wording';n.value=s.notes;n.setAttribute('aria-label','Notes for '+d.ref);n.oninput=()=>{s.notes=n.value;update()};
+ b.append(row,n);$('decisions').append(b)}
+const head=(t,...h)=>{const r=el('tr');h.forEach(x=>r.append(el('th','',x)));t.append(r)};
+const feeling=(t,f)=>{const r=el('tr');r.dataset.g=f.grade;const a=el('td','',f.name),b=el('td'),c=el('td');
+ f.lessons.forEach(([ref,line,isNew],i)=>{const x=el('div',i?'alt':'',line+' ('+ref+') ');if(isNew)x.append(el('span','new','Proposed'));b.append(x)});
+ c.append(el('span','g '+f.grade,G[f.grade]));if(f.comment)c.append(el('div','small',f.comment));r.append(a,b,c);t.append(r)};
+head($('wheel'),'Feeling','Lessons, best first','Status');D.feelings.forEach(f=>feeling($('wheel'),f));
+head($('typed'),'What they came with','Lessons, best first','Status');D.typed.forEach(f=>feeling($('typed'),f));
+for(const [k,l] of [['','All'],...Object.entries(G)]){const b=el('button','',l);b.setAttribute('aria-pressed',!k);b.onclick=()=>{[...$('filter').children].forEach(x=>x.setAttribute('aria-pressed',x===b));$('wheel').querySelectorAll('tr[data-g]').forEach(r=>r.hidden=!!k&&r.dataset.g!==k)};$('filter').append(b)}
+head($('lessons'),'Verses','Lesson','Verdict');for(const l of D.lessons){const r=el('tr'),m=el('td');r.dataset.q=(l.ref+' '+l.line+' '+l.olds.map(o=>o[1]).join(' ')).toLowerCase();m.append(el('div','',l.line));
+ if(l.olds.length){const d=el('details');d.append(el('summary','','Older wording'));l.olds.forEach(o=>d.append(el('div','',o[0]+': '+o[1])));m.append(d)}
+ const v=el('td','',l.verdict);if(l.liked)v.append(el('div','small','You liked it'));if(!l.notes)v.append(el('div','small','No explanation yet'));r.append(el('td','',l.ref),m,v);$('lessons').append(r)}
+$('q').oninput=e=>{const q=e.target.value.toLowerCase();$('lessons').querySelectorAll('tr[data-q]').forEach(r=>r.hidden=!r.dataset.q.includes(q))};
+head($('left'),'Old lesson','Why');D.left.forEach(x=>{const r=el('tr');x.forEach(y=>r.append(el('td','',y)));$('left').append(r)});
+for(const f of D.fixes){const b=el('div','item');b.append(el('div','ref',f.ref+' · '+(f.need==='main'?'main explanation':'note for “'+f.need+'”')+' · '+f.kind),el('p','small',f.lesson),el('p','','Now: '+f.now),el('p','draft','Suggested: '+f.new));$('fixes').append(b)}
+D.missing.forEach(m=>$('missing').append(el('li','',m[0]+'  '+m[1])));
+$('export').onclick=()=>{const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,audit:'v4',results:D.decisions.map(d=>({id:d.id,verses:d.ref,line:d.line,now:d.now,...saved[d.id]}))},null,2)],{type:'application/json'}));a.download='gita-lesson-audit-answers.json';a.click()};update();
+</script></body></html>
