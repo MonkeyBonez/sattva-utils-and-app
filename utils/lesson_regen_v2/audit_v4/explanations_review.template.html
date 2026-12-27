@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Gita explanations</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ef;color:#263d35;font:16px/1.6 system-ui,sans-serif}main{max-width:720px;margin:auto;padding:28px 20px 80px}
+h1{font:30px/1.25 Georgia,serif;margin:0 0 8px}h2{font:24px/1.3 Georgia,serif;margin:46px 0 4px}
+.bar{position:sticky;top:0;z-index:1;background:#f7f5ef;border-bottom:1px solid #d9dbcf;padding:10px 0;display:flex;align-items:center}.bar span{flex:1}
+.item{padding:26px 0;border-bottom:1px solid #d9dbcf}.item p{margin:8px 0}.ref{font-size:13px;font-weight:700;color:#55625b}
+.line{font:22px/1.4 Georgia,serif;color:#1f3a2f}.body{font:18px/1.6 Georgia,serif}details{font-size:15px;color:#55625b}summary{cursor:pointer}
+dt{font-size:13px;font-weight:700;color:#55625b;margin-top:10px}dd{margin:0}dl{margin:12px 0}
+button{font:inherit;font-size:15px;padding:7px 15px;border:1px solid #9aa89f;border-radius:8px;background:#fff;color:#263d35;cursor:pointer}
+button[aria-pressed=true],#export{background:#355d48;border-color:#355d48;color:#fff}.opts{display:flex;gap:8px;margin:14px 0 10px}
+textarea{width:100%;font:inherit;padding:8px 10px;border:1px solid #c3c9bd;border-radius:8px;background:#fff;color:inherit}
+:focus-visible{outline:3px solid #c98a2b;outline-offset:2px}</style></head><body><main>
+<h1>Gita explanations</h1><p>You only need to mark the ones you'd change. Anything you leave blank counts as fine. The large text is what everyone sees. The smaller notes appear above it, one at a time, when someone comes from Guidance.</p>
+<div class="bar"><span id="progress" role="status"></span><button id="export">Export</button></div><div id="list"></div></main><script>
+const ITEMS=__DATA__,KEY='gita-explanations-review';let saved={};try{saved=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n},list=document.getElementById('list');
+const update=()=>{try{localStorage.setItem(KEY,JSON.stringify(saved))}catch(e){}const n=k=>ITEMS.filter(i=>saved[i.id]?.choice===k).length;document.getElementById('progress').textContent=n('change')+' to change, '+n('good')+' marked good'};
+const H={New:'New explanations',Changed:'Rewritten explanations','Only a note changed':'Only a note is new or changed'};let last='';
+for(const d of ITEMS){if(d.kind!==last){last=d.kind;list.append(el('h2','',H[last]))}
+ const s=saved[d.id]??={choice:'',notes:''},b=el('section','item');b.append(el('div','ref',d.ref),el('p','line',d.line));
+ const v=el('details');v.append(el('summary','','Read the verses'));d.verses.forEach(t=>v.append(el('p','',t)));b.append(v,el('p','body',d.text));
+ if(d.notes.length){const l=el('dl');d.notes.forEach(([n,t])=>l.append(el('dt','',n),el('dd','',t)));b.append(l)}
+ const row=el('div','opts');[['good','Good'],['change','Change it']].forEach(([k,t])=>{const c=el('button','',t);c.setAttribute('aria-pressed',s.choice===k);c.onclick=()=>{s.choice=s.choice===k?'':k;[...row.children].forEach((x,i)=>x.setAttribute('aria-pressed',['good','change'][i]===s.choice));update()};row.append(c)});
+ const n=el('textarea');n.rows=1;n.placeholder='What would you change?';n.value=s.notes;n.setAttribute('aria-label','Notes for '+d.ref);n.oninput=()=>{s.notes=n.value;update()};b.append(row,n);list.append(b)}
+document.getElementById('export').onclick=()=>{const a=el('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,audit:'v4-explanations',results:ITEMS.map(d=>({id:d.id,line:d.line,...saved[d.id]})).filter(r=>r.choice||r.notes)},null,2)],{type:'application/json'}));a.download='gita-explanations-answers.json';a.click()};update();
+</script></body></html>
