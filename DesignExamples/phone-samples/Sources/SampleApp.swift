@@ -79,19 +79,20 @@ struct SamplePicker: View {
         NavigationStack {
             List {
                 if isWheelSample {
-                    Section("Page design") {
-                        ForEach(PageLook.allCases) { look in
-                            option(look.name, look.detail, isChosen: WheelOpening.shared.look == look) {
-                                WheelOpening.shared.look = look
+                    Section("Feather page") {
+                        ForEach(Arrangement.allCases) { arrangement in
+                            option(arrangement.name, arrangement.detail,
+                                   isChosen: WheelOpening.shared.arrangement == arrangement) {
+                                WheelOpening.shared.arrangement = arrangement
                                 if !isOnExplanation { onPick() }
                             }
                         }
                     }
-                    Section("Going back, then in again") {
-                        ForEach(Reentry.allCases) { reentry in
-                            option(reentry.name, reentry.detail, isChosen: WheelOpening.shared.reentry == reentry) {
-                                WheelOpening.shared.reentry = reentry
-                                onPick()
+                    Section("Height on the screen") {
+                        ForEach(NumberHeight.allCases) { height in
+                            option(height.name, height.detail, isChosen: WheelOpening.shared.numberHeight == height) {
+                                WheelOpening.shared.numberHeight = height
+                                if !isOnExplanation { onPick() }
                             }
                         }
                     }

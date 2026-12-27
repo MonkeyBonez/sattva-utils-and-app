@@ -46,15 +46,73 @@ enum PageLook: String, CaseIterable, Identifiable {
     }
 }
 
+/// What goes where on the feather page. Each has one part that stays put (`NumberHeight`), with the
+/// rest growing up and down from it.
+enum Arrangement: String, CaseIterable, Identifiable {
+    case top, wheelPlace, middle, numberFirst, end, behind
+    var id: String { rawValue }
+    var name: String {
+        switch self {
+        case .top: "1. Feather on top"
+        case .wheelPlace: "2. Feather where the wheel was"
+        case .middle: "3. Feather in the middle"
+        case .numberFirst: "4. Verse number on top"
+        case .end: "5. Feather at the end"
+        case .behind: "6. Large feather behind"
+        }
+    }
+    var detail: String {
+        switch self {
+        case .top: "Feather, title, number, text"
+        case .wheelPlace: "The feather stays up there; title, number, text"
+        case .middle: "Title, feather, number, text"
+        case .numberFirst: "Number, feather, title, text"
+        case .end: "Title, number, text, then a small feather to close"
+        case .behind: "Title, number, text over a faint feather"
+        }
+    }
+}
+
+/// Where the part that stays put sits on the screen.
+enum NumberHeight: String, CaseIterable, Identifiable {
+    case middle, higher, highest
+    var id: String { rawValue }
+    var name: String {
+        switch self {
+        case .middle: "1. Exact center"
+        case .higher: "2. Higher"
+        case .highest: "3. Highest"
+        }
+    }
+    var detail: String {
+        switch self {
+        case .middle: "The part between title and text is in the middle of the screen"
+        case .higher: "The title and text together look centered"
+        case .highest: "Close to the top"
+        }
+    }
+    var fraction: CGFloat {
+        switch self {
+        case .middle: 0.5
+        case .higher: 0.42
+        case .highest: 0.36
+        }
+    }
+}
+
 /// The wheel fills with the swipe, spins once, then carries the reader through its center.
 @MainActor @Observable
 final class WheelOpening {
     static let shared = WheelOpening()
-    var reentry = Reentry(rawValue: UserDefaults.standard.string(forKey: "reentry") ?? "") ?? .follow {
-        didSet { UserDefaults.standard.set(reentry.rawValue, forKey: "reentry") }
+    let reentry = Reentry.follow // chosen by the user
+    let look = PageLook.feather // chosen by the user
+
+    var numberHeight = NumberHeight(rawValue: UserDefaults.standard.string(forKey: "number_height") ?? "") ?? .higher {
+        didSet { UserDefaults.standard.set(numberHeight.rawValue, forKey: "number_height") }
     }
-    var look = PageLook(rawValue: UserDefaults.standard.string(forKey: "page_look") ?? "") ?? .feather {
-        didSet { UserDefaults.standard.set(look.rawValue, forKey: "page_look") }
+
+    var arrangement = Arrangement(rawValue: UserDefaults.standard.string(forKey: "arrangement") ?? "") ?? .top {
+        didSet { UserDefaults.standard.set(arrangement.rawValue, forKey: "arrangement") }
     }
 
     private static let spinTime = 1.0
@@ -351,14 +409,14 @@ struct SpecialExplanationPage: View {
         case .plain:
             ExplanationPage(explanation: explanation, colors: colors, top: 40, bottom: 100, onDefine: onDefine)
         case .feather, .hub:
-            scroll(sides: 34, top: 44, bottom: 100) { centered(feather: 84) }
+            anchored(look == .feather ? WheelOpening.shared.arrangement : .top)
                 .foregroundStyle(colors.ink)
         case .night:
-            scroll(sides: 34, top: 44, bottom: 100) { centered(feather: 96) }
+            anchored(.top)
                 .foregroundStyle(colorScheme == .light ? AppColors.parchment : AppColors.lightPeacock)
                 .environment(\.colorScheme, colorScheme == .light ? .dark : .light)
         case .frame:
-            scroll(sides: 44, top: 96, bottom: 122) { centered(feather: nil) }
+            scroll(sides: 44, top: 96, bottom: 122) { centered }
                 .background { border }
                 .foregroundStyle(colors.ink)
         }
@@ -383,27 +441,74 @@ struct SpecialExplanationPage: View {
         Image("IconNoBackground").resizable().scaledToFit().frame(width: size, height: size).accessibilityHidden(true)
     }
 
-    private func centered(feather: CGFloat?) -> some View {
-        let texts = [explanation.connection, explanation.body].compactMap { $0 }
-        let marks = Glossary.shared.marks(in: texts)
-        return VStack(spacing: 18) {
-            if let feather { logo(feather).padding(.bottom, -4) }
-            Text(explanation.lesson)
-                .font(.custom(Fonts.verseFontName, size: 28))
-                .fontWeight(.semibold)
-            HStack(spacing: 10) {
-                Rectangle().frame(width: 44, height: 0.8).opacity(0.4)
-                Text(explanation.reference).font(.custom(Fonts.supportingFontName, size: 16)).opacity(0.75)
-                Rectangle().frame(width: 44, height: 0.8).opacity(0.4)
+    /// One part stays at one height, whatever the length of the title and the text.
+    private func anchored(_ arrangement: Arrangement) -> some View {
+        let window = UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.keyWindow }.first
+        let screen = window?.bounds.height ?? 874
+        let anchor = screen * WheelOpening.shared.numberHeight.fraction - (window?.safeAreaInsets.top ?? 62)
+        let isFeatherAnchor = arrangement == .middle || arrangement == .numberFirst
+        let anchorHeight: CGFloat = isFeatherAnchor ? 80 : 20
+        let wheel = LessonWheel.diameter(screenHeight: screen)
+        return ScrollView {
+            VStack(spacing: 18) {
+                VStack(spacing: 14) {
+                    if arrangement == .top { logo(84) }
+                    if arrangement == .numberFirst { number } else { title }
+                }
+                .frame(minHeight: max(anchor - anchorHeight / 2 - 18, 0), alignment: .bottom)
+                Group { if isFeatherAnchor { logo(anchorHeight) } else { number } }
+                    .frame(height: anchorHeight)
+                if arrangement == .middle { number }
+                if arrangement == .numberFirst { title }
+                bodyText
+                if arrangement == .end { logo(52).padding(.top, 6) }
             }
-            ForEach(texts.indices, id: \.self) { i in
-                DefinableText(text: texts[i], marks: marks[i], onDefine: onDefine)
-                    .font(.custom(Fonts.verseFontName, size: 20))
-                    .lineSpacing(5)
+            .multilineTextAlignment(.center)
+            .fixedSize(horizontal: false, vertical: true)
+            .padding(.horizontal, 34)
+            .padding(.bottom, 12)
+            .frame(maxWidth: .infinity)
+        }
+        .scrollBounceBehavior(.basedOnSize)
+        .scrollIndicators(.hidden)
+        .padding(.bottom, 100)
+        .background(alignment: .top) {
+            if arrangement == .wheelPlace {
+                logo(wheel * 0.8).padding(.top, LessonWheel.topPadding + wheel * 0.1)
+            } else if arrangement == .behind {
+                logo(430).opacity(0.1).offset(y: anchor - 215 + 40)
             }
         }
-        .multilineTextAlignment(.center)
-        .fixedSize(horizontal: false, vertical: true)
+    }
+
+    private var title: some View {
+        Text(explanation.lesson)
+            .font(.custom(Fonts.verseFontName, size: 28))
+            .fontWeight(.semibold)
+    }
+
+    private var number: some View {
+        HStack(spacing: 10) {
+            Rectangle().frame(width: 44, height: 0.8).opacity(0.4)
+            Text(explanation.reference).font(.custom(Fonts.supportingFontName, size: 16)).opacity(0.75).frame(height: 20)
+            Rectangle().frame(width: 44, height: 0.8).opacity(0.4)
+        }
+    }
+
+    private var bodyText: some View {
+        let texts = [explanation.connection, explanation.body].compactMap { $0 }
+        let marks = Glossary.shared.marks(in: texts)
+        return ForEach(texts.indices, id: \.self) { i in
+            DefinableText(text: texts[i], marks: marks[i], onDefine: onDefine)
+                .font(.custom(Fonts.verseFontName, size: 20))
+                .lineSpacing(5)
+        }
+    }
+
+    private var centered: some View {
+        VStack(spacing: 18) { title; number; bodyText }
+            .multilineTextAlignment(.center)
+            .fixedSize(horizontal: false, vertical: true)
     }
 
     /// Two fine lines, a bead in each corner, and the logo where the top line opens.
