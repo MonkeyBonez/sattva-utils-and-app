@@ -1,4 +1,6 @@
-"""Build god_wording_review.html: every explanation that says God, gods or divine, with a plainer option."""
+"""Build god_wording_review.html: every explanation that says God, gods or divine, with a plainer option.
+
+Answered in god_wording_answers.json and applied, so this is a record and no longer runs."""
 import json, sys
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
