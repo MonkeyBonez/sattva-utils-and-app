@@ -12,7 +12,7 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 APP = HERE.parents[1] / "Bhagavad-Gita-Verses-iOS-App/Shared"
-FIRST = [8, 58, 3, 14, 6, 35, 75, 49, 111, 113, 63, 117]
+FIRST = [8, 6, 58, 3, 14, 35, 75, 49, 111, 113, 63, 117]
 TOPICS = {
     "Work": [8, 9, 10, 17, 19, 21, 24, 25, 32, 33, 34, 42, 43, 69, 74, 104, 105, 106, 108, 112],
     "Desire": [12, 13, 14, 18, 28, 47, 61, 93, 110, 111, 60, 26],
