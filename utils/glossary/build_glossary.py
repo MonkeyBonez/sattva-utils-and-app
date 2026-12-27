@@ -74,8 +74,8 @@ TERMS = [
  ("nine-gated", "The nine-gated city", [], ["nine-gated city"], "The human body. The gates are its nine openings, such as the eyes, ears and mouth."),
 
  # Practices and ritual
- ("sacrifice", "Sacrifice", ["yajna"], ["sacrifice"],
-  "An offering to God or the gods: first a ritual gift placed in a fire, and in the Gita, anything done selflessly."),
+ ("sacrifice", "Sacrifice", ["yajna"], ["sacrifice", "sacrifices"],
+  "Not giving something up here. An offering to God, such as a gift placed in a sacred fire. In the Gita, any selfless act can be one."),
  ("austerity", "Austerity", ["tapas"], ["austerity", "austerities"],
   "Choosing to go without comfort or indulgence as spiritual training for the body, speech or mind."),
  ("om", "Om", ["Om"], [], "A sacred sound that stands for the ultimate reality, spoken in prayer and meditation."),
@@ -102,9 +102,9 @@ TERMS = [
 
  # Who is who (NAMES: marked only when ideas leave room)
  ("krishna", "Krishna", ["Kesava", "Janardana", "Madhava", "Madhusudana", "Hrishikesha", "Hrishikesa", "Varshneya", "Vaasudeva", "Hari", "slayer of Kesi"], [],
-  "A name for Krishna, Arjuna's friend and chariot driver, who is God in human form."),
+  "A name for Krishna, who speaks most of the Gita. He is God in human form, and Arjuna's friend and chariot driver."),
  ("arjuna", "Arjuna", ["Partha", "Parantapa", "Gudakesa", "Dhananjaya", "O son of Kunti", "O son of Pritha", "O joy of the Kurus", "O best of the Bharatas", "O Lord of the Bharatas"], [],
-  "A name for Arjuna, the warrior Krishna is speaking to."),
+  "A name for Arjuna, the prince at the center of the Gita. He is afraid to fight a war against his own family, and Krishna helps him through it."),
  ("pandavas", "The Pandavas", ["Pandavas"], [], "Arjuna and his four brothers, one side in the war."),
  ("kauravas", "The Kauravas", ["Kauravas", "Kaurava"], [], "Arjuna's cousins, the other side in the war."),
  ("brahma", "Brahma", ["world of Brahma", "day of Brahma", "Brahma the Lord"], [], "Brahma is the god who creates each universe."),
