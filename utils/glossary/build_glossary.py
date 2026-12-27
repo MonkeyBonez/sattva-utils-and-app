@@ -13,7 +13,7 @@ from pathlib import Path
 APP = Path(__file__).resolve().parents[2] / "Bhagavad-Gita-Verses-iOS-App"
 OUT = APP / "Shared/Resources/glossary.json"
 
-# (id, card title, Sanskrit forms and names, English forms, definition)
+# (id, card title ("" shows the word that was tapped), Sanskrit forms and names, English forms, definition)
 # Whole-word matching. A form starting with a capital matches only that capitalisation, which keeps
 # "Self" apart from "self". Sanskrit forms are marked first, and skipped where the verse itself
 # explains them: "Madhava (Krishna)". Use a longer phrase where a word has more than one meaning.
@@ -89,17 +89,17 @@ TERMS = [
  ("kalpa", "Kalpa", ["kalpa"], [], "The full lifetime of a universe, from its beginning to its end."),
 
  # Who is who (NAMES: marked only when ideas leave room)
- ("krishna", "Krishna", ["Kesava", "Janardana", "Madhava", "Madhusudana", "Hrishikesha", "Hrishikesa", "Varshneya", "Vaasudeva", "Hari", "slayer of Kesi"], [],
-  "Another name for Krishna, Arjuna's friend and chariot driver, who is God in human form."),
- ("arjuna", "Arjuna", ["Partha", "Parantapa", "Gudakesa", "Dhananjaya", "O son of Kunti", "O son of Pritha", "O joy of the Kurus", "O best of the Bharatas", "O Lord of the Bharatas"], [],
-  "Another name for Arjuna, the warrior Krishna is speaking to."),
+ ("krishna", "", ["Kesava", "Janardana", "Madhava", "Madhusudana", "Hrishikesha", "Hrishikesa", "Varshneya", "Vaasudeva", "Hari", "slayer of Kesi"], [],
+  "A name for Krishna, Arjuna's friend and chariot driver, who is God in human form."),
+ ("arjuna", "", ["Partha", "Parantapa", "Gudakesa", "Dhananjaya", "O son of Kunti", "O son of Pritha", "O joy of the Kurus", "O best of the Bharatas", "O Lord of the Bharatas"], [],
+  "A name for Arjuna, the warrior Krishna is speaking to."),
  ("pandavas", "The Pandavas", ["Pandavas"], [], "Arjuna and his four brothers, one side in the war."),
  ("kauravas", "The Kauravas", ["Kauravas", "Kaurava"], [], "Arjuna's cousins, the other side in the war."),
  ("brahma", "Brahma", ["world of Brahma", "day of Brahma", "Brahma the Lord"], [], "Brahma is the god who creates each universe."),
  ("vivasvan", "Vivasvan", ["Vivasvan"], [], "The sun god."),
  ("manu", "Manu", ["Manu", "Manus"], [], "In Indian tradition, the first man and lawgiver. Each age of the world has its own Manu."),
- ("vedic-gods", "Groups of gods", ["Adityas", "Rudras", "Vasus", "Maruts", "Asvins"], [], "Groups of gods from India's oldest scriptures."),
- ("spirits", "Spirits", ["Yakshas", "Rakshasas", "Gandharvas"], [],
+ ("vedic-gods", "", ["Adityas", "Rudras", "Vasus", "Maruts", "Asvins"], [], "One of the groups of gods in India's oldest scriptures."),
+ ("spirits", "", ["Yakshas", "Rakshasas", "Gandharvas"], [],
   "Beings from Indian legend: Yakshas guard treasure, Rakshasas are fierce demons, and Gandharvas are heavenly musicians."),
 ]
 
