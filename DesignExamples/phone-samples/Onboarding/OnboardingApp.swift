@@ -1,7 +1,7 @@
 import SwiftUI
 import UserNotifications
 
-/// The app's onboarding on its own, next to prototypes of a better way to teach the widgets.
+/// The app's onboarding on its own, with a shortcut to each part that teaches the widgets.
 @main
 struct OnboardingApp: App {
     @Environment(\.scenePhase) private var scenePhase
@@ -16,12 +16,10 @@ struct OnboardingApp: App {
 }
 
 private enum Idea: String, CaseIterable, Identifiable {
-    case now = "Onboarding as it is now"
-    case together = "New: the whole onboarding"
-    case page = "1. “Show me how” button"
-    case lock = "2. Lock Screen steps"
-    case home = "3. Home Screen steps"
-    case lesson = "4. Offer after a lesson"
+    case now = "The whole onboarding"
+    case lock = "Lock Screen steps"
+    case home = "Home Screen steps"
+    case lesson = "Offer after a lesson"
     var id: Self { self }
     var isSheet: Bool { self == .home || self == .lock }
     /// Screens with no way out of their own.
@@ -37,7 +35,7 @@ private struct Start: View {
         let paper = Paper(scheme)
         ScrollView {
             VStack(alignment: .leading, spacing: 10) {
-                Text("Widget ideas")
+                Text("Onboarding")
                     .font(.custom(Fonts.verseFontName, size: 34)).fontWeight(.semibold)
                     .padding(.vertical, 12)
                 ForEach(Idea.allCases) { idea in
@@ -53,7 +51,7 @@ private struct Start: View {
                         .contentShape(Rectangle())
                     }
                     .buttonStyle(.plain)
-                    .padding(.bottom, idea == .together ? 14 : 0)
+                    .padding(.bottom, idea == .now ? 14 : 0)
                 }
             }
             .padding(20)
@@ -82,8 +80,6 @@ private struct Start: View {
     private func screen(_ idea: Idea) -> some View {
         switch idea {
         case .now: OnboardingView()
-        case .together: NewOnboarding()
-        case .page: NewOnboarding(page: 3)
         case .lesson: AfterLessonIdea()
         case .home, .lock: EmptyView()
         }
