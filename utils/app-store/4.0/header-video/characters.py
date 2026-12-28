@@ -232,7 +232,7 @@ def arjuna(a, st, mood, v=None):
 # ---------- six Arjunas to go with Krishna C ----------
 def head_v(a, v, mood):
     h, low = 'hairA', mood == 'low'; s, sd = 'ar', 'arD'
-    if v in (2, 5, 7): a.blob([(-3,3),(-10,5),(-11,-5),(-7,-15),(1,-17),(2,-8),(0,1)], h); a.line([(-8,-8),(-8,2)], 'hairL')
+    if v in (2, 5, 7, 8): a.blob([(-3,3),(-10,5),(-11,-5),(-7,-15),(1,-17),(2,-8),(0,1)], h); a.line([(-8,-8),(-8,2)], 'hairL')
     if v == 3: a.blob([(-6,-12),(-9,-4),(-8,3),(-2,4),(-1,-4),(0,-12)], 'goldD'); a.line([(-7,-4),(-2,-3)], 'gold', sm=False); a.line([(-8,0),(-2,1)], 'gold', sm=False)
     if v == 4: a.blob([(-5,-9),(-7,-3),(-4,0),(-1,-5)], h)
     a.limb([(0,3,5.4),(0,-2,5.4)], sd)
@@ -254,7 +254,7 @@ def head_v(a, v, mood):
     if v == 4:
         a.blob([(-7,-11),(-9,-17),(-3,-22),(5,-21),(8,-16),(7,-12),(0,-13)], 'lav'); a.shade([(-9,-10),(-10,-20),(-5,-19),(-4,-11)], 'lavD'); a.line([(-5,-19),(1,-16),(7,-14)], 'lavD'); a.line([(-1,-21),(4,-18),(7,-16)], 'lavL')
         a.line([(3,-20),(4,-25),(2,-28)], 'cream', 2); a.px([(3,-17),(4,-17),(3,-16),(4,-16)], 'gold'); a.blob([(-6,-13),(-9,-10),(-11,-2),(-7,-3),(-5,-9)], 'lavD')
-    if v == 5: a.line([(-6,-12),(0,-14),(6,-13)], 'gold'); a.px([(4,-13),(4,-12)], 'goldL')
+    if v in (5, 8): a.line([(-6,-12),(0,-14),(6,-13)], 'gold'); a.px([(4,-13),(4,-12)], 'goldL')
     if v == 6: bun(); a.px([(-4,-17),(-3,-17),(-2,-17)], 'gold')
 def sash(col, w=2): return lambda a, nx, n: a.line([(nx-6,n+4),(1,n+13),(6,-8)], col, w)
 def armor(a, nx, n):
@@ -265,7 +265,7 @@ def robe(a, nx, n): a.line([(nx+3,n+3),(0,n+11),(5,-9)], 'cream', 2)
 LOOK = {1: dict(name='Archer', cloth=('lav','lavD'), chest=sash('cream')), 2: dict(name='Prince', cloth=('white','hs'), chest=shawl),
         3: dict(name='Warrior in armor', cloth=('lav','lavD'), top=('gold','goldD'), pad='gold', chest=armor), 4: dict(name='Turban and mustache', cloth=('white','hs'), top=('green','greenD'), sleeve='green', chest=vest),
         5: dict(name='Long hair, simple band', cloth=('green','greenD'), chest=sash('lav', 3)), 6: dict(name='Older, with a beard', cloth=('cream','hs'), top=('lav','lavD'), sleeve='lav', chest=robe)}
-LOOK[7] = dict(LOOK[3], name='Crown and armor')
+LOOK[7] = dict(LOOK[3], name='Crown and armor'); LOOK[8] = dict(LOOK[3], name='Simple band and armor')
 
 # ---------- the covered carriage, pointing right: ground at y=0, back at x=0 ----------
 def spoked(a, x, y, r):

@@ -370,7 +370,7 @@ def bubble(im, who, lines, t0, t1, t):
 def speaking(who, t):
     return any(w == who and a <= t < a+sum(map(len, l))/CPS and int((t-a)*7.5) % 2 == 0 for w, l, a, b in TALK)
 STAGE = 'stand'
-ARJUNA = 3                   # which Arjuna from characters.py, for STAGE 'final'
+ARJUNA = 7                   # which Arjuna from characters.py, for STAGE 'final'
 def flip(im, dx): return move(im.transpose(Image.FLIP_LEFT_RIGHT), dx, 0)
 def rider_horse(dx, dy, t, ph, col, sh, mane, sock, cloth):
     im, d = layer(); n = round(1.2*math.sin(t*2*math.pi/3+ph)); 
@@ -541,7 +541,7 @@ def choices():
     global STAGE, ARJUNA
     keep, STAGE = (STAGE, ARJUNA), 'final'; Z = 4; w, h = 214*Z, 186*Z; sheet = Image.new('RGB', (2*w+30, 4*(h+70)+10), CREAM); d = ImageDraw.Draw(sheet)
     font = ImageFont.truetype(os.path.join(HERE, '../../../../Bhagavad-Gita-Verses-iOS-App/Shared/Resources/Fonts/EB_Garamond/EBGaramond-VariableFont_wght.ttf'), 48)
-    for j, (ARJUNA, name) in enumerate(((2, '2  Prince'), (3, '3  Warrior in armor'), (5, '5  Long hair, simple band'), (7, '2 + 3  Crown and armor'))):
+    for j, (ARJUNA, name) in enumerate(((2, 'Prince'), (5, 'Simple band'), (7, 'Crown and armor'), (8, 'Simple band and armor'))):
         d.text((14, 6+j*(h+70)), name, TEAL, font)
         for i, t in enumerate((6.0, 12.6)): sheet.paste(frame(t).crop((130, 77, 344, 263)).resize((w, h), Image.NEAREST), (10+i*(w+10), 68+j*(h+70)))
         crop(frame(12.6), 'header').resize((1920, 823), Image.LANCZOS).save(f'final-{ARJUNA}.png')
