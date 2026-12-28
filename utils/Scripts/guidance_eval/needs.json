@@ -1,0 +1,146 @@
+[
+ {
+  "id": "worry1",
+  "text": "My flight is delayed and I might miss my sister's wedding"
+ },
+ {
+  "id": "worry2",
+  "text": "I start a new job Monday and I can't sleep"
+ },
+ {
+  "id": "worry3",
+  "text": "What if the lump they found is something bad"
+ },
+ {
+  "id": "grief1",
+  "text": "It's been a year since my mom passed and today is her birthday"
+ },
+ {
+  "id": "grief2",
+  "text": "We had to put our cat down last night"
+ },
+ {
+  "id": "grief3",
+  "text": "My boyfriend of six years moved out"
+ },
+ {
+  "id": "low1",
+  "text": "Nothing is wrong but I feel flat all the time"
+ },
+ {
+  "id": "low2",
+  "text": "I don't enjoy anything lately"
+ },
+ {
+  "id": "low3",
+  "text": "I woke up sad for no reason"
+ },
+ {
+  "id": "anger1",
+  "text": "My coworker took credit for my idea in the meeting"
+ },
+ {
+  "id": "anger2",
+  "text": "My landlord kept our deposit for no reason"
+ },
+ {
+  "id": "anger3",
+  "text": "I'm jealous that my friend got the promotion"
+ },
+ {
+  "id": "conflict1",
+  "text": "My wife and I keep having the same argument"
+ },
+ {
+  "id": "conflict2",
+  "text": "My brother and I stopped talking after dad's estate was split"
+ },
+ {
+  "id": "conflict3",
+  "text": "My mother in law criticizes how I raise my kids"
+ },
+ {
+  "id": "guilt1",
+  "text": "I lied to my best friend and she found out"
+ },
+ {
+  "id": "guilt2",
+  "text": "I yelled at my daughter and she cried"
+ },
+ {
+  "id": "guilt3",
+  "text": "I forgot my dad's birthday and I feel terrible"
+ },
+ {
+  "id": "worth1",
+  "text": "I feel stupid next to everyone in my program"
+ },
+ {
+  "id": "worth2",
+  "text": "I hate how I look"
+ },
+ {
+  "id": "worth3",
+  "text": "I don't deserve the good things people say about me"
+ },
+ {
+  "id": "tired1",
+  "text": "I work two jobs and I'm running on empty"
+ },
+ {
+  "id": "tired2",
+  "text": "Taking care of my dad with dementia is wearing me out"
+ },
+ {
+  "id": "tired3",
+  "text": "I haven't had a day off in months"
+ },
+ {
+  "id": "lost1",
+  "text": "Do I go back to school or keep working"
+ },
+ {
+  "id": "lost2",
+  "text": "I turned 40 and don't know what I want from life"
+ },
+ {
+  "id": "lost3",
+  "text": "Should I move across the country for my partner"
+ },
+ {
+  "id": "alone1",
+  "text": "I moved to a new city and don't know anyone"
+ },
+ {
+  "id": "alone2",
+  "text": "Everyone has plans this weekend except me"
+ },
+ {
+  "id": "alone3",
+  "text": "I'm surrounded by people but no one really knows me"
+ },
+ {
+  "id": "restless1",
+  "text": "I check my phone every two minutes"
+ },
+ {
+  "id": "restless2",
+  "text": "I quit smoking but I caved yesterday"
+ },
+ {
+  "id": "restless3",
+  "text": "I can't sit still when I try to meditate"
+ },
+ {
+  "id": "good1",
+  "text": "My son took his first steps today"
+ },
+ {
+  "id": "good2",
+  "text": "I feel at peace for the first time in years"
+ },
+ {
+  "id": "good3",
+  "text": "I got into my dream school"
+ }
+]

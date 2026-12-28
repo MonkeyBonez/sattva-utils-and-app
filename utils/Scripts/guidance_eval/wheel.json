@@ -1,0 +1,326 @@
+[
+ {
+  "id": "w1-template",
+  "text": "overcome lonely and abandoned",
+  "wheel": [
+   "Sad",
+   "Lonely",
+   "Abandoned"
+  ]
+ },
+ {
+  "id": "w1-path",
+  "text": "Feeling picked on an emotion wheel: Sad > Lonely > Abandoned",
+  "wheel": [
+   "Sad",
+   "Lonely",
+   "Abandoned"
+  ]
+ },
+ {
+  "id": "w1-natural",
+  "text": "I'm feeling abandoned and lonely. Help me work through it.",
+  "wheel": [
+   "Sad",
+   "Lonely",
+   "Abandoned"
+  ]
+ },
+ {
+  "id": "w2-template",
+  "text": "overcome guilty and remorse",
+  "wheel": [
+   "Sad",
+   "Guilty",
+   "Remorse"
+  ]
+ },
+ {
+  "id": "w2-path",
+  "text": "Feeling picked on an emotion wheel: Sad > Guilty > Remorse",
+  "wheel": [
+   "Sad",
+   "Guilty",
+   "Remorse"
+  ]
+ },
+ {
+  "id": "w2-natural",
+  "text": "I'm feeling remorse and guilty. Help me work through it.",
+  "wheel": [
+   "Sad",
+   "Guilty",
+   "Remorse"
+  ]
+ },
+ {
+  "id": "w3-template",
+  "text": "overcome despaired and grief",
+  "wheel": [
+   "Sad",
+   "Despaired",
+   "Grief"
+  ]
+ },
+ {
+  "id": "w3-path",
+  "text": "Feeling picked on an emotion wheel: Sad > Despaired > Grief",
+  "wheel": [
+   "Sad",
+   "Despaired",
+   "Grief"
+  ]
+ },
+ {
+  "id": "w3-natural",
+  "text": "I'm feeling grief and despaired. Help me work through it.",
+  "wheel": [
+   "Sad",
+   "Despaired",
+   "Grief"
+  ]
+ },
+ {
+  "id": "w4-template",
+  "text": "overcome hurt and jealous",
+  "wheel": [
+   "Mad",
+   "Hurt",
+   "Jealous"
+  ]
+ },
+ {
+  "id": "w4-path",
+  "text": "Feeling picked on an emotion wheel: Mad > Hurt > Jealous",
+  "wheel": [
+   "Mad",
+   "Hurt",
+   "Jealous"
+  ]
+ },
+ {
+  "id": "w4-natural",
+  "text": "I'm feeling jealous and hurt. Help me work through it.",
+  "wheel": [
+   "Mad",
+   "Hurt",
+   "Jealous"
+  ]
+ },
+ {
+  "id": "w5-template",
+  "text": "overcome aggressive and furious",
+  "wheel": [
+   "Mad",
+   "Aggressive",
+   "Furious"
+  ]
+ },
+ {
+  "id": "w5-path",
+  "text": "Feeling picked on an emotion wheel: Mad > Aggressive > Furious",
+  "wheel": [
+   "Mad",
+   "Aggressive",
+   "Furious"
+  ]
+ },
+ {
+  "id": "w5-natural",
+  "text": "I'm feeling furious and aggressive. Help me work through it.",
+  "wheel": [
+   "Mad",
+   "Aggressive",
+   "Furious"
+  ]
+ },
+ {
+  "id": "w6-template",
+  "text": "overcome distant and numb",
+  "wheel": [
+   "Mad",
+   "Distant",
+   "Numb"
+  ]
+ },
+ {
+  "id": "w6-path",
+  "text": "Feeling picked on an emotion wheel: Mad > Distant > Numb",
+  "wheel": [
+   "Mad",
+   "Distant",
+   "Numb"
+  ]
+ },
+ {
+  "id": "w6-natural",
+  "text": "I'm feeling numb and distant. Help me work through it.",
+  "wheel": [
+   "Mad",
+   "Distant",
+   "Numb"
+  ]
+ },
+ {
+  "id": "w7-template",
+  "text": "overcome anxious and worried",
+  "wheel": [
+   "Scared",
+   "Anxious",
+   "Worried"
+  ]
+ },
+ {
+  "id": "w7-path",
+  "text": "Feeling picked on an emotion wheel: Scared > Anxious > Worried",
+  "wheel": [
+   "Scared",
+   "Anxious",
+   "Worried"
+  ]
+ },
+ {
+  "id": "w7-natural",
+  "text": "I'm feeling worried and anxious. Help me work through it.",
+  "wheel": [
+   "Scared",
+   "Anxious",
+   "Worried"
+  ]
+ },
+ {
+  "id": "w8-template",
+  "text": "overcome insecure and inadequate",
+  "wheel": [
+   "Scared",
+   "Insecure",
+   "Inadequate"
+  ]
+ },
+ {
+  "id": "w8-path",
+  "text": "Feeling picked on an emotion wheel: Scared > Insecure > Inadequate",
+  "wheel": [
+   "Scared",
+   "Insecure",
+   "Inadequate"
+  ]
+ },
+ {
+  "id": "w8-natural",
+  "text": "I'm feeling inadequate and insecure. Help me work through it.",
+  "wheel": [
+   "Scared",
+   "Insecure",
+   "Inadequate"
+  ]
+ },
+ {
+  "id": "w9-template",
+  "text": "overcome confused and bewildered",
+  "wheel": [
+   "Scared",
+   "Confused",
+   "Bewildered"
+  ]
+ },
+ {
+  "id": "w9-path",
+  "text": "Feeling picked on an emotion wheel: Scared > Confused > Bewildered",
+  "wheel": [
+   "Scared",
+   "Confused",
+   "Bewildered"
+  ]
+ },
+ {
+  "id": "w9-natural",
+  "text": "I'm feeling bewildered and confused. Help me work through it.",
+  "wheel": [
+   "Scared",
+   "Confused",
+   "Bewildered"
+  ]
+ },
+ {
+  "id": "w10-template",
+  "text": "cultivate proud and successful, deepen joyful",
+  "wheel": [
+   "Joyful",
+   "Proud",
+   "Successful"
+  ]
+ },
+ {
+  "id": "w10-path",
+  "text": "Feeling picked on an emotion wheel: Joyful > Proud > Successful",
+  "wheel": [
+   "Joyful",
+   "Proud",
+   "Successful"
+  ]
+ },
+ {
+  "id": "w10-natural",
+  "text": "I'm feeling successful and proud. Help me appreciate this and keep growing.",
+  "wheel": [
+   "Joyful",
+   "Proud",
+   "Successful"
+  ]
+ },
+ {
+  "id": "w11-template",
+  "text": "cultivate aware and focused, deepen powerful",
+  "wheel": [
+   "Powerful",
+   "Aware",
+   "Focused"
+  ]
+ },
+ {
+  "id": "w11-path",
+  "text": "Feeling picked on an emotion wheel: Powerful > Aware > Focused",
+  "wheel": [
+   "Powerful",
+   "Aware",
+   "Focused"
+  ]
+ },
+ {
+  "id": "w11-natural",
+  "text": "I'm feeling focused and aware. Help me appreciate this and keep growing.",
+  "wheel": [
+   "Powerful",
+   "Aware",
+   "Focused"
+  ]
+ },
+ {
+  "id": "w12-template",
+  "text": "cultivate thankful and grateful, deepen peaceful",
+  "wheel": [
+   "Peaceful",
+   "Thankful",
+   "Grateful"
+  ]
+ },
+ {
+  "id": "w12-path",
+  "text": "Feeling picked on an emotion wheel: Peaceful > Thankful > Grateful",
+  "wheel": [
+   "Peaceful",
+   "Thankful",
+   "Grateful"
+  ]
+ },
+ {
+  "id": "w12-natural",
+  "text": "I'm feeling grateful and thankful. Help me appreciate this and keep growing.",
+  "wheel": [
+   "Peaceful",
+   "Thankful",
+   "Grateful"
+  ]
+ }
+]

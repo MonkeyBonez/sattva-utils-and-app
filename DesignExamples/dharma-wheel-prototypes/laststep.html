@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sattvic wheel, last step</title>
+<link rel="stylesheet" href="wheel.css">
+<style>
+.explain,.explain .scrim,.explain section{transition:none}
+.explain p{white-space:normal}
+.text{position:absolute;left:28px;right:28px;visibility:hidden}
+.text small{font-size:16px;opacity:.7}
+.text h3{font:600 27px/1.2 var(--verse);margin:8px 0 10px}
+.text p{font:400 20px/1.4 var(--verse);margin:0;max-width:none}
+.verse{transform-origin:50% 0}
+</style>
+</head>
+<body data-page="swipe">
+<div class="index">
+  <header>
+    <h1>The explanation is the last step</h1>
+    <p>The wheel has one step for each verse and one for the explanation. The first step fills when the lesson opens, so a one-verse lesson starts half full and your swipe fills the rest. Swipe, stop partway, or let go early. When the wheel fills, it spins once and then turns slowly. Swipe once more to go on to the next verse.</p>
+  </header>
+  <div id="controls"></div>
+  <main class="grid three"></main>
+</div>
+<script src="lessons.js"></script>
+<script src="wheel.js"></script>
+<script src="laststep.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+[
+ {
+  "id": "worry1",
+  "text": "My boss wants to talk tomorrow and won't say why"
+ },
+ {
+  "id": "worry2",
+  "text": "My daughter is driving alone for the first time tonight"
+ },
+ {
+  "id": "grief1",
+  "text": "My grandfather's funeral is on Friday"
+ },
+ {
+  "id": "grief2",
+  "text": "I miscarried last week"
+ },
+ {
+  "id": "low1",
+  "text": "Everything feels grey lately"
+ },
+ {
+  "id": "low2",
+  "text": "I've been feeling down and can't explain it"
+ },
+ {
+  "id": "anger1",
+  "text": "I do all the chores and my roommates never notice"
+ },
+ {
+  "id": "anger2",
+  "text": "My ex is spreading lies about me"
+ },
+ {
+  "id": "conflict1",
+  "text": "My sister and I disagree about everything lately"
+ },
+ {
+  "id": "conflict2",
+  "text": "Things are tense with my husband"
+ },
+ {
+  "id": "guilt1",
+  "text": "I cheated on a test and I can't stop thinking about it"
+ },
+ {
+  "id": "guilt2",
+  "text": "I snapped at my mom on the phone today"
+ },
+ {
+  "id": "worth1",
+  "text": "I got rejected from every college I applied to"
+ },
+ {
+  "id": "worth2",
+  "text": "Everyone my age is more successful than me"
+ },
+ {
+  "id": "tired1",
+  "text": "The baby hasn't slept in weeks and neither have I"
+ },
+ {
+  "id": "tired2",
+  "text": "I'm so burned out from residency"
+ },
+ {
+  "id": "lost1",
+  "text": "I don't know if I should quit my job"
+ },
+ {
+  "id": "lost2",
+  "text": "What am I even here for"
+ },
+ {
+  "id": "alone1",
+  "text": "My friends went on a trip without me"
+ },
+ {
+  "id": "alone2",
+  "text": "I eat dinner by myself every night"
+ },
+ {
+  "id": "restless1",
+  "text": "I keep putting off my taxes"
+ },
+ {
+  "id": "restless2",
+  "text": "I can't stop online shopping"
+ },
+ {
+  "id": "good1",
+  "text": "I'm so thankful for my wife"
+ },
+ {
+  "id": "good2",
+  "text": "I finally ran a marathon"
+ }
+]

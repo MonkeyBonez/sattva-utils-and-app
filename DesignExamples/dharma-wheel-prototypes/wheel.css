@@ -1,0 +1,86 @@
+/* Fonts live in the app submodule. If they can't be reached, Georgia / system take over. */
+@font-face{font-family:"EB Garamond App";src:url("../../Bhagavad-Gita-Verses-iOS-App/Shared/Resources/Fonts/EB_Garamond/EBGaramond-VariableFont_wght.ttf") format("truetype");font-weight:400 800}
+@font-face{font-family:"Source Sans App";src:url("../../Bhagavad-Gita-Verses-iOS-App/Shared/Resources/Fonts/EB_Garamond/SourceSans3-VariableFont_wght.ttf") format("truetype");font-weight:200 900}
+
+:root{
+  --parchment:rgb(238,231,210); --lavender:rgb(229,222,252); --vivid:rgb(100,88,246);
+  --greenPeacock:rgb(16,34,30); --bluePeacock:rgb(16,34,34); --lightPeacock:rgb(29,62,47);
+  --verse:"EB Garamond App",Georgia,serif;
+  --support:"Source Sans App",-apple-system,system-ui,sans-serif;
+}
+[data-theme=light]{--ink:var(--lightPeacock);--wheel:var(--greenPeacock);--screen:var(--parchment);--page:rgb(248,244,232);--line:rgba(16,34,30,.22);color-scheme:light}
+[data-theme=dark]{--ink:var(--parchment);--wheel:var(--parchment);--screen:linear-gradient(var(--greenPeacock),var(--bluePeacock));--page:rgb(8,18,16);--line:rgba(238,231,210,.24);color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--page);color:var(--ink);font-family:var(--support);-webkit-text-size-adjust:100%}
+
+/* ---------- reading screen ---------- */
+.screen{position:relative;overflow:hidden;background:var(--screen);color:var(--ink);cursor:pointer;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.screen:focus-visible{outline:2px solid var(--vivid);outline-offset:3px}
+[data-theme=light] .screen.saved{background:var(--lavender)}
+[data-theme=dark] .screen.saved{--ink:var(--lavender)}
+.screen>svg.wheel{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.verse{position:absolute;left:25px;right:25px;text-align:center;font-family:var(--verse)}
+.verse p{margin:0;line-height:1.24}
+.verse .by{margin-top:16px;line-height:1.2}
+.verse .by b{display:block;font-size:20px;font-weight:700}
+.verse .by span{display:block;font:400 18px/1.2 var(--support);font-variant-numeric:lining-nums}
+.bar{position:absolute;display:flex;justify-content:space-between}
+.bar.top{left:12px;right:12px}
+.bar.bottom{left:20px;right:20px;bottom:11px}
+.bar button,.bar i{all:unset;box-sizing:border-box;display:block;width:86px;height:86px;padding:30px;cursor:pointer}
+.bar i{cursor:inherit}
+.bar button:focus-visible{outline:2px solid var(--vivid);border-radius:12px}
+.bar svg{display:block;width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.saved .bar .mark path{fill:currentColor}
+
+/* ---------- controls ---------- */
+.controls{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;font-size:16px}
+.controls label{display:flex;align-items:center;gap:10px}
+.controls select,.controls button{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-height:40px}
+.controls select option{color:#10221e;background:#eee7d2}
+.controls input{accent-color:var(--ink);width:130px}
+.controls :focus-visible{outline:2px solid var(--vivid);outline-offset:2px}
+.controls output{font-variant-numeric:tabular-nums}
+
+/* ---------- comparison page ---------- */
+.index{padding:40px clamp(18px,3vw,56px) 64px}
+.index header{max-width:760px}
+.index h1{font:500 40px/1.1 var(--verse);margin:0 0 12px}
+.index header p{font-size:17px;line-height:1.5;margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px clamp(18px,2.2vw,40px);margin-top:36px}
+.slot{position:relative;margin:0 auto}
+.slot .screen{position:absolute;left:0;top:0;transform-origin:0 0;border-radius:54px;box-shadow:0 0 0 1px var(--line)}
+.card h2{font:500 25px/1.2 var(--verse);margin:20px 0 8px}
+.card p{font-size:16px;line-height:1.45;margin:0 0 8px;max-width:44ch}
+.card a{color:inherit;text-underline-offset:3px;display:inline-block;padding:8px 0}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid.two{grid-template-columns:repeat(2,minmax(0,402px));gap:44px 72px}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid,.grid.two,.grid.three{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- one variation, full screen ---------- */
+.solo{height:100vh;height:100dvh;overflow:hidden;display:grid;place-items:center}
+.solo .screen{width:100%;height:100%}
+.solo.framed .screen{width:402px;height:min(874px,calc(100vh - 32px));border-radius:54px;box-shadow:0 0 0 1px var(--line)}
+.solo dialog{border:1px solid var(--line);border-radius:18px;background:var(--page);color:var(--ink);padding:22px;width:min(340px,calc(100vw - 32px))}
+.solo dialog::backdrop{background:rgba(8,18,16,.45)}
+.solo dialog .controls{flex-direction:column;align-items:stretch}
+.solo dialog label{justify-content:space-between}
+
+/* ---------- explanation sheet in the timing prototypes ---------- */
+.explain{position:absolute;inset:0;z-index:2;visibility:hidden;cursor:default;transition:visibility 0s .4s}
+.explain .scrim{position:absolute;inset:0;background:rgba(8,18,16,.28);opacity:0;transition:opacity .35s}
+.explain section{position:absolute;left:0;right:0;bottom:0;height:56%;overflow:auto;padding:34px 24px 24px;background:var(--screen);border-radius:34px 34px 0 0;transform:translateY(102%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.explaining .explain{visibility:visible;transition-delay:0s}
+.explaining .explain .scrim{opacity:1}
+.explaining .explain section{transform:none}
+.explain button{all:unset;position:absolute;top:0;left:50%;width:120px;height:28px;margin-left:-60px;cursor:pointer}
+.explain button::after{content:"";position:absolute;top:10px;left:42px;width:36px;height:5px;border-radius:3px;background:currentColor;opacity:.35}
+.explain button:focus-visible{outline:2px solid var(--vivid)}
+.explain small{font-size:16px;opacity:.7}
+.explain h3{font:600 28px/1.2 var(--verse);margin:14px 0}
+.explain p{font:400 20px/1.42 var(--verse);margin:0;max-width:none}
+.card .explain p{font:400 20px/1.42 var(--verse);margin:0;max-width:none}
+.explaining>svg.wheel{z-index:3}
+@media(prefers-reduced-motion:reduce){.explain,.explain *{transition:none!important}}
