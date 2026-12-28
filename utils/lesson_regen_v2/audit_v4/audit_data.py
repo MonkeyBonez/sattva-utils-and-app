@@ -191,28 +191,30 @@ Peaceful > Serene > Calm | 6:18-22 2:64-66 | good |
 Peaceful > Serene > Content | 12:14 6:18-22 | good |
 Peaceful > Hopeful > Optimistic | 2:40 9:30-31 18:26-28 | note | Same as Optimistic above.
 Peaceful > Hopeful > Inspired | 10:41 18:26-28 | good |
-Color > Anger | 5:23 14:19-20 | good |
+Color > Loving | 12:13 6:29-32 | good |
+Color > Happy | 10:8-9 6:29-32 | good |
+Color > Playful | 10:8-9 10:41 | good |
+Color > Shy | 18:59-60 16:1 5:18 | good |
+Color > Hopeful | 2:40 18:26-28 | good |
+Color > Excited | 18:26-28 10:8-9 | good |
 Color > Anxious | 3:30 2:47 | good |
-Color > Fear | 2:2-3 4:10 | good |
-Color > Jealousy | 10:41 3:35 4:22 | good |
-Color > Envy | 10:41 3:35 4:22 | good |
-Color > Sad | 14:10-13 14:22-25 | good |
-Color > Tired | 6:16-17 5:25 | good |
-Color > Boredom | 4:16-18 12:14 | good |
-Color > Shame | 5:18 9:30-31 +16:5 | good |
-Color > Disgust | 7:27-28 2:64-66 | sort | Sorted as anger. It is aversion, which 7:27-28 is about.
 Color > Calm | 6:18-22 2:64-66 | good |
-Color > Relaxed | 6:18-22 12:14 | good |
 Color > Content | 12:14 6:18-22 | good |
-Color > Gratitude | 3:10-13 9:27-28 | good |
-Color > Hope | 2:40 9:30-31 | note | No note for hope.
-Color > Joy | 10:8-9 6:29-32 | good |
-Color > Amusement | 10:8-9 10:41 | good |
-Color > Love | 12:13 10:10-11 | note | No note for someone already feeling love.
-Color > Awe | 10:41 +18:76-77 | good |
-Color > Pride | 3:27-28 16:14-15 | good |
-Color > Nostalgia | 14:22-25 8:6-8 +2:13 | good |
-Color > Excitement | 18:26-28 10:8-9 | good |
+Color > Tired | 6:16-17 17:5-6 +18:66 | good |
+Color > Lonely | 10:8-9 5:25 +6:30 | good |
+Color > Angry | 5:23 14:19-20 | good |
+Color > Frustrated | 12:15 5:23 13:8-12 | good |
+Color > Jealous | 4:22 3:35 10:41 | good |
+Color > Sad | 2:14-15 14:10-13 10:10-11 | good |
+Color > Proud | 3:27-28 16:14-15 | good |
+Color > Ashamed | 5:18 +16:5 | good |
+Color > Guilty | +11:41-44 4:36-38 9:30-31 | good |
+Color > Disgusted | 7:27-28 5:18 | good |
+Color > Bored | 4:16-18 12:14 | good |
+Color > Afraid | 2:2-3 4:10 | good |
+Color > Empty | 14:10-13 10:10-11 6:16-17 | good |
+Color > Disappointed | 2:47 4:33 2:48 | good |
+Color > Strong | 7:11 5:25 | good |
 """
 
 # What people type -> (need, best lessons, grade, comment)
