@@ -21,10 +21,14 @@ class Art:
     def at(s, x, y, f=1): s.ox, s.oy, s.f = x, y, f; return s
     def T(s, p): return [(s.ox+s.f*q[0], s.oy+q[1]) for q in p]
     def mask(s, polys=(), dots=()):
-        im = Image.new('L', (s.w*Q, s.h*Q)); d = ImageDraw.Draw(im)
-        for p in polys: d.polygon([(x*Q, y*Q) for x, y in p], fill=255)
-        for x, y, r in dots: d.ellipse(((x-r)*Q, (y-r)*Q, (x+r)*Q, (y+r)*Q), fill=255)
-        return np.array(im.resize((s.w, s.h), Image.BOX)) > 122
+        X = [x for p in polys for x, _ in p]+[x+k*r for x, _, r in dots for k in (-1, 1)]; Y = [y for p in polys for _, y in p]+[y+k*r for _, y, r in dots for k in (-1, 1)]
+        out = np.zeros((s.h, s.w), bool); x0, y0 = max(0, int(min(X))-2), max(0, int(min(Y))-2); x1, y1 = min(s.w, int(max(X))+3), min(s.h, int(max(Y))+3)
+        if x1 <= x0 or y1 <= y0: return out
+        im = Image.new('L', ((x1-x0)*Q, (y1-y0)*Q)); d = ImageDraw.Draw(im)
+        for p in polys: d.polygon([((x-x0)*Q, (y-y0)*Q) for x, y in p], fill=255)
+        for x, y, r in dots: d.ellipse(((x-r-x0)*Q, (y-r-y0)*Q, (x+r-x0)*Q, (y+r-y0)*Q), fill=255)
+        out[y0:y1, x0:x1] = np.array(im.resize((x1-x0, y1-y0), Image.BOX)) > 122
+        return out
     def put(s, m, col, ol=None):
         if ol:
             g = np.zeros_like(m); g[1:] |= m[:-1]; g[:-1] |= m[1:]; g[:, 1:] |= m[:, :-1]; g[:, :-1] |= m[:, 1:]
@@ -103,9 +107,10 @@ def head_c(a, who, mood):                          # C: calm and simple, closed 
         y = -7
         a.px([(x,y),(x+1,y)] + ([(x+2,y),(x-1,y-1)] if x == 1 else []), 'ink')
     a.px([(3,-3),(4,-3)], sd)
+    if mood == 'talk': a.px([(3,-3),(4,-3),(3,-2),(4,-2)], 'ink')
     if mood == 'low': a.px([(1,-9),(2,-10),(5,-10),(6,-9)], h)
     if who == 'K':
-        a.px([(4,-11),(4,-10)], 'goldL'); a.put(a.mask(dots=[(a.ox-a.f*1, a.oy-19, 3.6)]), h, 'ink'); feather(a, -4, -19, 1.05, -.6)
+        a.px([(4,-11),(4,-10)], 'goldL'); a.put(a.mask(dots=[(a.ox-a.f*1, a.oy-19, 3.6)]), h, 'ink'); mood != 'nofeather' and feather(a, -4, -19, 1.05, -.6)
         for i, x in enumerate(range(-6, 7, 2)): a.px([(x, -13-(1 if -4 < x < 5 else 0))], 'white')
     else:
         a.put(a.mask(dots=[(a.ox-a.f*3, a.oy-19, 3.4)]), h, 'ink'); a.px([(-4,-17),(-3,-17),(-2,-17)], 'gold')
@@ -113,16 +118,16 @@ def head_c(a, who, mood):                          # C: calm and simple, closed 
 HEAD = dict(A=head_a, B=head_b, C=head_c)
 
 # ---------- horses: facing right, ground at y=0, withers about 50 up ----------
-def horse_back(a, st):
+def horse_back(a, st, sway=0):
     j = {'A': 0, 'B': 1, 'C': 2}[st]
-    a.blob([[(8,-52),(2,-50),(-4,-38),(-4,-22),(0,-12),(3,-20),(5,-34),(11,-46)], [(8,-42),(1,-42),(-5,-32),(-3,-18),(3,-14),(4,-24),(10,-34)], [(9,-52),(0,-56),(-8,-46),(-6,-30),(-12,-16),(0,-22),(2,-36),(10,-46)]][j], 'lav' if st != 'B' else 'lavL')
-    if st == 'C': a.line([(7,-51),(0,-52),(-4,-42),(-4,-30),(-8,-19)], 'lavL'); a.line([(8,-48),(2,-46),(-1,-36),(-3,-26)], 'lavD')
+    a.blob([[(8,-52),(2,-50),(-4,-38),(-4,-22),(0,-12),(3,-20),(5,-34),(11,-46)], [(8,-42),(1,-42),(-5,-32),(-3,-18),(3,-14),(4,-24),(10,-34)], [(9,-52),(0,-56),(-8,-46),(-6+sway*.5,-30),(-12+sway,-16),(0+sway,-22),(2+sway*.4,-36),(10,-46)]][j], 'lav' if st != 'B' else 'lavL')
+    if st == 'C': a.line([(7,-51),(0,-52),(-4,-42),(-4+sway*.5,-30),(-8+sway,-19)], 'lavL'); a.line([(8,-48),(2,-46),(-1+sway*.3,-36),(-3+sway*.7,-26)], 'lavD')
 def hoof(a, x, y, w, f=0): a.blob([(x-w/2+f,y-4),(x+w/2-.5+f,y-4),(x+w/2+1+f,y),(x-w/2+f,y)], 'teal', sm=False)
 def leg(a, pts, col, sock):
     a.limb(pts, col); m = a.m; ys = np.arange(a.h)[:, None]; k = a.oy+pts[-1][1]
     if sock: a.a[m & (ys > k-15)] = (*C[sock], 255); a.a[m & ((ys == int(k-15)) | (ys == int(k-12)))] = (*C['goldL'], 255)
     hoof(a, pts[-1][0]+.5, pts[-1][1]+4, pts[-1][2]+1)
-def horse(a, st, near=True, cloth=True):
+def horse(a, st, near=True, cloth=True, sway=0, nod=0):
     col, sh = ('white', 'hs') if near else ('hs', 'lav')
     if st == 'B':                                  # small sturdy pony
         horse_back(a, st)
@@ -140,7 +145,7 @@ def horse(a, st, near=True, cloth=True):
         if cloth: a.blob([(20,-44),(42,-44),(43,-26),(38,-24),(24,-24),(19,-26)], 'green'); a.line([(19,-27),(25,-25),(38,-25),(43,-27)], 'gold', 2); a.px([(24,-31),(29,-31),(34,-31),(39,-31),(26,-36),(37,-36)], 'goldL')
         return a
     slim = st == 'C'; k = .85 if slim else 1
-    horse_back(a, st)
+    horse_back(a, st, sway)
     leg(a, [(20,-30,12*k),(22,-22,8*k),(18,-15,5*k),(20,-4,4*k)], 'hs', 'lavD' if not slim else None)
     fore = [(52,-28,9*k),(63,-24,6*k),(66,-19,5*k),(61,-11,4*k)]
     leg(a, fore, 'hs', 'lavD' if not slim else None)
@@ -150,7 +155,7 @@ def horse(a, st, near=True, cloth=True):
     a.blob([(15,-44),(30,-46),(46,-46),(54,-42),(48,-32),(30,-32),(18,-34)], col, None)
     neck = [(42,-49),(47,-60),(54,-70),(63,-76),(70,-70),(66,-58),(62,-44),(54,-36)] if not slim else [(42,-49),(44,-62),(50,-75),(61,-82),(69,-76),(65,-64),(62,-46),(54,-36)]
     a.blob(neck, col); a.blob([(40,-46),(46,-50),(56,-46),(58,-38),(48,-34)], col, None); a.shade([(66,-70),(62,-58),(61,-47),(67,-47),(72,-60)], sh)
-    d = 0 if not slim else -6
+    d = (0 if not slim else -6)+nod
     a.blob([(59,-77+d),(66,-77+d),(72,-71+d),(79,-62+d),(81,-56+d),(78,-52+d),(73,-54+d),(67,-60+d),(61,-65+d)], col, sm=not True)
     a.shade([(62,-62+d),(70,-61+d),(76,-55+d),(72,-50+d),(60,-58+d)], sh); a.shade([(77,-60+d),(83,-60+d),(82,-50+d),(75,-52+d)], 'hs')
     if slim: a.blob([(59,-77+d),(57,-83+d),(61,-87+d),(62,-83+d),(64,-78+d)], col); 
@@ -173,8 +178,8 @@ def horse(a, st, near=True, cloth=True):
     return a
 
 # ---------- Krishna riding: hips at (0,0), horse points +x, he turns back to -x ----------
-def krishna(a, st):
-    X, Y = a.ox, a.oy; big = st == 'B'; n = {'A': -25, 'B': -19, 'C': -26}[st]
+def krishna(a, st, reach=1.0, mood='calm', br=0):
+    X, Y = a.ox, a.oy; big = st == 'B'; n = {'A': -25, 'B': -19, 'C': -26}[st]-br
     # shawl blowing behind him, then the leg astride: thigh forward and down, shin straight, toes to the front
     if st != 'B': a.blob([(5,n+6),(12,n+12),(13,-6),(17,2),(10,4),(6,-6),(3,n+14)], 'yel' if st == 'A' else 'lav'); a.shade([(9,n+8),(16,-8),(18,4),(12,4)], 'yelD' if st == 'A' else 'lavD')
     if big: a.limb([(1,-2,11),(9,5,9),(9,12,7)], 'yel'); a.shade([(-3,4),(6,8),(5,15),(-6,10)], 'yelD'); a.limb([(9,15,4.5),(9,18,4.5)], 'kr'); a.blob([(7,18),(12,18),(17,20),(16,22),(7,22)], 'lavD')
@@ -193,18 +198,22 @@ def krishna(a, st):
     if st == 'B': a.line([(-4,n+4),(0,n+9),(4,n+4)], 'white'); a.px([(-1,n+9),(0,n+9),(0,n+10),(-1,n+10)], 'lav')
     if st == 'C': a.line([(-3,n+3),(0,n+7),(3,n+3)], 'gold'); a.line([(6,n+3),(1,n+12),(-6,-6)], 'lav', 2)
     # open hand held out to Arjuna
-    hx, hy = -sw-13, n+8
-    a.limb([(-sw+1.5,n+5,5.5),(-sw-3,n+12,4.8),(hx+3,hy+1,3.6)], 'kr'); a.shade([(-sw+2,n+12),(-sw-4,n+15),(hx,hy+4),(hx+8,hy+3),(-sw+1,n+9)], 'krD')
-    a.px([(-sw-1,n+9),(-sw,n+9),(-sw+1,n+8),(-sw+2,n+8)], 'gold'); a.blob([(hx+3,hy-1),(hx-1,hy-2),(hx-6,hy-3),(hx-6,hy-1.5),(hx-1,hy+1.5),(hx+3,hy+2.5)], 'krL', sm=False); a.px([(hx-1,hy-4),(hx-1,hy-3)], 'krL'); a.px([(hx+3,hy-1),(hx+3,hy),(hx+3,hy+1)], 'gold')
-    a.at(X-1, Y+n+1, -1); HEAD[st](a, 'K', 'calm'); a.at(X, Y)
+    hx, hy = -sw-13+(sw+6)*(1-reach), n+8+(-6-n-8)*(1-reach); hx, hy = round(hx), round(hy)
+    a.limb([(-sw+1.5,n+5,5.5),(-sw-3-1.5*(1-reach),n+12+2*(1-reach),4.8),(hx+3,hy+1,3.6)], 'kr'); reach > .6 and a.shade([(-sw+2,n+12),(-sw-4,n+15),(hx,hy+4),(hx+8,hy+3),(-sw+1,n+9)], 'krD')
+    a.px([(-sw-1,n+9),(-sw,n+9),(-sw+1,n+8),(-sw+2,n+8)], 'gold');
+    if reach <= .6: a.put(a.mask(dots=[(X+hx+2, Y+hy+1, 2.6)]), 'kr', 'ink')
+    else: a.blob([(hx+3,hy-1),(hx-1,hy-2),(hx-6,hy-3),(hx-6,hy-1.5),(hx-1,hy+1.5),(hx+3,hy+2.5)], 'krL', sm=False); a.px([(hx-1,hy-4),(hx-1,hy-3)], 'krL'); a.px([(hx+3,hy-1),(hx+3,hy),(hx+3,hy+1)], 'gold')
+    a.at(X-1, Y+n+1, -1); HEAD[st](a, 'K', mood); a.at(X, Y)
 
 # ---------- Arjuna: seat at (0,0), facing +x ----------
 def bow(a, x, y, ang, L=25):
     f = lambda u, v: (x+u*math.cos(ang)-v*math.sin(ang), y+u*math.sin(ang)+v*math.cos(ang))
     a.line([f(-3,-L), f(-3,L)], 'cream', sm=False); a.limb([(*f(-4,-L),1.8),(*f(0,-L*.86),2),(*f(5,-L*.4),2.8),(*f(2.5,0),3),(*f(5,L*.4),2.8),(*f(0,L*.86),2),(*f(-4,L),1.8)], 'gold'); a.limb([(*f(3.4,-4),3),(*f(2.5,0),3),(*f(3.4,4),3)], 'lavD', None)
-def arjuna(a, st, mood, v=None):
+def arjuna(a, st, mood, v=None, up=None, hold=None, br=0):
     X, Y = a.ox, a.oy; low = mood == 'low'; big = st == 'B'
-    n = {'A': -29, 'B': -24, 'C': -29}[st] + (5 if low else 0); nx = 5 if low else 0; sw = {'A': 8, 'B': 6.5, 'C': 7}[st]
+    if up is None: up = 0 if low else 1
+    if hold is None: hold = up
+    n = {'A': -29, 'B': -24, 'C': -29}[st] + round(5*(1-up)) - br; nx = round(5*(1-up)); sw = {'A': 8, 'B': 6.5, 'C': 7}[st]
     top, topD = {'A': ('hs','lavD'), 'B': ('ar','arD'), 'C': ('ar','arD')}[st]; cl, cd = ('white','hs') if st != 'C' else ('lav','lavD')
     if v: top, topD = LOOK[v].get('top', (top, topD)); cl, cd = LOOK[v]['cloth']
     # legs folded: far shin behind, near thigh and knee, foot tucked under
@@ -220,18 +229,19 @@ def arjuna(a, st, mood, v=None):
     if v: LOOK[v]['chest'](a, nx, n)
     elif st == 'C': a.line([(nx-6,n+4),(1,n+13),(6,-8)], 'cream', 2)
     skin = 'ar'; sl = 'hs' if st == 'A' else LOOK[v].get('sleeve', 'ar') if v else 'ar'
-    if low:                                        # the bow slides out of his loose hand
-        bow(a, 25, -8, .95, 23); a.limb([(nx-3,n+6,6),(nx,-9,5),(17,-10,4)], sl); a.blob([(16,-12),(21,-11),(22,-8),(20,-8),(17,-8)], skin)
-    else:
-        bow(a, 22, n+12, 0, 25); a.limb([(nx-3,n+6,6),(6,n+16,5),(20,n+12,4)], sl); a.put(a.mask(dots=[(X+23, Y+n+12, 3)]), skin, 'ink'); a.px([(22,n+11),(24,n+11),(22,n+13),(24,n+13)], 'arD')
+    L = lambda p, q: p+(q-p)*hold                  # hold 0: the bow has slid out of his loose hand, 1: held up
+    bow(a, round(L(25, 22)), round(L(-8, n+12)), L(.95, 0), L(23, 25)); hx, hy = round(L(17, 20)), round(L(-10, n+12))
+    a.limb([(nx-3,n+6,6),(L(nx,6),L(-9,n+16),5),(hx,hy,4)], sl)
+    if hold < .5: a.blob([(hx-1,hy-2),(hx+4,hy-1),(hx+5,hy+2),(hx+3,hy+2),(hx,hy+2)], skin)
+    else: a.put(a.mask(dots=[(X+hx+3, Y+hy, 3)]), skin, 'ink'); a.px([(hx+2,hy-1),(hx+4,hy-1),(hx+2,hy+1),(hx+4,hy+1)], 'arD')
     a.px([(nx-5,n+9),(nx-4,n+9),(nx-3,n+9),(nx-2,n+9)], 'gold')
     
     if v and 'pad' in LOOK[v]: a.blob([(nx-9,n+9),(nx-8,n+4),(nx-3,n+2),(nx+1,n+5),(nx,n+10),(nx-5,n+11)], LOOK[v]['pad']); a.line([(nx-8,n+9),(nx-1,n+9)], 'goldL', sm=False)
-    a.at(X+nx+1, Y+n+1+(1 if low else 0), 1); head_v(a, v, mood) if v else HEAD[st](a, 'A', mood); a.at(X, Y)
+    a.at(X+nx+1, Y+n+1+(1 if up < .5 else 0), 1); head_v(a, v, mood) if v else HEAD[st](a, 'A', mood); a.at(X, Y)
 
 # ---------- six Arjunas to go with Krishna C ----------
 def head_v(a, v, mood):
-    h, low = 'hairA', mood == 'low'; s, sd = 'ar', 'arD'
+    talk = mood.endswith('+talk'); mood = mood.split('+')[0]; h, low = 'hairA', mood == 'low'; s, sd = 'ar', 'arD'
     if v in (2, 5, 7, 8): a.blob([(-3,3),(-10,5),(-11,-5),(-7,-15),(1,-17),(2,-8),(0,1)], h); a.line([(-8,-8),(-8,2)], 'hairL')
     if v == 3: a.blob([(-6,-12),(-9,-4),(-8,3),(-2,4),(-1,-4),(0,-12)], 'goldD'); a.line([(-7,-4),(-2,-3)], 'gold', sm=False); a.line([(-8,0),(-2,1)], 'gold', sm=False)
     if v == 4: a.blob([(-5,-9),(-7,-3),(-4,0),(-1,-5)], h)
@@ -240,11 +250,13 @@ def head_v(a, v, mood):
     if v == 6: a.shade([(-6,-7),(-3,-6),(0,-4.5),(7,-4.5),(8,3),(-6,3)], h); a.px([(3,-3),(4,-3)], sd)
     if v != 3: a.blob([(-6,-5),(-7,-12),(-2,-17),(5,-16),(6.6,-12),(3,-13),(-2,-11.5),(-4,-8)], h, None)
     if low: a.px([(0,-8),(1,-7),(2,-7),(3,-7),(5,-7),(6,-7)], 'ink'); a.px([(1,-9),(2,-10),(5,-10),(6,-9)], h)
+    elif mood == 'blink': a.px([(0,-8),(1,-7),(2,-7),(3,-7),(5,-7),(6,-7)], 'ink'); a.px([(1,-11),(2,-11),(3,-11),(5,-11)], h)
     else: a.px([(1,-8),(1,-7),(5,-8),(5,-7)], 'white'); a.px([(2,-8),(2,-7),(6,-8),(6,-7),(0,-9),(1,-9),(2,-9),(5,-9),(6,-9)], 'ink'); a.px([(1,-11),(2,-11),(3,-11),(5,-11)], h)
     if v in (4,): a.px([(1,-4),(2,-5),(3,-5),(4,-5),(5,-5),(6,-4),(0,-5)], h)
     elif v == 6: a.px([(1,-5),(2,-5),(3,-5),(4,-5),(5,-5)], h)
     elif low: a.px([(3,-3),(4,-3)], sd)
     else: a.px([(3,-3),(4,-3),(5,-4)], sd)
+    if talk: a.px([(3,-3),(4,-3),(3,-2),(4,-2)], 'ink')
     a.px([(-4,-5),(-4,-4)], 'goldL')
     bun = lambda: a.put(a.mask(dots=[(a.ox-a.f*3, a.oy-19, 3.4)]), h, 'ink')
     if v == 1: bun(); a.px([(-4,-17),(-3,-17),(-2,-17)], 'gold'); a.line([(-6,-12),(0,-14),(6,-13)], 'green', 2); a.line([(-6,-11),(-10,-8),(-12,-3)], 'green', 2)
@@ -288,11 +300,11 @@ def carriage_front(a):
     m = (a.a[..., :3] == C['lav']).all(2) & a.m; g = np.zeros_like(m); g[(a.oy-120) % 4::4, (a.ox % 5)::5] = 1; a.a[m & g] = (*C['goldL'], 255)
     a.limb([(-4,-100,2.5),(7,-105,3.2),(20,-104,3.4),(36,-108.5,3.4),(50,-110,3.4),(64,-108.5,3.4),(80,-104,3.4),(93,-105,3.2),(104,-100,2.5)], 'gold'); a.line([(14,-105),(36,-109.5),(50,-111),(64,-109.5),(84,-105)], 'goldL')
     a.put(a.mask(dots=[(a.ox+50, a.oy-124, 2.6)]), 'gold', 'ink'); spoked(a, 28, -20, 19); spoked(a, 78, -17, 16)
-def stage(v, mood, w=480, h=320, x=131, y=259):
+def stage(v, mood, w=480, h=320, x=131, y=259, up=None, hold=None, reach=1, kmood='calm', br=(0, 0), sway=(0, 0), nod=(0, 0)):
     """Carriage, Arjuna v, two horses and Krishna C as one transparent picture."""
-    a = Art(w, h); a.at(x+129, y-4); horse(a, 'C', near=False, cloth=False); a.at(x, y); carriage_back(a)
-    a.at(x+46, y-50); arjuna(a, 'C', mood, v); a.at(x, y); carriage_front(a)
-    hx = x+121; a.at(hx, y); horse(a, 'C'); a.at(hx+30, y-51); krishna(a, 'C'); a.at(hx, y).line([(49,-62),(62,-56),(73,-60)], 'goldL')
+    a = Art(w, h); a.at(x+129, y-4); horse(a, 'C', near=False, cloth=False, sway=sway[1], nod=nod[1]); a.at(x, y); carriage_back(a)
+    a.at(x+46, y-50); arjuna(a, 'C', mood, v, up, hold, br[0]); a.at(x, y); carriage_front(a)
+    hx = x+121; a.at(hx, y); horse(a, 'C', sway=sway[0], nod=nod[0]); a.at(hx+30, y-51); krishna(a, 'C', reach, kmood, br[1]); a.at(hx, y).line([(49,-62-br[1]),(62,-56),(73,-60+nod[0])], 'goldL')
     return Image.fromarray(a.a)
 def arjunas():
     Z = 5; W, H = 158*Z+20, 96*Z; out = Image.new('RGB', (2*W+30, 3*H+122*Z+45), C['cream']); d = ImageDraw.Draw(out)

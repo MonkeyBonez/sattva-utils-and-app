@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw
 
 W, H, S = 480, 320, 8
 FPS, STEP = 30, 2            # drawn at 15 pictures a second, each shown twice
-LEN = 21.0
+LEN = 24.0
 BAYER = np.array([[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]]) / 16 + 1/32
 BIG = np.tile(BAYER, (H//4, W//4))
 def rgb(h): return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
@@ -78,15 +78,16 @@ NIGHT = ['012f33','013e41','1d5459','466b7c','7678a8','a386d3','c9aee6']
 DAWN  = ['9d86cc','ac8ada','bb9fe0','ccb7e6','ddcfea','ebe1e8','f6efe2']
 HORIZON = 206
 yy, xx = np.mgrid[0:H, 0:W]
+SUN = dict(x=284, y0=208, y1=168, r=30, grow=0)       # rises right behind Krishna's head
 def sky(sun):
     cols = np.array([mix(rgb(a), rgb(b), sun) for a, b in zip(NIGHT, DAWN)])
     v = np.clip((yy-30)/(HORIZON-30), 0, 1)**1.15*(len(cols)-1)
-    sy = 208 - 34*sun
-    dist = np.hypot(xx-240, yy-sy)
+    sy = SUN['y0'] + (SUN['y1']-SUN['y0'])*sun; r = SUN['r'] + 95*SUN['grow']
+    dist = np.hypot(xx-SUN['x'], yy-sy)
     v = np.clip(v + np.clip(1-dist/150, 0, 1)*1.3*sun, 0, len(cols)-1)
     i = np.clip(np.floor(v + (BIG-.5)*.9 + .5).astype(int), 0, len(cols)-1)
     out = cols[i].astype(np.uint8)
-    out[dist < 33] = rgb('f6efe2'); out[dist < 30] = rgb('fffaf0')
+    out[dist < r+3] = rgb('f6efe2'); out[dist < r] = mix(rgb('fffaf0'), rgb('f6efe2'), min(1, SUN['grow']*2))
     return out
 rnd = random.Random(7)
 STARS = [(rnd.randrange(W), rnd.randrange(8, 120), rnd.random()) for _ in range(46)]
@@ -358,7 +359,7 @@ def bubble(im, who, lines, t0, t1, t):
     cx = (206 if who == 'A' else 250) - (20 if STAGE == 'driver' and who == 'A' else 0)
     if STAGE == 'painting': cx = 285 if who == 'A' else 200
     if STAGE == 'final': cx = 192 if who == 'A' else 262
-    x = max(139, min(341-w, cx-w//2)); y = 145-h + (2 if t < t0 else 0) + {'driver': -5, 'ground': 18, 'painting': -11, 'final': -15 if who == 'A' else -3}.get(STAGE, 0)
+    x = max(139, min(341-w, cx-w//2)); y = 145-h + (2 if t < t0 else 0) + {'driver': -5, 'ground': 18, 'painting': -11, 'final': -11 if who == 'A' else 0}.get(STAGE, 0)
     paper, edge = (rgb('fdf7ea'), INK) if who == 'A' else (rgb('eadff8'), INK)
     d.rounded_rectangle((x+1, y+2, x+w+1, y+h+2), 4, fill=mix(INK, rgb('7f63b5'), .3)); d.rounded_rectangle((x, y, x+w, y+h), 4, fill=paper, outline=edge)
     tx = (194 if who == 'A' else 256) + ({'A': -24, 'K': 12}[who] if STAGE == 'driver' else 0)
@@ -369,8 +370,8 @@ def bubble(im, who, lines, t0, t1, t):
     for i, s in enumerate(lines): text(d, x+(w-tw(s))//2+1, y+6+i*11, s, INK, n); n -= len(s)
 def speaking(who, t):
     return any(w == who and a <= t < a+sum(map(len, l))/CPS and int((t-a)*7.5) % 2 == 0 for w, l, a, b in TALK)
-STAGE = 'stand'
-ARJUNA = 7                   # which Arjuna from characters.py, for STAGE 'final'
+STAGE = 'final'
+ARJUNA = 5                   # which Arjuna from characters.py, for STAGE 'final'
 def flip(im, dx): return move(im.transpose(Image.FLIP_LEFT_RIGHT), dx, 0)
 def rider_horse(dx, dy, t, ph, col, sh, mane, sock, cloth):
     im, d = layer(); n = round(1.2*math.sin(t*2*math.pi/3+ph)); 
@@ -449,15 +450,23 @@ def reins(x0, y0, x1, y1):
 def shadow(x0, x1, y):
     sh, d = layer(); d.ellipse((x0, y-6, x1, y+6), (*INK, 90)); a = np.array(sh)
     a[..., 3] = np.where((a[..., 3] > 0) & (BIG < .5), 255, 0); return Image.fromarray(a)
+def final_cast(ch, t):
+    wave = lambda per, ph=0: math.sin(t*2*math.pi/per+ph); calm = 1-ease(t, 16.2, 16.9)
+    slip, lift = ease(t, .5, 1.15), ease(t, 13.9, 14.7); up = 1-ease(t, .6, 1.2) + .6*ease(t, 7.2, 7.9) + .4*ease(t, 13.7, 14.3)
+    mood = 'low' if .9 < t < 7.6 else ('blink' if min(abs(t-k) for k in (.45, 9.4, 12.2, 13.8, 16.6)) < .08 else 'up')
+    return ch.stage(ARJUNA, mood+('+talk' if speaking('A', t) else ''), up=up, hold=1-slip+lift, reach=ease(t, 6.9, 7.4)-ease(t, 13.8, 14.4),
+        kmood='nofeather' if t > 17 else ('talk' if speaking('K', t) else 'calm'), br=(int(wave(3) > .2 and calm > .5), int(wave(3, 2) > .2 and calm > .5)),
+        sway=(round(2.5*wave(3)), round(2.5*wave(3, 2))), nod=(int(wave(4) > .55 and calm > .5), int(wave(4, 1.8) > .55)))
 def scene(t):
     sun = ease(t, 7.2, 13); up = .45*ease(t, 7.0, 7.8)+.55*ease(t, 13.6, 14.4); bow = 1-ease(t, .2, .9) if t < 5 else ease(t, 13.8, 14.8)
+    SUN['grow'] = ease(t, 17.1, 18.8) if STAGE == 'final' else 0
     im = background(t, sun).convert('RGBA')
     st = STAGE; kr = ease(t, 7.0, 7.5)-ease(t, 13.7, 14.3); add = im.alpha_composite
     K = krishna(t, kr, speaking('K', t), 5.2 < t % 6 < 5.35, st != 'driver'); A_ = arjuna(t, up, speaking('A', t), 2.9 < t % 4.5 < 3.05, bow)
     far = horse(302, 243, t, rgb('cfc6de'), rgb('a493c6'), rgb('8874b4'), 1.7, False); near = horse(292, 247, t, rgb('fbf7f0'), rgb('cdbfe0'), rgb('b59ddc'), 0)
     if st == 'final':        # carriage pointing right, Krishna in front turning back
         import characters
-        add(shadow(134, 336, 258)); add(characters.stage(ARJUNA, 'low' if t < 7.6 else 'up'))
+        add(shadow(134, 336, 258)); add(final_cast(characters, t))
     elif st == 'painting':   # after the painting: Krishna rides in front and turns back, Arjuna sits in a covered carriage
         lift = ease(t, 7.6, 8.4)
         add(shadow(140, 344, 254)); add(rider_horse(-9, -5, t, 1.7, rgb('cfc6de'), rgb('a493c6'), rgb('8874b4'), rgb('7f63b5'), False)); add(carriage_back())
@@ -478,7 +487,7 @@ def scene(t):
         add(shadow(160, 224, 239)); add(shadow(238, 290, 240)); add(move(K, 0, 17)); add(move(A_, -2, 36))
     for b in TALK: bubble(im, *b, t)
     im = im.convert('RGB')
-    return ending(im, t) if t > 17 else im
+    return im if t <= 17 else (outro(im, t) if STAGE == 'final' else ending(im, t))
 
 # ---------- the ending: the sun fills the sky with the icon's cream, then the feather ----------
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -491,6 +500,40 @@ def feather(h):
     ink = cover[1].astype(int)+cover[2] > 105                              # a little under half keeps thin strokes
     return np.where(ink, np.where(cover[2] > cover[1], 2, 1), 0)
 FEATHER = feather(62)
+def logo_mask(i):
+    m = np.zeros((H, W), bool); h, w = FEATHER.shape; m[117:117+h, 240-w//2:240-w//2+w] = FEATHER == i; return m
+def sdf(m):                                        # how far inside (+) or outside (-) each pixel is
+    from scipy.ndimage import distance_transform_edt as edt
+    return edt(m)-edt(~m)
+def outro(im, t):
+    """Zoom into Krishna's peacock feather against the sun, then turn it into the app's logo."""
+    from characters import Art, spline, C
+    p = ease(t, 17.0, 19.0); z = 4.7**p; big, lean = 1.05*z, -.6-.12*p
+    F0 = (289.0, 157.0); tx, ty = F0[0]+(240-F0[0])*p, F0[1]+(147-F0[1])*p              # the feather's middle, before and during
+    sx = np.clip(np.floor(F0[0]+(np.arange(W)+.5-tx)/z).astype(int), 0, W-1); sy = np.clip(np.floor(F0[1]+(np.arange(H)+.5-ty)/z).astype(int), 0, H-1)
+    a = np.array(im)[sy][:, sx]; a[BIG < ease(t, 18.2, 19.1)] = CREAM                     # everything but the feather melts away
+    bx, by = tx+(285-F0[0])*z, ty+(164-F0[1])*z
+    def R(q): return [(bx-big*(u*math.cos(lean)-v*math.sin(lean)), by+big*(u*math.sin(lean)+v*math.cos(lean))) for u, v in q]
+    art = Art(W, H); body = art.mask([spline(R([(0,0),(-3.5,-4),(-4,-9),(0,-14),(4,-9),(3.5,-4)])), R([(-.28,2.6),(.28,2.6),(.45,-1),(-.45,-1)])])
+    half = art.mask([spline(R([(0,0),(1,-14),(8,-10),(6,0)]))]) & body; c = R([(0,-8.5)])[0]; disc = lambda r: art.mask(dots=[(c[0], c[1], r*big)])
+    k = min(1, max(0, (t-19.1)/2)); green, dark = mix(C['green'], TEAL, k), mix(C['greenD'], TEAL, k)
+    g = body.copy(); g[1:] |= body[:-1]; g[:-1] |= body[1:]; g[:, 1:] |= body[:, :-1]; g[:, :-1] |= body[:, 1:]
+    if k <= 0:
+        a[g] = mix(INK, C['greenD'], p); a[body] = green; a[half] = dark; a[disc(2.7)] = CREAM; a[disc(1.8)] = LAV; a[disc(.8)] = TEAL
+    elif k >= 1: a[logo_mask(1)] = TEAL; a[logo_mask(2)] = LAV
+    else:
+        along = np.clip(((xx-205)+(182-yy))/125, 0, 1)                                  # 0 at the quill, 1 at the tip
+        kk = np.clip(k*3.2-(1-along)*2.2, 0, 1); kk = kk*kk*(3-2*kk); near = lambda f: np.clip(f, -5, 5)
+        blend = lambda m, q: near(sdf(m))*(1-kk)+near(q)*kk > 0
+        teal, lav = blend(g, sdf(logo_mask(1))), blend(disc(1.8), sdf(logo_mask(2))); gap = near(sdf(disc(2.7)))*(1-kk)+near(sdf(logo_mask(2))+1)*kk > 0
+        from scipy.ndimage import label
+        parts, _ = label(teal, np.ones((3, 3))); size = np.bincount(parts.ravel()); teal &= (size[parts] > 25) | logo_mask(1)      # no stray dots
+        a[teal] = green; a[teal & half] = dark; a[gap] = CREAM; a[lav] = LAV; a[sdf(disc(.8)) > 14*k] = TEAL
+    k = ease(t, 21.0, 21.6)
+    if k > 0:
+        l = Image.new('L', (60, 9), 0); text(ImageDraw.Draw(l), 0, 0, 'Sattvic', 255); n = tw('Sattvic')
+        l = np.array(l.crop((0, 0, n, 9)).resize((n*2, 18), Image.NEAREST)); x, y = 240-n, 186; a[y:y+18, x:x+n*2][(l > 0) & (BIG[:18, :n*2] < k)] = TEAL
+    return Image.fromarray(a)
 def ending(im, t):
     a = np.array(im); rad = 30 + 290*ease(t, 17.0, 18.0)**1.5; d = np.hypot(xx-240, yy-174)
     a[d < rad+5] = rgb('fffaf0'); a[d < rad] = CREAM
@@ -515,7 +558,7 @@ def crop(im, kind):
     return big if kind == 'search' else big.crop((0, 457, 3840, 457+1646))
 
 def stills():
-    ts = (0.0, 3.2, 8.8, 12.6, 16.4, 20.0); sheet = Image.new('RGB', (2*970+10, 3*426+10), (24,20,32))
+    ts = (0.0, 3.2, 6.0, 8.8, 12.6, 16.0, 18.0, 18.8, 19.9, 22.0); sheet = Image.new('RGB', (2*970+10, 5*426+10), (24,20,32))
     for i, t in enumerate(ts): sheet.paste(crop(frame(t), 'header').resize((960, 412), Image.LANCZOS), (10+(i%2)*970, 10+(i//2)*426))
     sheet.save('storyboard.png')
 def seats():
@@ -546,15 +589,17 @@ def choices():
         for i, t in enumerate((6.0, 12.6)): sheet.paste(frame(t).crop((130, 77, 344, 263)).resize((w, h), Image.NEAREST), (10+i*(w+10), 68+j*(h+70)))
         crop(frame(12.6), 'header').resize((1920, 823), Image.LANCZOS).save(f'final-{ARJUNA}.png')
     sheet.save('arjuna-in-scene.png'); STAGE, ARJUNA = keep
+def raw(i): return frame(i/FPS).tobytes()
 def video():
     procs = {}
     for k, h in (('header', 1646), ('search', 2560)):
         procs[k] = subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-',
           '-vf', f'scale=3840:2560:flags=neighbor' + (',crop=3840:1646:0:457' if k == 'header' else '') + ',scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
           '-c:v','libx264','-preset','fast','-crf','14','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-movflags','+faststart', k+'.mp4'], stdin=subprocess.PIPE)
-    for i in range(0, int(LEN*FPS), STEP):
-        b = frame(i/FPS).tobytes()
-        for p in procs.values():
-            for _ in range(STEP): p.stdin.write(b)
+    from multiprocessing import Pool
+    with Pool(6) as pool:
+        for b in pool.imap(raw, range(0, int(LEN*FPS), STEP), chunksize=4):
+            for p in procs.values():
+                for _ in range(STEP): p.stdin.write(b)
     for p in procs.values(): p.stdin.close(); p.wait()
 if __name__ == '__main__': {'stills': stills, 'seats': seats, 'painting': painting, 'choices': choices, 'video': video}[sys.argv[1]]()
