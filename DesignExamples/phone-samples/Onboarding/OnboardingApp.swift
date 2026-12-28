@@ -19,15 +19,13 @@ private enum Idea: String, CaseIterable, Identifiable {
     case now = "Onboarding as it is now"
     case together = "New: the whole onboarding"
     case page = "1. “Show me how” button"
-    case home = "2. Home Screen in two steps"
-    case lock = "3. Lock Screen on one page"
+    case lock = "2. Lock Screen steps"
+    case home = "3. Home Screen steps"
     case lesson = "4. Offer after a lesson"
-    case permanent = "5. Find it again later"
-    case picture = "6. The picture, fixed"
     var id: Self { self }
     var isSheet: Bool { self == .home || self == .lock }
     /// Screens with no way out of their own.
-    var needsClose: Bool { [.lesson, .permanent, .picture].contains(self) }
+    var needsClose: Bool { self == .lesson }
 }
 
 private struct Start: View {
@@ -87,8 +85,6 @@ private struct Start: View {
         case .together: NewOnboarding()
         case .page: NewOnboarding(page: 3)
         case .lesson: AfterLessonIdea()
-        case .permanent: PermanentPlaceIdea()
-        case .picture: PictureIdea()
         case .home, .lock: EmptyView()
         }
     }
