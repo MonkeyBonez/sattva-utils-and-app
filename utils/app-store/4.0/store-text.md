@@ -15,6 +15,7 @@ Sattva is now Sattvic, with its biggest update yet.
 • New weekly lessons: 122 lessons from across the Gita, starting with "Act without attachment to the outcome."
 • Explanations: finish a lesson and the wheel opens onto what it means, in plain words.
 • Better guidance: name a feeling, write about it or pick a color, and get lessons that fit it, with a short note on why.
+• Save and share explanations, not just verses.
 • New color picker: touch any color and choose the feeling closest to yours.
 • Tap an underlined word to see what it means.
 • Clearer steps for adding widgets to your Home Screen and Lock Screen.
@@ -35,7 +36,7 @@ Write freely, use the emotion wheel, or just pick a color. Sattvic finds verses 
 ⊕ Stay Immersed
 See the week's lesson and verse on your Home Screen and Lock Screen.
 ⊕ Your Guiding Verses, Just a Tap Away
-Bookmark the verses that move you and return to them any time. Later lessons follow up on what you save.
+Bookmark the verses and lessons that move you and return to them any time. Later lessons follow up on what you save.
 ⊕ Designed for Privacy
 Your reflections, emotions and bookmarks stay on your phone. No account, no tracking.
 ⊕ Grounded in the Source
