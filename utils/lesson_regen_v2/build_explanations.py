@@ -17,23 +17,6 @@ TRIAL = HERE / "drafts/v4/trial"
 APP = HERE.parents[1] / "Bhagavad-Gita-Verses-iOS-App/Shared/Resources/lesson_explanations.json"
 NEEDS = ["worry", "grief", "low", "anger", "conflict", "guilt", "worth", "tired", "lost", "alone", "restless", "good"]
 
-# Lead-ins for a lesson that has no line written for the reader's need. They stand in front of the
-# lesson's own explanation, so they must be true of any lesson.
-OPENERS = {
-    "worry": "You came here with something weighing on your mind. Arjuna did too, and the Gita is the conversation that followed.",
-    "grief": "You came here carrying something painful. The Gita begins with someone in that same place, and Krishna stays with him through all of it.",
-    "low": "You came here feeling low. So did Arjuna, who sat down and couldn't go on, and that is where Krishna began to speak to him.",
-    "anger": "You came here with something that hurt or angered you. The Gita takes feelings like that seriously, and it returns to them again and again.",
-    "conflict": "You came here with something hard between you and someone else. The Gita is spoken between two armies, to a man who knew people on both sides.",
-    "guilt": "You came here with something you regret. Arjuna was troubled by right and wrong too, and Krishna never treats him as a bad person for it.",
-    "worth": "You came here being hard on yourself. Krishna spends the whole Gita speaking to someone who doubts himself, and he never stops believing in him.",
-    "tired": "You came here worn out. Arjuna had put down his bow and had nothing left when Krishna began to speak to him.",
-    "lost": "You came here looking for direction. The Gita starts the same way, with someone who can't tell which way is right.",
-    "alone": "You came here feeling alone. People have come to these words in that same feeling for a very long time.",
-    "restless": "You came here feeling pulled around by a habit or a busy mind. Arjuna told Krishna that his own mind was as hard to hold as the wind.",
-    "good": "You came here with something good in your life. The Gita has a great deal to say about joy, and about what makes it last.",
-}
-
 
 def parse():
     blocks, cur = {}, None
@@ -44,10 +27,10 @@ def parse():
         if line.startswith("@"):
             span = line[1:]
             assert span not in blocks, f"line {n}: duplicate {span}"
-            cur = blocks[span] = {"explanation": "", "connections": {}}
-        elif (m := re.match(r"([a-z]+): (.+)", line)) and m[1] in NEEDS:
-            assert m[1] not in cur["connections"], f"line {n}: duplicate need"
-            cur["connections"][m[1]] = m[2]
+            cur = blocks[span] = {"explanation": "", "connections": {}, "hidden": {}}
+        elif (m := re.match(r"([a-z]+)( \(hidden\))?: (.+)", line)) and m[1] in NEEDS:
+            assert m[1] not in cur["connections"] and m[1] not in cur["hidden"], f"line {n}: duplicate need"
+            cur["hidden" if m[2] else "connections"][m[1]] = m[3]
         else:
             assert not cur["explanation"], f"line {n}: second explanation"
             cur["explanation"] = line
@@ -62,8 +45,8 @@ def main():
     also = {a: l["verses"][0] for l in trial for a in l.get("also", [])}
     errors = [f"no lesson for {s}" for s in blocks if s not in lines and s not in also]
     for s, b in blocks.items():
-        texts = [b["explanation"], *b["connections"].values()]
-        if not b["explanation"] or not b["connections"]:
+        texts = [b["explanation"], *b["connections"].values(), *b["hidden"].values()]
+        if not b["explanation"] or not (b["connections"] or b["hidden"]):
             errors.append(f"{s}: incomplete")
         if any("—" in t for t in texts):
             errors.append(f"{s}: em-dash")
@@ -76,10 +59,11 @@ def main():
     missing = [f"{s}  {t}" for s, t in lines.items() if s not in blocks]
     missing += [f"{s}  (also {m}) {lines[m]}" for s, m in also.items() if s not in blocks]
     print(f"{len(lessons)} of {len(lines)} lessons and {len(set(also) & set(blocks))} of {len(also)} extra passages explained, "
-          f"{sum(len(b['connections']) for b in blocks.values())} connections")
+          f"{sum(len(b['connections']) for b in blocks.values())} notes shown, "
+          f"{sum(len(b['hidden']) for b in blocks.values())} only searched")
     print(f"{len(missing)} still to write:\n  " + "\n  ".join(missing))
     if "--write" in sys.argv:
-        APP.write_text(json.dumps({"openers": OPENERS, "lessons": lessons}, ensure_ascii=False, indent=1) + "\n")
+        APP.write_text(json.dumps({"lessons": lessons}, ensure_ascii=False, indent=1) + "\n")
         print(f"wrote {APP}")
 
 

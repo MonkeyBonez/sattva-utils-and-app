@@ -73,7 +73,7 @@ private struct Start: View {
                 }
             }
         }
-        .sheet(item: $sheet) { WidgetHowTo(place: $0 == .home ? .home : .lock) }
+        .sheet(item: $sheet) { WidgetHowTo(place: $0 == .home ? .home : .lock, hasPicker: false) }
     }
 
     @ViewBuilder

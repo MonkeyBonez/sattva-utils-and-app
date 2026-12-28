@@ -1,6 +1,6 @@
-# New guidance notes to review
+# New guidance notes
 
-Nothing here is in the app yet. The explanation shows first and doesn't change. The note comes under it.
+Approved and in the app since December 27, 2026, with all twelve general notes removed. "Note now" is the old text. The explanation shows first and doesn't change. The note comes under it.
 
 **Find the courage to rise above weakness of heart.** (worry)
 - Explanation: Arjuna has dropped his bow and sat down in tears on the battlefield, unable to fight. These are Krishna's first words to him, and they are blunt: this weakness doesn't suit you, so stand up. He speaks this way because he knows that Arjuna is stronger than his despair.
