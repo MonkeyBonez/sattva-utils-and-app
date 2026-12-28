@@ -60,7 +60,7 @@ FEATURES
 For seekers, students, professionals and anyone curious about the Bhagavad Gita.
 
 ## Keywords
-geeta,shloka,shlok,krishna,hindu,beginner,daily,quote,anxiety,dharma,karma,reminder,wisdom,bhagwat
+geeta,shloka,shlok,krishna,hindu,beginner,sattva,quote,anxiety,dharma,karma,reminder,wisdom,bhagwat
 
 ## Categories
 Books (primary), Education (secondary)

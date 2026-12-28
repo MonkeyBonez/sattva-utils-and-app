@@ -36,7 +36,7 @@ Text is in `store-text.md`.
 
 ## Only the owner can do or answer
 1. Sign in to Apple and upload the build.
-2. **Content rights.** Every verse comes from Swami Sivananda's *Bhagavadgita*, The Divine Life Society. The description credits it. Nothing in the project shows written permission, so do not tick "I have the rights" until the owner confirms it.
+2. **Content rights.** Every verse comes from Swami Sivananda's *Bhagavadgita*, The Divine Life Society. The description credits it. The owner confirmed on December 28, 2026 that they have permission, so the content rights question can be answered yes. Keep the written permission at hand in case Apple asks.
 3. The EU non-trader declaration.
 4. The age questionnaire. The app has no user-to-user content, web access, gambling or mature content. It offers reflection on feelings, not medical advice. The live version is rated 4+.
 5. The localization pack. It is not on the owner's Mac (`~/workspace/research_notes/` does not exist there), so the 15 translations have not been seen or checked by the coding agent. The app itself is in English only.
@@ -59,11 +59,8 @@ Text is in `store-text.md`.
 ## Changes to the brief
 - The brief asks for every lesson, chapter, word and verse in iPhone search. The owner chose one entry instead. Searching "Krishna" on the phone does not find the app; do not promise that it does.
 - There is no "Today's Gita Verse" shortcut, because the app's verse is weekly.
-- Featuring draft: "Sattvic is a daily-guidance product" should read "Sattvic offers weekly lessons and guidance". Mention localized listings only if the translations were entered.
-
-## Suggested, waiting for the owner
-- Keywords: swap `daily` for `sattva`. The verse and lesson are weekly, and people who know the old name can still find it. That makes 99 of 100 characters:
-  `geeta,shloka,shlok,krishna,hindu,beginner,sattva,quote,anxiety,dharma,karma,reminder,wisdom,bhagwat`
+- Keywords: `daily` is now `sattva` (owner approved). The verse and lesson are weekly, and people who know the old name can still find it. 99 of 100 characters. Use the line in `store-text.md`, not the one in the brief.
+- Featuring draft (owner approved): "Sattvic is a daily-guidance product" now reads "Sattvic offers weekly lessons and guidance". Mention localized listings only if the translations were entered.
 
 ## After submitting
 Remind the owner to send the featuring nomination (text in the brief). Apple recommends at least three weeks' notice.
