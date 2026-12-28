@@ -255,7 +255,7 @@ def face(base, eyes, mouth):
     p['6'] = s if mouth else p['5']
     return p
 
-def arjuna(t, up, talk, blink, bow):
+def arjuna(t, up, talk, blink, bow, pray=None):
     """up: 0 slumped, 1 upright. bow: 0 slipped down, 1 held."""
     im, d = layer(); s, sh = A['s'], A['d']; br = round(.5+.5*math.sin(t*2*math.pi/3))
     hx, hy = 181 + round(5*(1-up)), 153 + round(7*(1-up)) + br*(up > .5)
@@ -279,23 +279,33 @@ def arjuna(t, up, talk, blink, bow):
     d2.line([pts[0], pts[-1]], (240,232,214)); 
     for p, q in zip(pts, pts[1:]): d2.line([p, q], GO, 3)
     d2.line([pts[17], pts[23]], rgb('7f63b5'), 3)
+    if pray is not None:                           # bow slung on his back, quiver of arrows
+        l2, d2 = layer(); d2.line((172,198,193,160), GO, 3); d2.line((172,198,166,196), GO, 2); d2.line((193,160,199,161), GO, 2); d2.line((166,195,198,162), rgb('fdf5e7'))
+        base = outline(l2); base.alpha_composite(im); im = base; l2, d2 = layer()
     im.alpha_composite(outline(l2)); l3, d3 = layer()
     # near arm: resting in the lap, or holding the bow
     sx, sy = cx-4, top+6
     hand = (217, 176) if bow >= 1 else (round(204+13*max(0, bow*1.6-.6)), round(191-15*max(0, bow*1.6-.6)))
+    if pray: hand = (208, 183)
     el = (round((sx+hand[0])/2-3), round(max(sy, hand[1])+4 if bow >= .8 else 190))
     limb(d3, [(sx,sy), el, hand], 6, s, sh); d3.rectangle((sx-3, sy+3, sx+2, sy+4), GO)
-    d3.ellipse((hand[0]-3, hand[1]-3, hand[0]+2, hand[1]+2), s)
+    if pray:                                       # palms together
+        d3.polygon([(205,185),(204,180),(208,171),(211,170),(212,174),(211,184)], s); d3.line((208,182,210,172), sh); d3.line((205,185,210,185), GO)
+    else: d3.ellipse((hand[0]-3, hand[1]-3, hand[0]+2, hand[1]+2), s)
     im.alpha_composite(outline(l3)); l4, d4 = layer()
     d4.rectangle((hx+6, hy+16, hx+11, hy+20), sh)
     sprite(d4, hx, hy, HEAD_A, face(A, 'shut' if blink else ('down' if up < .4 else 'open'), talk))
     im.alpha_composite(outline(l4)); return im
 
-def krishna(t, raise_, talk, blink, stand=False):
+def krishna(t, raise_, talk, blink, stand=False, ride=False):
     im, d = layer(); s, sh = KP['s'], KP['d']; br = round(.5+.5*math.sin(t*2*math.pi/3+1.5))
     hx, hy = 254, 150 + br; top = hy+19; cx = 263
     y1, y2, y3 = rgb('f3d88f'), rgb('cda95f'), rgb('fdf5e7')
-    if stand:
+    if ride:                                       # astride the horse, one leg down its side
+        d.polygon([(251,190),(274,189),(289,199),(290,207),(280,209),(252,209)], y1); d.polygon([(252,209),(256,204),(282,205),(280,209)], y2)
+        d.line((258,195,280,200), y3); d.polygon([(280,204),(290,204),(286,221),(279,221)], y1); d.line((280,206,279,219), y2)
+        d.polygon([(278,220),(287,220),(294,222),(297,218),(297,224),(292,227),(278,226)], rgb('7f63b5'))
+    elif stand:
         d.polygon([(253,189),(273,189),(277,204),(277,222),(264,222),(263,206),(261,222),(249,222),(250,204)], y1)
         d.polygon([(268,190),(273,190),(277,204),(277,222),(271,222)], y2); d.line((263,194,263,220), y2); d.line((257,196,254,216), y3); d.polygon([(259,190),(266,190),(264,210),(261,210)], y3)
     else:
@@ -309,17 +319,25 @@ def krishna(t, raise_, talk, blink, stand=False):
         d.rectangle((px, py, px+1, py+1), (rgb('fdf5e7'), rgb('ac8ada'), rgb('1c7f7c'))[i % 3])
     d.polygon([(cx+5,top+1),(cx+10,top+2),(281,190),(284,200),(279,200)], y1); d.line((cx+9,top+4,281,196), y2)
     im = outline(im)
-    l3, d3 = layer(); limb(d3, [(cx+7,top+6),(276,188),(281,191)], 6, s, sh); d3.rectangle((cx+5,top+9,cx+10,top+10), GO); im.alpha_composite(outline(l3))
+    if ride:                                       # whip over the shoulder
+        lw, dw = layer(); w = [(268,186),(276,172),(283,160),(290,153),(299,151),(307,155),(312,163)]
+        dw.line(w[:3], rgb('7f63b5'), 2); dw.line(w[2:], GO); im.alpha_composite(outline(lw))
+    l3, d3 = layer(); limb(d3, [(cx+7,top+6),(278,186),(269,186)] if ride else [(cx+7,top+6),(276,188),(281,191)], 6, s, sh); d3.rectangle((cx+5,top+9,cx+10,top+10), GO); im.alpha_composite(outline(l3))
     l3, d3 = layer(); sx, sy = cx-5, top+6
     hand = (round(248-10*raise_), round(192-17*raise_)); el = (round(252-3*raise_), round(189-1*raise_))
     limb(d3, [(sx,sy), el, hand], 6, s, sh); d3.rectangle((sx-3, sy+3, sx+2, sy+4), GO)
+    if ride: hand = (round(256-21*raise_), round(195-11*raise_)); el = (250, 190); d3.rectangle((0,0,W,H), (0,0,0,0)); limb(d3, [(sx,sy), el, hand], 6, s, sh); d3.rectangle((sx-3, sy+3, sx+2, sy+4), GO)
     hx2, hy2 = hand
+    if ride and raise_ > .5:                       # open hand held out
+        pl = mix(s, (255,235,235), .35); d3.polygon([(hx2+2,hy2-3),(hx2-4,hy2-4),(hx2-12,hy2-3),(hx2-12,hy2-2),(hx2-5,hy2+1),(hx2+2,hy2+2)], s)
+        d3.line((hx2-11,hy2-3,hx2-1,hy2-3), pl); d3.line((hx2-4,hy2-5,hx2-6,hy2-7), s); d3.line((hx2+2,hy2-3,hx2+2,hy2+2), GO)
+        raise_ = -1
     if raise_ > .5:                                # open palm
         pl = mix(s, (255,235,235), .35)
         d3.rectangle((hx2-3, hy2-5, hx2+2, hy2), pl); d3.rectangle((hx2-3, hy2-10, hx2+2, hy2-5), s)
         d3.line((hx2-1,hy2-10,hx2-1,hy2-6), sh); d3.line((hx2+1,hy2-10,hx2+1,hy2-6), sh); d3.point((hx2-3, hy2-10), (0,0,0,0)); d3.line((hx2+3, hy2-3, hx2+4, hy2-5), s)
         d3.line((hx2-3, hy2+2, hx2+2, hy2+2), GO)
-    else: d3.ellipse((hx2-3, hy2-3, hx2+2, hy2+2), s)
+    elif raise_ >= 0: d3.ellipse((hx2-3, hy2-3, hx2+2, hy2+2), s)
     im.alpha_composite(outline(l3)); l4, d4 = layer()
     d4.rectangle((hx+5, hy+18, hx+10, hy+22), sh)
     sw = round(.6*math.sin(t*2*math.pi/3)); fx, fy = hx+20+sw, hy+5           # peacock feather
@@ -337,16 +355,86 @@ CPS = 21
 def bubble(im, who, lines, t0, t1, t):
     if not t0-.15 <= t < t1: return
     d = ImageDraw.Draw(im); w = max(map(tw, lines))+16; h = len(lines)*11+9
-    cx = (206 if who == 'A' else 250) - (20 if STAGE == 'driver' and who == 'A' else 0); x = max(139, min(341-w, cx-w//2)); y = 145-h + (2 if t < t0 else 0) + {'driver': -5, 'ground': 18}.get(STAGE, 0)
+    cx = (206 if who == 'A' else 250) - (20 if STAGE == 'driver' and who == 'A' else 0)
+    if STAGE == 'painting': cx = 285 if who == 'A' else 200
+    x = max(139, min(341-w, cx-w//2)); y = 145-h + (2 if t < t0 else 0) + {'driver': -5, 'ground': 18, 'painting': -11}.get(STAGE, 0)
     paper, edge = (rgb('fdf7ea'), INK) if who == 'A' else (rgb('eadff8'), INK)
     d.rounded_rectangle((x+1, y+2, x+w+1, y+h+2), 4, fill=mix(INK, rgb('7f63b5'), .3)); d.rounded_rectangle((x, y, x+w, y+h), 4, fill=paper, outline=edge)
     tx = (194 if who == 'A' else 256) + ({'A': -24, 'K': 12}[who] if STAGE == 'driver' else 0)
+    if STAGE == 'painting': tx = 250 if who == 'A' else 204
     for i in range(5): d.line((tx-4+i, y+h+i, tx+4-i, y+h+i), paper); d.point((tx-5+i, y+h+i), edge); d.point((tx+5-i, y+h+i), edge)
     n = int((t-t0)*CPS)
     for i, s in enumerate(lines): text(d, x+(w-tw(s))//2+1, y+6+i*11, s, INK, n); n -= len(s)
 def speaking(who, t):
     return any(w == who and a <= t < a+sum(map(len, l))/CPS and int((t-a)*7.5) % 2 == 0 for w, l, a, b in TALK)
 STAGE = 'stand'
+def flip(im, dx): return move(im.transpose(Image.FLIP_LEFT_RIGHT), dx, 0)
+def rider_horse(dx, dy, t, ph, col, sh, mane, sock, cloth):
+    im, d = layer(); n = round(1.2*math.sin(t*2*math.pi/3+ph)); 
+    up = lambda y: 8 if y < 238 else (4 if y < 246 else 0)                    # long legs: the body sits 8 higher
+    hd = lambda x, a: 6 if a and x < 160 else (3 if a and x < 172 else 0)     # head reaches forward
+    P = lambda q, a=None: [(x+dx-hd(x, a is not None), y+dy-(8 if a is not None else up(y))+(a or 0)) for x, y in q]
+    sw = round(2*math.sin(t*2*math.pi/2.25+ph)); hoof = rgb('013e41'); band = GL
+    d.polygon(P([(222,209),(229,212),(234+sw//2,226),(233+sw,244),(229+sw,250),(228+sw,236),(224,222)]), mane)
+    def leg(q, k, c):                              # q: outline, k: height where the painted stocking starts
+        l, e = layer(); e.polygon(P(q), c); a = np.array(l); m = a[..., 3] > 0; b = yy-dy
+        for lo, hi, cc in ((k, 400, sock), (k, k+2, band), (k+4, k+5, band), (max(y for _, y in q)-3, 400, hoof)): a[m & (b >= lo) & (b < hi)] = (*cc, 255)
+        im.alpha_composite(Image.fromarray(a))
+    leg([(196,230),(206,230),(204,242),(199,254),(193,254),(197,241)], 240, sh)
+    leg([(176,230),(185,230),(184,242),(188,254),(182,254),(179,242)], 240, sh)
+    d.polygon(P([(152,214),(158,206),(172,208),(196,210),(214,206),(224,211),(228,222),(223,233),(206,235),(184,237),(166,236),(155,230)]), col)
+    d.polygon(P([(158,231),(168,233),(186,234),(208,232),(223,228),(222,234),(206,236),(184,238),(166,237)]), sh)
+    leg([(208,226),(225,222),(222,236),(219,242),(223,254),(216,254),(212,243),(213,236)], 240, col)
+    leg([(163,230),(174,232),(172,242),(171,254),(165,254),(166,242)], 240, col)
+    d.polygon(P([(154,226),(163,234),(152,240),(147,238)]), col); d.polygon(P([(147,237),(153,240),(152,247),(147,247)]), sock); d.line(P([(147,238),(152,241)]), band); d.rectangle((146+dx,246+dy,152+dx,249+dy), hoof)
+    d.polygon(P([(151,222),(146,206),(148,191),(156,183),(166,186),(173,197),(177,210),(166,230)], n), col)
+    d.polygon(P([(155,181),(165,182),(174,191),(181,207),(174,210),(168,198),(159,188)], n), mane)
+    d.polygon(P([(159,182),(150,181),(142,190),(133,204),(133,209),(138,212),(145,209),(152,202),(159,197)], n), col)
+    d.polygon(P([(133,204),(136,202),(141,209),(138,212),(133,209)], n), rgb('d9c3dc')); d.polygon(P([(149,183),(149,174),(154,181)], n), col); d.polygon(P([(155,182),(157,174),(159,183)], n), col)
+    d.rectangle((140+dx,181+dy+n,141+dx,182+dy+n), INK); d.point((129+dx,198+dy+n), INK)
+    for q in ([(141,192),(148,203)], [(149,184),(152,201)], [(138,201),(143,209)]): d.line(P(q, n), sock)
+    for i in range(9): d.point((149+dx+i*2, 204+dy+n-round(abs(i-3)*.2)+i), GO); d.point((152+dx+i*2, 211+dy+i), sock); d.point((153+dx+i*2, 211+dy+i), GO)
+    if cloth:
+        d.polygon(P([(174,208),(209,210),(214,235),(170,231)]), GO); d.polygon(P([(176,210),(207,211),(211,232),(173,229)]), rgb('1c7f7c'))
+        d.polygon(P([(200,211),(207,211),(211,232),(203,231)]), rgb('f6efe2'))
+        for i in range(4): d.ellipse((202+dx+i//2, 204+dy+i*5, 206+dx+i//2, 207+dy+i*5), rgb('7f63b5'))
+        for i in range(6):
+            for j in range(4):
+                x, y = 178+i*4+(j%2)*2, 205+j*5
+                if x < 199: d.point((x+dx, y+dy), GL)
+    return outline(im)
+def carriage_back():
+    im, d = layer()
+    for x in (252, 331): d.line((x, 160, x, 206), GD)
+    d.polygon([(318,206),(318,186),(322,180),(327,183),(331,177),(335,183),(339,182),(340,206)], GO); d.polygon([(321,206),(321,188),(325,184),(331,182),(337,186),(337,206)], rgb('7f63b5'))
+    im = outline(im); l, d = layer()               # striped cushion
+    d.rounded_rectangle((309, 187, 326, 208), 6, fill=rgb('1c7f7c'))
+    for x in (312, 317, 322): d.line((x, 189, x, 208), rgb('f6efe2'))
+    im.alpha_composite(outline(l)); return im
+def carriage_front(t):
+    im, d = layer()
+    d.polygon([(210,213),(228,213),(247,223),(338,223),(333,238),(250,238),(236,232),(216,222)], LAV2); d.polygon([(240,234),(336,231),(333,238),(250,238)], rgb('7f63b5')); 
+    for x in range(224, 334, 5):
+        for y in (219, 224, 229): 
+            if im.getpixel((x+(y%2)*2, y))[3] : d.point((x+(y%2)*2, y), GL)
+    d.rectangle((246, 204, 340, 223), GO); d.rectangle((249, 208, 337, 219), rgb('013e41'))
+    for y in range(208, 220):
+        for x in range(249, 338):
+            if (x+y) % 4 == 0 or (x-y) % 4 == 0: d.point((x, y), rgb('f6efe2'))
+    d.line((246,204,340,204), GL); d.rectangle((264,205,266,222), GD)
+    im = outline(im); l, d = layer()
+    for x in (246, 265, 339): d.rectangle((x-1, 162, x, 204), GO); d.point((x-1, 170), GL); d.rectangle((x-2, 201, x+1, 203), GD)
+    im.alpha_composite(outline(l)); l, d = layer()   # the domed canopy with scalloped arches
+    d.ellipse((250, 143, 336, 189), LAV2); a = np.array(l); a[162:] = 0; l = Image.fromarray(a); d = ImageDraw.Draw(l)
+    for j, y in enumerate(range(146, 160, 4)):
+        for x in range(254+(j%2)*3, 334, 6):
+            if l.getpixel((x, y))[3]: d.point((x, y), GL); d.point((x, y+1), rgb('7f63b5'))
+    d.polygon([(238,165),(244,158),(250,157),(256,162),(264,166),(264,158),(250,154)], GO); d.polygon([(348,165),(342,158),(336,157),(331,160),(330,166),(336,154)], GO)
+    d.ellipse((262, 151, 334, 191), GO); d.ellipse((265, 154, 331, 194), GD); d.ellipse((266, 156, 330, 196), (0,0,0,0)); a = np.array(l); a[167:] = 0
+    l = Image.fromarray(a); d = ImageDraw.Draw(l); d.line((292,142,292,144), GO); d.ellipse((290,138,294,142), GO)
+    im.alpha_composite(outline(l)); l, d = layer(); wheel(d, 264, 239, 16, GO, rgb('013e41'), GO, .2); im.alpha_composite(outline(l)); l, d = layer(); wheel(d, 312, 236, 19, GO, rgb('013e41'), GO, .2)
+    im.alpha_composite(outline(l)); return im
+LAV2 = rgb('ac8ada')
 def move(im, dx, dy):
     o = Image.new('RGBA', im.size, (0,0,0,0)); o.paste(im, (dx, dy)); return o
 def reins(x0, y0, x1, y1):
@@ -364,7 +452,14 @@ def scene(t):
     st = STAGE; kr = ease(t, 7.0, 7.5)-ease(t, 13.7, 14.3); add = im.alpha_composite
     K = krishna(t, kr, speaking('K', t), 5.2 < t % 6 < 5.35, st != 'driver'); A_ = arjuna(t, up, speaking('A', t), 2.9 < t % 4.5 < 3.05, bow)
     far = horse(302, 243, t, rgb('cfc6de'), rgb('a493c6'), rgb('8874b4'), 1.7, False); near = horse(292, 247, t, rgb('fbf7f0'), rgb('cdbfe0'), rgb('b59ddc'), 0)
-    if st == 'stand':        # Krishna stands at the front with the reins, Arjuna has sunk down on the floor
+    if st == 'painting':     # after the painting: Krishna rides in front and turns back, Arjuna sits in a covered carriage
+        lift = ease(t, 7.6, 8.4)
+        add(shadow(140, 344, 254)); add(rider_horse(-9, -5, t, 1.7, rgb('cfc6de'), rgb('a493c6'), rgb('8874b4'), rgb('7f63b5'), False)); add(carriage_back())
+        a_ = arjuna(t, max(up, .3)*1.0 if lift < .5 else 1, speaking('A', t), 2.9 < t % 4.5 < 3.05, 0, lift > .5)
+        add(flip(move(a_, 0, 9), 2)); add(carriage_front(t)); add(rider_horse(0, 0, t, 0, rgb('fbf7f0'), rgb('cdbfe0'), rgb('b59ddc'), LAV2, True))
+        add(move(flip(krishna(t, kr, speaking('K', t), 5.2 < t % 6 < 5.35, False, True), -28), 0, -5))
+        l, d = layer(); d.line((181,185,162,192,137,198), INK, 3); d.line((181,185,162,192,137,198), GL); add(l)
+    elif st == 'stand':        # Krishna stands at the front with the reins, Arjuna has sunk down on the floor
         add(shadow(150, 384, 252)); add(move(chariot_back(t, sun), 0, 8)); add(move(far, 6, 6)); add(move(K, 0, 0)); add(move(A_, -4, 11))
         add(move(chariot_front(t), 0, 8)); add(move(near, 6, 6)); add(reins(283, 191, 357, 196))
     elif st == 'driver':     # Krishna low on the driver's ledge, Arjuna above him on the warrior's seat
@@ -429,6 +524,11 @@ def seats():
                 if c == '#': ld.point((4+x, 4+y), INK)
         sheet.paste(l.resize((65, 75), Image.NEAREST), (18, 18+j*700))
     sheet.save('seating-ideas.png'); STAGE = keep
+def painting():
+    global STAGE
+    keep, STAGE = STAGE, 'painting'; sheet = Image.new('RGB', (1940, 2*832+30), (24,20,32))
+    for i, t in enumerate((6.0, 12.6)): sheet.paste(frame(t).crop((0, 57, 480, 263)).resize((1920, 824), Image.NEAREST), (10, 10+i*834))
+    sheet.save('painting-idea.png'); STAGE = keep
 def video():
     procs = {}
     for k, h in (('header', 1646), ('search', 2560)):
@@ -440,4 +540,4 @@ def video():
         for p in procs.values():
             for _ in range(STEP): p.stdin.write(b)
     for p in procs.values(): p.stdin.close(); p.wait()
-if __name__ == '__main__': {'stills': stills, 'seats': seats, 'video': video}[sys.argv[1]]()
+if __name__ == '__main__': {'stills': stills, 'seats': seats, 'painting': painting, 'video': video}[sys.argv[1]]()
