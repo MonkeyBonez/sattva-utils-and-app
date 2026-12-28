@@ -202,10 +202,11 @@ def krishna(a, st):
 def bow(a, x, y, ang, L=25):
     f = lambda u, v: (x+u*math.cos(ang)-v*math.sin(ang), y+u*math.sin(ang)+v*math.cos(ang))
     a.line([f(-3,-L), f(-3,L)], 'cream', sm=False); a.limb([(*f(-4,-L),1.8),(*f(0,-L*.86),2),(*f(5,-L*.4),2.8),(*f(2.5,0),3),(*f(5,L*.4),2.8),(*f(0,L*.86),2),(*f(-4,L),1.8)], 'gold'); a.limb([(*f(3.4,-4),3),(*f(2.5,0),3),(*f(3.4,4),3)], 'lavD', None)
-def arjuna(a, st, mood):
+def arjuna(a, st, mood, v=None):
     X, Y = a.ox, a.oy; low = mood == 'low'; big = st == 'B'
     n = {'A': -29, 'B': -24, 'C': -29}[st] + (5 if low else 0); nx = 5 if low else 0; sw = {'A': 8, 'B': 6.5, 'C': 7}[st]
     top, topD = {'A': ('hs','lavD'), 'B': ('ar','arD'), 'C': ('ar','arD')}[st]; cl, cd = ('white','hs') if st != 'C' else ('lav','lavD')
+    if v: top, topD = LOOK[v].get('top', (top, topD)); cl, cd = LOOK[v]['cloth']
     # legs folded: far shin behind, near thigh and knee, foot tucked under
     a.limb([(2,-4,9),(16,-3,7.5),(8,0,6)], cd); a.limb([(-3,-5,11),(11,-7,9),(17,-3,7)], cl); a.shade([(-10,-2),(6,-2),(20,-2),(18,4),(-10,4)], cd); a.limb([(15,-1,5),(4,-1,4.5)], cl); a.limb([(3,-1,4),(-1,-1,4)], 'ar')
     # quiver on his back
@@ -216,14 +217,69 @@ def arjuna(a, st, mood):
     if st == 'A': 
         a.px([(nx+x, n+y) for x, y in ((0,7),(3,7),(-3,9),(1,11),(4,11),(-2,13))], 'lavD'); a.line([(nx-4,n+3),(nx+3,n+4)], 'gold', 2)
     if st == 'B': a.line([(nx-6,n+4),(1,n+12),(6,-8)], 'green', 3)
-    if st == 'C': a.line([(nx-6,n+4),(1,n+13),(6,-8)], 'cream', 2)
-    skin = 'ar'; sl = 'hs' if st == 'A' else 'ar'
+    if v: LOOK[v]['chest'](a, nx, n)
+    elif st == 'C': a.line([(nx-6,n+4),(1,n+13),(6,-8)], 'cream', 2)
+    skin = 'ar'; sl = 'hs' if st == 'A' else LOOK[v].get('sleeve', 'ar') if v else 'ar'
     if low:                                        # the bow slides out of his loose hand
         bow(a, 25, -8, .95, 23); a.limb([(nx-3,n+6,6),(nx,-9,5),(17,-10,4)], sl); a.blob([(16,-12),(21,-11),(22,-8),(20,-8),(17,-8)], skin)
     else:
         bow(a, 22, n+12, 0, 25); a.limb([(nx-3,n+6,6),(6,n+16,5),(20,n+12,4)], sl); a.put(a.mask(dots=[(X+23, Y+n+12, 3)]), skin, 'ink'); a.px([(22,n+11),(24,n+11),(22,n+13),(24,n+13)], 'arD')
     a.px([(nx-5,n+9),(nx-4,n+9),(nx-3,n+9),(nx-2,n+9)], 'gold')
-    a.at(X+nx+1, Y+n+1+(1 if low else 0), 1); HEAD[st](a, 'A', mood); a.at(X, Y)
+    
+    if v and 'pad' in LOOK[v]: a.blob([(nx-9,n+9),(nx-8,n+4),(nx-3,n+2),(nx+1,n+5),(nx,n+10),(nx-5,n+11)], LOOK[v]['pad']); a.line([(nx-8,n+9),(nx-1,n+9)], 'goldL', sm=False)
+    a.at(X+nx+1, Y+n+1+(1 if low else 0), 1); head_v(a, v, mood) if v else HEAD[st](a, 'A', mood); a.at(X, Y)
+
+# ---------- six Arjunas to go with Krishna C ----------
+def head_v(a, v, mood):
+    h, low = 'hairA', mood == 'low'; s, sd = 'ar', 'arD'
+    if v in (2, 5): a.blob([(-3,3),(-10,5),(-11,-5),(-7,-15),(1,-17),(2,-8),(0,1)], h); a.line([(-8,-8),(-8,2)], 'hairL')
+    if v == 3: a.blob([(-6,-12),(-9,-4),(-8,3),(-2,4),(-1,-4),(0,-12)], 'goldD'); a.line([(-7,-4),(-2,-3)], 'gold', sm=False); a.line([(-8,0),(-2,1)], 'gold', sm=False)
+    if v == 4: a.blob([(-5,-9),(-7,-3),(-4,0),(-1,-5)], h)
+    a.limb([(0,3,5.4),(0,-2,5.4)], sd)
+    a.blob([(-5,-7),(-4,-13),(1,-15.5),(6,-13),(7,-8),(5.5,-2.5),(2.5,0),(-1,-1),(-4,-3.5)], s); a.shade([(-6,-3),(-1,-4),(1,-1),(3,2),(-6,2)], sd)
+    if v == 6: a.shade([(-6,-7),(-3,-6),(0,-4.5),(7,-4.5),(8,3),(-6,3)], h); a.px([(3,-3),(4,-3)], sd)
+    if v != 3: a.blob([(-6,-5),(-7,-12),(-2,-17),(5,-16),(6.6,-12),(3,-13),(-2,-11.5),(-4,-8)], h, None)
+    if low: a.px([(0,-8),(1,-7),(2,-7),(3,-7),(5,-7),(6,-7)], 'ink'); a.px([(1,-9),(2,-10),(5,-10),(6,-9)], h)
+    else: a.px([(1,-8),(1,-7),(5,-8),(5,-7)], 'white'); a.px([(2,-8),(2,-7),(6,-8),(6,-7),(0,-9),(1,-9),(2,-9),(5,-9),(6,-9)], 'ink'); a.px([(1,-11),(2,-11),(3,-11),(5,-11)], h)
+    if v in (4,): a.px([(1,-4),(2,-5),(3,-5),(4,-5),(5,-5),(6,-4),(0,-5)], h)
+    elif v == 6: a.px([(1,-5),(2,-5),(3,-5),(4,-5),(5,-5)], h)
+    elif low: a.px([(3,-3),(4,-3)], sd)
+    else: a.px([(3,-3),(4,-3),(5,-4)], sd)
+    a.px([(-4,-5),(-4,-4)], 'goldL')
+    bun = lambda: a.put(a.mask(dots=[(a.ox-a.f*3, a.oy-19, 3.4)]), h, 'ink')
+    if v == 1: bun(); a.px([(-4,-17),(-3,-17),(-2,-17)], 'gold'); a.line([(-6,-12),(0,-14),(6,-13)], 'green', 2); a.line([(-6,-11),(-10,-8),(-12,-3)], 'green', 2)
+    if v == 2: a.blob([(-7,-13),(7,-14),(9,-20),(5,-18),(1,-23),(-3,-18),(-7,-19)], 'gold', sm=False); a.shade([(-8,-12),(-8,-21),(-3,-19),(-3,-12)], 'goldD', False); a.line([(-6,-14),(6,-15)], 'goldL', sm=False); a.px([(1,-17),(2,-17),(1,-16),(2,-16)], 'lavD')
+    if v == 3:
+        a.limb([(-2,-21,3),(-5,-27,5),(-12,-26,4),(-15,-20,2.5)], 'lav'); a.blob([(-7,-9),(-7,-16),(-1,-21),(5,-18),(7.5,-12),(3,-13),(-2,-12),(-3,-7)], 'gold'); a.shade([(-8,-6),(-8,-18),(-3,-20),(-4,-6)], 'goldD'); a.line([(-2,-13),(3,-14),(7,-13)], 'goldL')
+    if v == 4:
+        a.blob([(-7,-11),(-9,-17),(-3,-22),(5,-21),(8,-16),(7,-12),(0,-13)], 'lav'); a.shade([(-9,-10),(-10,-20),(-5,-19),(-4,-11)], 'lavD'); a.line([(-5,-19),(1,-16),(7,-14)], 'lavD'); a.line([(-1,-21),(4,-18),(7,-16)], 'lavL')
+        a.line([(3,-20),(4,-25),(2,-28)], 'cream', 2); a.px([(3,-17),(4,-17),(3,-16),(4,-16)], 'gold'); a.blob([(-6,-13),(-9,-10),(-11,-2),(-7,-3),(-5,-9)], 'lavD')
+    if v == 5: a.line([(-6,-12),(0,-14),(6,-13)], 'gold'); a.px([(4,-13),(4,-12)], 'goldL')
+    if v == 6: bun(); a.px([(-4,-17),(-3,-17),(-2,-17)], 'gold')
+def sash(col, w=2): return lambda a, nx, n: a.line([(nx-6,n+4),(1,n+13),(6,-8)], col, w)
+def armor(a, nx, n):
+    a.line([(nx-4,n+3),(nx+4,n+4)], 'goldL', sm=False); a.line([(nx-5,n+9),(6,n+10)], 'goldD', sm=False); a.line([(-4,n+14),(6,n+14)], 'goldD', sm=False); a.px([(nx+2,n+6),(nx+3,n+6),(nx+2,n+7),(nx+3,n+7)], 'lavD')
+def vest(a, nx, n): a.line([(nx+2,n+3),(4,-9)], 'goldL', sm=False); a.px([(3,n+10),(3,n+14)], 'gold')
+def shawl(a, nx, n): a.line([(nx-6,n+4),(1,n+13),(6,-8)], 'green', 4); a.line([(nx-6,n+5),(0,n+14),(5,-8)], 'greenD'); a.line([(nx-2,n+4),(nx+2,n+8),(nx+5,n+4)], 'gold')
+def robe(a, nx, n): a.line([(nx+3,n+3),(0,n+11),(5,-9)], 'cream', 2)
+LOOK = {1: dict(name='Archer', cloth=('lav','lavD'), chest=sash('cream')), 2: dict(name='Prince', cloth=('white','hs'), chest=shawl),
+        3: dict(name='Warrior in armor', cloth=('lav','lavD'), top=('gold','goldD'), pad='gold', chest=armor), 4: dict(name='Turban and mustache', cloth=('white','hs'), top=('green','greenD'), sleeve='green', chest=vest),
+        5: dict(name='Long hair, simple band', cloth=('green','greenD'), chest=sash('lav', 3)), 6: dict(name='Older, with a beard', cloth=('cream','hs'), top=('lav','lavD'), sleeve='lav', chest=robe)}
+def arjunas():
+    Z = 5; W, H = 158*Z+20, 96*Z; out = Image.new('RGB', (2*W+30, 3*H+122*Z+45), C['cream']); d = ImageDraw.Draw(out)
+    font = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../Bhagavad-Gita-Verses-iOS-App/Shared/Resources/Fonts/EB_Garamond/EBGaramond-VariableFont_wght.ttf')
+    big, small = ImageFont.truetype(font, 60), ImageFont.truetype(font, 34)
+    for i in range(6):
+        x, y = 15+(i%2)*W, 15+(i//2)*H; d.rounded_rectangle((x, y, x+W-10, y+H-10), 22, fill=mixc('lavL', 'cream', .55) if i in (0, 3, 4) else mixc('green', 'cream', .78))
+        d.text((x+22, y+4), str(i+1), C['teal'], big); d.text((x+64, y+26), LOOK[i+1]['name'], C['teal'], small)
+        a = Art(158, 84); a.at(30, 70); arjuna(a, 'C', 'low', i+1); a.at(104, 70); arjuna(a, 'C', 'up', i+1)
+        im = Image.fromarray(a.a).resize((158*Z, 84*Z), Image.NEAREST); out.paste(im, (x, y+58), im)
+    y = 15+3*H; d.rounded_rectangle((15, y, 2*W+5, y+122*Z+10), 22, fill=mixc('teal', 'cream', .55)); d.text((37, y+12), 'Beside your Krishna', C['teal'], small)
+    a = Art(320, 120); a.at(208, 116); horse(a, 'C'); a.at(238, 65); krishna(a, 'C'); a.at(0, 2).line(((257,52),(270,58),(281,54)), 'goldL'); base = Image.fromarray(a.a)
+    for i in range(6):
+        b = Art(60, 70); b.at(20, 64); arjuna(b, 'C', 'up', i+1); base.alpha_composite(Image.fromarray(b.a[2:50, 1:33]), (12+(i%3)*58, 14+(i//3)*52))
+    im = base.resize((320*Z, 120*Z), Image.NEAREST); out.paste(im, (20, y+5), im)
+    out.save('arjuna-designs.png')
 
 # ---------- the sheet ----------
 def panel(st):
@@ -244,4 +300,4 @@ def sheet():
         im = Image.fromarray(panel(st).a); im = im.resize((im.width*Z, im.height*Z), Image.NEAREST); out.paste(im, (30, y+48), im)
     out.save('character-designs.png')
 def mixc(a, b, k): return tuple(int(x+(y-x)*k) for x, y in zip(C[a], C[b]))
-if __name__ == '__main__': sheet()
+if __name__ == '__main__': sheet(); arjunas()
