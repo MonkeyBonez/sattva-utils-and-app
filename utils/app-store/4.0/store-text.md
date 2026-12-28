@@ -1,13 +1,18 @@
 # App Store text for 4.0
 
+Name, subtitle, keywords, promotional text and categories are locked (brief of December 28, 2026). The What's New and Description are drafts.
+
 ## Name
-Sattvic: Bhagavad Gita
+Sattvic: Bhagavad Gita Lessons
 
 ## Subtitle
-Weekly lessons & guidance
+Weekly Verse Widget & Guidance
 
 ## Promotional text
-A new lesson from the Bhagavad Gita each week, with a plain explanation, and verses for whatever you're feeling. Everything stays on your phone.
+Sattva is now Sattvic. Start your new year living aligned with the Gita: weekly lessons, a verse widget, and guidance when you need it. Private, with no paywall.
+
+After January, swap to (no new version needed):
+Sattva is now Sattvic. Live aligned with the Gita: weekly lessons, a verse widget, and guidance for what you're going through. Private, with no paywall.
 
 ## What's New
 Sattva is now Sattvic, with its biggest update yet.
@@ -20,7 +25,7 @@ Sattva is now Sattvic, with its biggest update yet.
 • Tap an underlined word to see what it means.
 • Clearer steps for adding widgets to your Home Screen and Lock Screen.
 
-Your bookmarks and widgets carry over. Weekly lessons start again from the first one.
+Your bookmarks and widgets carry over.
 
 ## Description
 SATTVIC: WISDOM FROM THE BHAGAVAD GITA
@@ -55,7 +60,10 @@ FEATURES
 For seekers, students, professionals and anyone curious about the Bhagavad Gita.
 
 ## Keywords
-hindu,krishna,yoga,verses,quotes,mindfulness,emotions,wisdom,spiritual,dharma,widget,calm,sanskrit
+geeta,shloka,shlok,krishna,hindu,beginner,daily,quote,anxiety,dharma,karma,reminder,wisdom,bhagwat
+
+## Categories
+Books (primary), Education (secondary)
 
 ## App Privacy answer
 Data Not Collected
