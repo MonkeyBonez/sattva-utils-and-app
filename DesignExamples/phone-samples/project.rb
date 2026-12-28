@@ -1,11 +1,13 @@
-# Makes PhoneSamples.xcodeproj from the app target's own file list.
+# Makes PhoneSamples.xcodeproj from the app target's own file list. ONBOARDING=1 makes Onboarding.xcodeproj
+# instead: the app's current onboarding and nothing generated, so it keeps up with the app.
 require "xcodeproj"
 here = __dir__
 app = Xcodeproj::Project.open(File.join(here, "../../Bhagavad-Gita-Verses-iOS-App/Bhagavad Gita Verses.xcodeproj"))
 from = app.targets.find { |t| t.name == "Bhagavad Gita Verses" }
-project = Xcodeproj::Project.new(File.join(here, "PhoneSamples.xcodeproj"))
+onboarding = ENV["ONBOARDING"]
+project = Xcodeproj::Project.new(File.join(here, onboarding ? "Onboarding.xcodeproj" : "PhoneSamples.xcodeproj"))
 target = project.new_target(:application, "PhoneSamples", :ios, "18.0")
-mine = Dir[File.join(here, "{Generated,Sources}/*")]
+mine = Dir[File.join(here, onboarding ? "Onboarding/*" : "{Generated,Sources}/*")]
 replaced = mine.map { |p| File.basename(p) } + ["BhagavadGitaApp.swift"]
 ml = /mlpackage$|Tokenizer\/|lessons_f32/
 paths = ->(phase) { phase.files.map { |f| f.file_ref&.real_path&.to_s }.compact.reject { |p| replaced.include?(File.basename(p)) || p =~ ml } }
