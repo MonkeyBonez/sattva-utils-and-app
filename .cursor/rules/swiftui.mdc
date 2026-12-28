@@ -1,10 +1,10 @@
 ---
 alwaysApply: true
 ---
-# Sattva — Cursor SwiftUI Rules
+# Sattvic — Cursor SwiftUI Rules
 
 project:
-  name: Sattva
+  name: Sattvic
   platform: iOS 18+ (SwiftUI + MVVM)
   constraints:
     - Offline-first (all verses/lessons embedded in app).
