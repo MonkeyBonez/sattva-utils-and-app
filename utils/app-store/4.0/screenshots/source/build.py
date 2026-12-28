@@ -34,6 +34,9 @@ def home():
     return Image.fromarray((over(p)*(1-q)+p*q).round().astype('uint8'))
 def wheel():
     im=S('wb-59'); im.paste(bar,(860,60)); return im
+def private():
+    im=Image.new('RGB',(1320,2868),tuple(int(x) for x in G)); im.paste(S('st-explain').crop((0,0,1320,165)),(0,0))
+    e=Image.open(HERE+'/eye.png'); e=e.crop(e.getbbox()); e.thumbnail((430,430),Image.LANCZOS); im.paste(e,((1320-e.width)//2,1330-e.height//2),e); return im
 def rr(size,r):
     m=Image.new('L',(size[0]*2,size[1]*2),0); ImageDraw.Draw(m).rounded_rectangle((0,0,size[0]*2-1,size[1]*2-1),r*2,fill=255); return m.resize(size,Image.LANCZOS)
 def shadow(im,box,r,a,blur,dy,col=(120,108,86)):
@@ -60,13 +63,14 @@ hm=home(); lk=lock(); LT=('Stay Immersed','The lesson of the week\nright on your
 R={'1-verse':page(S('st-verse'),'Live Aligned','Weekly lessons and verses\nfrom the Bhagavad Gita'),
 '2-lesson':page(S('st-explain'),'Live Aligned','A plain explanation\nfor every lesson'),
 '3-lock-screen':page(lk,*LT,(lockcard(),905,70)),
-'4-wheel':page(wheel(),'Find Clarity','Pick how you feel and get\na lesson that speaks to it'),
+'4-wheel':page(wheel(),'Find Clarity','Pick how you feel\nand receive guidance'),
 '5-home-screen':page(hm,*HT,homecard(hm)),
-'6-color':page(S('st-color'),'Find Clarity','When you don’t have the words,\npick a color'),
-'7-journal':page(S('st-journal'),'Find Clarity','Write what you’re going through.\nIt never leaves your phone'),
+'6-color':page(S('st-color'),'Find Clarity','Guidance for when you\ndon’t have the words'),
+'7-journal':page(S('st-journal'),'Find Clarity','Write what you’re going through\nand receive guidance'),
 '8-bookmarks':page(S('st-marks'),'Live Aligned','Your guiding verses and lessons,\njust a tap away'),
+'9-private':page(private(),'Stay Private','What you write, pick and save\nstays on your phone'),
 'options/lock-screen-no-zoom':page(lk,*LT),'options/home-screen-no-zoom':page(hm,*HT)}
 for k,v in R.items(): v.save(OUT+k+'.png')
 def sheet(ks,f):
     c=Image.new('RGB',(len(ks)*500,1076),'white'); [c.paste(R[k].resize((490,1065),Image.LANCZOS),(i*500+5,5)) for i,k in enumerate(ks)]; c.save(OUT+f)
-K=list(R); sheet(K[:8],'overview.png'); sheet([K[2],K[8],K[4],K[9]],'options/zoom-or-not.png')
+K=list(R); sheet(K[:9],'overview.png'); sheet([K[2],K[9],K[4],K[10]],'options/zoom-or-not.png')
