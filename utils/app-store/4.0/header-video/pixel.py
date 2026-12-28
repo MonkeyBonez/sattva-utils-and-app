@@ -1,7 +1,8 @@
 """Pixel-art App Store video: Arjuna and Krishna on the chariot.
 
 One 480x320 canvas, enlarged 8x with hard edges:
-  header  3840x1646 (21:9, product page)     search  3840x2560 (3:2, search results)
+  header  3840x1646 (21:9, product page)     search  2880x1920 (3:2, search results)
+Search is not 3840x2560: Apple's own decoder stops partway through H.264 that big (level 6.0).
 Apple's safe area for the header is x 137-343, y 119-202 on this canvas: faces and words stay in it.
 
   python3 pixel.py stills   -> storyboard.png        python3 pixel.py video -> header.mp4, search.mp4
@@ -594,7 +595,7 @@ def video():
     procs = {}
     for k, h in (('header', 1646), ('search', 2560)):
         procs[k] = subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-',
-          '-vf', f'scale=3840:2560:flags=neighbor' + (',crop=3840:1646:0:457' if k == 'header' else '') + ',scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
+          '-vf', ('scale=3840:2560:flags=neighbor,crop=3840:1646:0:457' if k == 'header' else 'scale=2880:1920:flags=neighbor') + ',scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
           '-c:v','libx264','-preset','fast','-crf','14','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-movflags','+faststart', k+'.mp4'], stdin=subprocess.PIPE)
     from multiprocessing import Pool
     with Pool(6) as pool:
