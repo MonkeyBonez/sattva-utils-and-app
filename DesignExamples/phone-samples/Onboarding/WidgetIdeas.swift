@@ -14,7 +14,7 @@ struct AfterLessonIdea: View {
                    let explanation = LessonExplanation(lesson: LessonCatalog.lesson(at: 8), passage: passage, need: nil) {
                     ExplanationPage(explanation: explanation, colors: PageColors(scheme, isBookmarked: false), wheelDiameter: 150,
                                     numberY: (geo.size.height + geo.safeAreaInsets.top + geo.safeAreaInsets.bottom) * 0.36 - geo.safeAreaInsets.top,
-                                    onDefine: { _ in })
+                                    onDefine: { _, _ in })
                 }
                 if isOffering {
                     WidgetOffer(onShow: { showsHow = true }, onClose: { withAnimation(.smooth(duration: 0.4)) { isOffering = false } })
