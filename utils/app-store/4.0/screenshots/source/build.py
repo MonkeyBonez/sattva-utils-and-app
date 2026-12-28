@@ -68,7 +68,7 @@ R={'1-verse':page(S('st-verse'),'Live Aligned','Weekly lessons and verses\nfrom 
 '6-color':page(S('st-color'),'Find Clarity','Guidance for when you\ndon’t have the words'),
 '7-journal':page(S('st-journal'),'Find Clarity','Write what you’re going through\nand receive guidance'),
 '8-bookmarks':page(S('st-marks'),'Live Aligned','Your guiding verses and lessons,\njust a tap away'),
-'9-private':page(private(),'Stay Private','What you write, pick and save\nstays on your phone'),
+'9-private':page(private(),'Stay Private','What you write stays on your phone.\nNo account, no tracking, no paywalls'),
 'options/lock-screen-no-zoom':page(lk,*LT),'options/home-screen-no-zoom':page(hm,*HT)}
 for k,v in R.items(): v.save(OUT+k+'.png')
 def sheet(ks,f):
