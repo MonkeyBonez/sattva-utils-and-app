@@ -12,7 +12,8 @@ from PIL import Image, ImageDraw
 
 W, H, S = 480, 320, 8
 FPS, STEP = 30, 2            # drawn at 15 pictures a second, each shown twice
-LEN = 24.0
+INTRO = 2.0                  # logo for a second, then a second melting into the scene
+LEN = INTRO + 22.6
 BAYER = np.array([[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]]) / 16 + 1/32
 BIG = np.tile(BAYER, (H//4, W//4))
 def rgb(h): return tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
@@ -527,7 +528,7 @@ def outro(im, t):
         blend = lambda m, q: near(sdf(m))*(1-kk)+near(q)*kk > 0
         teal, lav = blend(g, sdf(logo_mask(1))), blend(disc(1.8), sdf(logo_mask(2))); gap = near(sdf(disc(2.7)))*(1-kk)+near(sdf(logo_mask(2))+1)*kk > 0
         from scipy.ndimage import label
-        parts, _ = label(teal, np.ones((3, 3))); size = np.bincount(parts.ravel()); teal &= (size[parts] > 25) | logo_mask(1)      # no stray dots
+        parts, _ = label(teal, np.ones((3, 3))); size = np.bincount(parts.ravel()); size[0] = 0; teal &= (parts == size.argmax()) | logo_mask(1)      # no stray dots
         a[teal] = green; a[teal & half] = dark; a[gap] = CREAM; a[lav] = LAV; a[sdf(disc(.8)) > 14*k] = TEAL
     k = ease(t, 21.0, 21.6)
     if k > 0:
@@ -547,25 +548,24 @@ def ending(im, t):
         l = np.array(l.crop((0, 0, n, 9)).resize((n*2, 18), Image.NEAREST)); a = np.array(im); x, y = 240-n, 186
         a[y:y+18, x:x+n*2][(l > 0) & (BIG[:18, :n*2] < k)] = TEAL; im = Image.fromarray(a)
     return im
-def frame(t):
-    im = scene(t)
-    k = (t-(LEN-1))/1                               # last second melts into the first picture
-    if k > 0: 
-        a, b = np.array(im), np.array(scene(t-LEN)); im = Image.fromarray(np.where((BIG < k)[..., None], b, a))
-    return im
+def frame(T):
+    t = T-INTRO                                     # the last picture is the same logo, so the loop has no seam
+    if t >= 0: return scene(t)
+    logo = np.array(scene(22.6)); k = t+1
+    return Image.fromarray(np.where((BIG < k)[..., None], np.array(scene(t)), logo) if k > 0 else logo)
 def crop(im, kind):
     big = im.resize((W*S, H*S), Image.NEAREST)
     return big if kind == 'search' else big.crop((0, 457, 3840, 457+1646))
 
 def stills():
-    ts = (0.0, 3.2, 6.0, 8.8, 12.6, 16.0, 18.0, 18.8, 19.9, 22.0); sheet = Image.new('RGB', (2*970+10, 5*426+10), (24,20,32))
+    ts = (0.0, 1.5, 2.0, 5.2, 8.0, 10.8, 14.6, 18.0, 20.0, 21.9); sheet = Image.new('RGB', (2*970+10, 5*426+10), (24,20,32))
     for i, t in enumerate(ts): sheet.paste(crop(frame(t), 'header').resize((960, 412), Image.LANCZOS), (10+(i%2)*970, 10+(i//2)*426))
     sheet.save('storyboard.png')
 def seats():
     global STAGE
     sheet = Image.new('RGB', (2*834+10, 3*700+10), (24,20,32)); keep = STAGE
     for j, STAGE in enumerate(('stand', 'driver', 'ground')):
-        for i, t in enumerate((6.0, 12.6)): sheet.paste(frame(t).crop((137, 90, 343, 263)).resize((824, 692), Image.NEAREST), (10+i*834, 10+j*700))
+        for i, t in enumerate((6.0, 12.6)): sheet.paste(scene(t).crop((137, 90, 343, 263)).resize((824, 692), Image.NEAREST), (10+i*834, 10+j*700))
     
         l = Image.new('RGB', (13, 15), CREAM); ld = ImageDraw.Draw(l); ld.rectangle((0,0,12,14), outline=INK)
         for y, row in enumerate(('..#..|.##..|..#..|..#..|..#..|..#..|.###.', '.###.|#...#|....#|..##.|.#...|#....|#####', '.###.|#...#|....#|..##.|....#|#...#|.###.')[j].split('|')):
@@ -576,7 +576,7 @@ def seats():
 def painting():
     global STAGE
     keep, STAGE = STAGE, 'painting'; sheet = Image.new('RGB', (1940, 2*832+30), (24,20,32))
-    for i, t in enumerate((6.0, 12.6)): sheet.paste(frame(t).crop((0, 57, 480, 263)).resize((1920, 824), Image.NEAREST), (10, 10+i*834))
+    for i, t in enumerate((6.0, 12.6)): sheet.paste(scene(t).crop((0, 57, 480, 263)).resize((1920, 824), Image.NEAREST), (10, 10+i*834))
     sheet.save('painting-idea.png'); STAGE = keep
 def choices():
     from characters import LOOK, C
@@ -586,8 +586,8 @@ def choices():
     font = ImageFont.truetype(os.path.join(HERE, '../../../../Bhagavad-Gita-Verses-iOS-App/Shared/Resources/Fonts/EB_Garamond/EBGaramond-VariableFont_wght.ttf'), 48)
     for j, (ARJUNA, name) in enumerate(((2, 'Prince'), (5, 'Simple band'), (7, 'Crown and armor'), (8, 'Simple band and armor'))):
         d.text((14, 6+j*(h+70)), name, TEAL, font)
-        for i, t in enumerate((6.0, 12.6)): sheet.paste(frame(t).crop((130, 77, 344, 263)).resize((w, h), Image.NEAREST), (10+i*(w+10), 68+j*(h+70)))
-        crop(frame(12.6), 'header').resize((1920, 823), Image.LANCZOS).save(f'final-{ARJUNA}.png')
+        for i, t in enumerate((6.0, 12.6)): sheet.paste(scene(t).crop((130, 77, 344, 263)).resize((w, h), Image.NEAREST), (10+i*(w+10), 68+j*(h+70)))
+        crop(scene(12.6), 'header').resize((1920, 823), Image.LANCZOS).save(f'final-{ARJUNA}.png')
     sheet.save('arjuna-in-scene.png'); STAGE, ARJUNA = keep
 def raw(i): return frame(i/FPS).tobytes()
 def video():
