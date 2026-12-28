@@ -57,16 +57,16 @@ def homecard(hm):
     a=np.asarray(S('st-home0')).astype(int).max(2); l,_=nd.label(nd.binary_fill_holes(a>22)); s=max((o for o in nd.find_objects(l) if o[0].start<500 and o[1].stop-o[1].start>900),key=lambda o:o[1].stop-o[1].start)
     c=hm.crop((s[1].start,s[0].start,s[1].stop,s[0].stop)); k=1150/c.width; return c.resize((1150,round(c.height*k)),Image.LANCZOS),(s[0].start+s[0].stop)/2,round(118*k)
 hm=home(); lk=lock(); LT=('Stay Immersed','The lesson of the week\nright on your Lock Screen'); HT=('Stay Immersed','The verse of the week\nright on your Home Screen')
-R={'1-lesson':page(S('st-explain'),'Live Aligned','A plain explanation\nfor every lesson'),
-'2-lock-screen':page(lk,*LT,(lockcard(),905,70)),
-'3-wheel':page(wheel(),'Find Clarity','Pick how you feel and get\na lesson that speaks to it'),
-'4-home-screen':page(hm,*HT,homecard(hm)),
-'5-color':page(S('st-color'),'Find Clarity','When you don’t have the words,\npick a color'),
-'6-journal':page(S('st-journal'),'Find Clarity','Write what you’re going through.\nIt never leaves your phone'),
-'7-verse':page(S('st-verse'),'Live Aligned','Weekly lessons and verses\nfrom the Bhagavad Gita'),
+R={'1-verse':page(S('st-verse'),'Live Aligned','Weekly lessons and verses\nfrom the Bhagavad Gita'),
+'2-lesson':page(S('st-explain'),'Live Aligned','A plain explanation\nfor every lesson'),
+'3-lock-screen':page(lk,*LT,(lockcard(),905,70)),
+'4-wheel':page(wheel(),'Find Clarity','Pick how you feel and get\na lesson that speaks to it'),
+'5-home-screen':page(hm,*HT,homecard(hm)),
+'6-color':page(S('st-color'),'Find Clarity','When you don’t have the words,\npick a color'),
+'7-journal':page(S('st-journal'),'Find Clarity','Write what you’re going through.\nIt never leaves your phone'),
 '8-bookmarks':page(S('st-marks'),'Live Aligned','Your guiding verses and lessons,\njust a tap away'),
 'options/lock-screen-no-zoom':page(lk,*LT),'options/home-screen-no-zoom':page(hm,*HT)}
 for k,v in R.items(): v.save(OUT+k+'.png')
 def sheet(ks,f):
     c=Image.new('RGB',(len(ks)*500,1076),'white'); [c.paste(R[k].resize((490,1065),Image.LANCZOS),(i*500+5,5)) for i,k in enumerate(ks)]; c.save(OUT+f)
-K=list(R); sheet(K[:8],'overview.png'); sheet([K[1],K[8],K[3],K[9]],'options/zoom-or-not.png')
+K=list(R); sheet(K[:8],'overview.png'); sheet([K[2],K[8],K[4],K[9]],'options/zoom-or-not.png')
