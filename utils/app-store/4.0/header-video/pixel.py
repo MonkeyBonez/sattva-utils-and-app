@@ -357,10 +357,12 @@ def bubble(im, who, lines, t0, t1, t):
     d = ImageDraw.Draw(im); w = max(map(tw, lines))+16; h = len(lines)*11+9
     cx = (206 if who == 'A' else 250) - (20 if STAGE == 'driver' and who == 'A' else 0)
     if STAGE == 'painting': cx = 285 if who == 'A' else 200
-    x = max(139, min(341-w, cx-w//2)); y = 145-h + (2 if t < t0 else 0) + {'driver': -5, 'ground': 18, 'painting': -11}.get(STAGE, 0)
+    if STAGE == 'final': cx = 192 if who == 'A' else 262
+    x = max(139, min(341-w, cx-w//2)); y = 145-h + (2 if t < t0 else 0) + {'driver': -5, 'ground': 18, 'painting': -11, 'final': -15 if who == 'A' else -3}.get(STAGE, 0)
     paper, edge = (rgb('fdf7ea'), INK) if who == 'A' else (rgb('eadff8'), INK)
     d.rounded_rectangle((x+1, y+2, x+w+1, y+h+2), 4, fill=mix(INK, rgb('7f63b5'), .3)); d.rounded_rectangle((x, y, x+w, y+h), 4, fill=paper, outline=edge)
     tx = (194 if who == 'A' else 256) + ({'A': -24, 'K': 12}[who] if STAGE == 'driver' else 0)
+    if STAGE == 'final': tx = 182 if who == 'A' else 277
     if STAGE == 'painting': tx = 250 if who == 'A' else 204
     for i in range(5): d.line((tx-4+i, y+h+i, tx+4-i, y+h+i), paper); d.point((tx-5+i, y+h+i), edge); d.point((tx+5-i, y+h+i), edge)
     n = int((t-t0)*CPS)
@@ -368,6 +370,7 @@ def bubble(im, who, lines, t0, t1, t):
 def speaking(who, t):
     return any(w == who and a <= t < a+sum(map(len, l))/CPS and int((t-a)*7.5) % 2 == 0 for w, l, a, b in TALK)
 STAGE = 'stand'
+ARJUNA = 3                   # which Arjuna from characters.py, for STAGE 'final'
 def flip(im, dx): return move(im.transpose(Image.FLIP_LEFT_RIGHT), dx, 0)
 def rider_horse(dx, dy, t, ph, col, sh, mane, sock, cloth):
     im, d = layer(); n = round(1.2*math.sin(t*2*math.pi/3+ph)); 
@@ -452,7 +455,10 @@ def scene(t):
     st = STAGE; kr = ease(t, 7.0, 7.5)-ease(t, 13.7, 14.3); add = im.alpha_composite
     K = krishna(t, kr, speaking('K', t), 5.2 < t % 6 < 5.35, st != 'driver'); A_ = arjuna(t, up, speaking('A', t), 2.9 < t % 4.5 < 3.05, bow)
     far = horse(302, 243, t, rgb('cfc6de'), rgb('a493c6'), rgb('8874b4'), 1.7, False); near = horse(292, 247, t, rgb('fbf7f0'), rgb('cdbfe0'), rgb('b59ddc'), 0)
-    if st == 'painting':     # after the painting: Krishna rides in front and turns back, Arjuna sits in a covered carriage
+    if st == 'final':        # carriage pointing right, Krishna in front turning back
+        import characters
+        add(shadow(134, 336, 258)); add(characters.stage(ARJUNA, 'low' if t < 7.6 else 'up'))
+    elif st == 'painting':   # after the painting: Krishna rides in front and turns back, Arjuna sits in a covered carriage
         lift = ease(t, 7.6, 8.4)
         add(shadow(140, 344, 254)); add(rider_horse(-9, -5, t, 1.7, rgb('cfc6de'), rgb('a493c6'), rgb('8874b4'), rgb('7f63b5'), False)); add(carriage_back())
         a_ = arjuna(t, max(up, .3)*1.0 if lift < .5 else 1, speaking('A', t), 2.9 < t % 4.5 < 3.05, 0, lift > .5)
@@ -529,6 +535,17 @@ def painting():
     keep, STAGE = STAGE, 'painting'; sheet = Image.new('RGB', (1940, 2*832+30), (24,20,32))
     for i, t in enumerate((6.0, 12.6)): sheet.paste(frame(t).crop((0, 57, 480, 263)).resize((1920, 824), Image.NEAREST), (10, 10+i*834))
     sheet.save('painting-idea.png'); STAGE = keep
+def choices():
+    from characters import LOOK, C
+    from PIL import ImageFont
+    global STAGE, ARJUNA
+    keep, STAGE = (STAGE, ARJUNA), 'final'; Z = 4; w, h = 214*Z, 186*Z; sheet = Image.new('RGB', (2*w+30, 4*(h+70)+10), CREAM); d = ImageDraw.Draw(sheet)
+    font = ImageFont.truetype(os.path.join(HERE, '../../../../Bhagavad-Gita-Verses-iOS-App/Shared/Resources/Fonts/EB_Garamond/EBGaramond-VariableFont_wght.ttf'), 48)
+    for j, (ARJUNA, name) in enumerate(((2, '2  Prince'), (3, '3  Warrior in armor'), (5, '5  Long hair, simple band'), (7, '2 + 3  Crown and armor'))):
+        d.text((14, 6+j*(h+70)), name, TEAL, font)
+        for i, t in enumerate((6.0, 12.6)): sheet.paste(frame(t).crop((130, 77, 344, 263)).resize((w, h), Image.NEAREST), (10+i*(w+10), 68+j*(h+70)))
+        crop(frame(12.6), 'header').resize((1920, 823), Image.LANCZOS).save(f'final-{ARJUNA}.png')
+    sheet.save('arjuna-in-scene.png'); STAGE, ARJUNA = keep
 def video():
     procs = {}
     for k, h in (('header', 1646), ('search', 2560)):
@@ -540,4 +557,4 @@ def video():
         for p in procs.values():
             for _ in range(STEP): p.stdin.write(b)
     for p in procs.values(): p.stdin.close(); p.wait()
-if __name__ == '__main__': {'stills': stills, 'seats': seats, 'painting': painting, 'video': video}[sys.argv[1]]()
+if __name__ == '__main__': {'stills': stills, 'seats': seats, 'painting': painting, 'choices': choices, 'video': video}[sys.argv[1]]()

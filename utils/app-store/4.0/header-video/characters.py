@@ -34,7 +34,7 @@ class Art:
     def shade(s, p, col, sm=True):                # paints only inside the last shape
         s.a[s.mask([spline(s.T(p)) if sm else s.T(p)]) & s.m] = (*C[col], 255); return s
     def limb(s, p, col, ol='ink'):                # points are x, y, thickness
-        q = s.T(p); W = [r[2] for r in p]; c = spline(q, False); n = (len(c)-1)/(len(p)-1)
+        q = s.T(p); W = [r[2] for r in p]; k = max(10, int(max(math.dist(u[:2], v[:2]) for u, v in zip(q, q[1:]))*2)); c = spline(q, False, k); n = (len(c)-1)/(len(p)-1)
         return s.put(s.mask(dots=[(x, y, float(np.interp(i/n, range(len(W)), W))/2) for i, (x, y) in enumerate(c)]), col, ol)
     def line(s, p, col, w=1, sm=True):
         c = spline(s.T(p), False, 16) if sm else s.T(p)
@@ -149,7 +149,7 @@ def horse(a, st, near=True, cloth=True):
     leg(a, [(54,-36,12*k),(55,-26,7*k),(55,-16,5.5*k),(55,-4,4*k)], col, 'lav' if not slim else None)
     a.blob([(15,-44),(30,-46),(46,-46),(54,-42),(48,-32),(30,-32),(18,-34)], col, None)
     neck = [(42,-49),(47,-60),(54,-70),(63,-76),(70,-70),(66,-58),(62,-44),(54,-36)] if not slim else [(42,-49),(44,-62),(50,-75),(61,-82),(69,-76),(65,-64),(62,-46),(54,-36)]
-    a.blob(neck, col); a.blob([(40,-46),(46,-50),(56,-46),(58,-38),(48,-34)], col, None); a.shade([(66,-70),(60,-58),(58,-44),(52,-36),(64,-36),(72,-60)], sh)
+    a.blob(neck, col); a.blob([(40,-46),(46,-50),(56,-46),(58,-38),(48,-34)], col, None); a.shade([(66,-70),(62,-58),(61,-47),(67,-47),(72,-60)], sh)
     d = 0 if not slim else -6
     a.blob([(59,-77+d),(66,-77+d),(72,-71+d),(79,-62+d),(81,-56+d),(78,-52+d),(73,-54+d),(67,-60+d),(61,-65+d)], col, sm=not True)
     a.shade([(62,-62+d),(70,-61+d),(76,-55+d),(72,-50+d),(60,-58+d)], sh); a.shade([(77,-60+d),(83,-60+d),(82,-50+d),(75,-52+d)], 'hs')
@@ -232,7 +232,7 @@ def arjuna(a, st, mood, v=None):
 # ---------- six Arjunas to go with Krishna C ----------
 def head_v(a, v, mood):
     h, low = 'hairA', mood == 'low'; s, sd = 'ar', 'arD'
-    if v in (2, 5): a.blob([(-3,3),(-10,5),(-11,-5),(-7,-15),(1,-17),(2,-8),(0,1)], h); a.line([(-8,-8),(-8,2)], 'hairL')
+    if v in (2, 5, 7): a.blob([(-3,3),(-10,5),(-11,-5),(-7,-15),(1,-17),(2,-8),(0,1)], h); a.line([(-8,-8),(-8,2)], 'hairL')
     if v == 3: a.blob([(-6,-12),(-9,-4),(-8,3),(-2,4),(-1,-4),(0,-12)], 'goldD'); a.line([(-7,-4),(-2,-3)], 'gold', sm=False); a.line([(-8,0),(-2,1)], 'gold', sm=False)
     if v == 4: a.blob([(-5,-9),(-7,-3),(-4,0),(-1,-5)], h)
     a.limb([(0,3,5.4),(0,-2,5.4)], sd)
@@ -248,7 +248,7 @@ def head_v(a, v, mood):
     a.px([(-4,-5),(-4,-4)], 'goldL')
     bun = lambda: a.put(a.mask(dots=[(a.ox-a.f*3, a.oy-19, 3.4)]), h, 'ink')
     if v == 1: bun(); a.px([(-4,-17),(-3,-17),(-2,-17)], 'gold'); a.line([(-6,-12),(0,-14),(6,-13)], 'green', 2); a.line([(-6,-11),(-10,-8),(-12,-3)], 'green', 2)
-    if v == 2: a.blob([(-7,-13),(7,-14),(9,-20),(5,-18),(1,-23),(-3,-18),(-7,-19)], 'gold', sm=False); a.shade([(-8,-12),(-8,-21),(-3,-19),(-3,-12)], 'goldD', False); a.line([(-6,-14),(6,-15)], 'goldL', sm=False); a.px([(1,-17),(2,-17),(1,-16),(2,-16)], 'lavD')
+    if v in (2, 7): a.blob([(-7,-13),(7,-14),(9,-20),(5,-18),(1,-23),(-3,-18),(-7,-19)], 'gold', sm=False); a.shade([(-8,-12),(-8,-21),(-3,-19),(-3,-12)], 'goldD', False); a.line([(-6,-14),(6,-15)], 'goldL', sm=False); a.px([(1,-17),(2,-17),(1,-16),(2,-16)], 'lavD')
     if v == 3:
         a.limb([(-2,-21,3),(-5,-27,5),(-12,-26,4),(-15,-20,2.5)], 'lav'); a.blob([(-7,-9),(-7,-16),(-1,-21),(5,-18),(7.5,-12),(3,-13),(-2,-12),(-3,-7)], 'gold'); a.shade([(-8,-6),(-8,-18),(-3,-20),(-4,-6)], 'goldD'); a.line([(-2,-13),(3,-14),(7,-13)], 'goldL')
     if v == 4:
@@ -265,6 +265,35 @@ def robe(a, nx, n): a.line([(nx+3,n+3),(0,n+11),(5,-9)], 'cream', 2)
 LOOK = {1: dict(name='Archer', cloth=('lav','lavD'), chest=sash('cream')), 2: dict(name='Prince', cloth=('white','hs'), chest=shawl),
         3: dict(name='Warrior in armor', cloth=('lav','lavD'), top=('gold','goldD'), pad='gold', chest=armor), 4: dict(name='Turban and mustache', cloth=('white','hs'), top=('green','greenD'), sleeve='green', chest=vest),
         5: dict(name='Long hair, simple band', cloth=('green','greenD'), chest=sash('lav', 3)), 6: dict(name='Older, with a beard', cloth=('cream','hs'), top=('lav','lavD'), sleeve='lav', chest=robe)}
+LOOK[7] = dict(LOOK[3], name='Crown and armor')
+
+# ---------- the covered carriage, pointing right: ground at y=0, back at x=0 ----------
+def spoked(a, x, y, r):
+    ox, oy = a.ox+x, a.oy+y; D = lambda q: a.mask(dots=[(ox, oy, q)])
+    a.put(D(r), 'gold', 'ink'); a.a[D(r) & ~D(r-1.2)] = (*C['goldL'], 255); a.put(D(r-4), 'teal')
+    for i in range(8): t = .2+i*math.pi/4; a.line([(x, y), (x+math.cos(t)*(r-3.5), y+math.sin(t)*(r-3.5))], 'gold', 2, False)
+    a.put(D(4), 'gold', 'ink'); a.put(D(1.5), 'teal')
+def carriage_back(a):
+    a.blob([(8,-45),(7,-66),(11,-74),(16,-70),(20,-78),(24,-70),(29,-73),(31,-66),(30,-45)], 'gold'); a.blob([(11,-45),(11,-64),(16,-68),(23,-68),(27,-64),(27,-45)], 'lavD', None)
+    for x in (13, 88): a.limb([(x,-104,2.4),(x,-46,2.4)], 'goldD')
+    a.blob([(19,-46),(18,-60),(22,-66),(30,-66),(34,-60),(33,-46)], 'green')
+    for x in (22, 26, 30): a.line([(x,-64),(x,-47)], 'cream', sm=False)
+def carriage_front(a):
+    a.blob([(1,-38),(96,-38),(116,-44),(136,-47),(136,-41),(118,-35),(102,-24),(92,-20),(10,-20),(4,-26)], 'lav', sm=False); m = a.m; a.shade([(0,-25),(104,-25),(100,-18),(0,-18)], 'lavD', False)
+    g = np.zeros_like(m); g[(a.oy-45) % 5::5, (a.ox % 6)::6] = 1; a.a[m & g & (a.a[..., :3] == C['lav']).all(2)] = (*C['goldL'], 255)
+    a.blob([(0,-48),(98,-48),(98,-36),(0,-36)], 'gold', sm=False); a.put(a.mask([a.T([(3,-45),(95,-45),(95,-38),(3,-38)])]), 'teal'); m = a.m
+    yy, xx = np.mgrid[0:a.h, 0:a.w]; a.a[m & (((xx+yy) % 4 == 0) | ((xx-yy) % 4 == 0))] = (*C['cream'], 255); a.line([(0,-48),(97,-48)], 'goldL', sm=False)
+    for x in (4, 95): a.limb([(x,-104,3.2),(x,-48,3.2)], 'gold'); a.line([(x-1,-100),(x-1,-50)], 'goldL', sm=False); a.put(a.mask(dots=[(a.ox+x, a.oy-49, 2.6)]), 'goldD', 'ink')
+    a.blob([(-3,-101),(4,-111),(18,-118),(50,-122),(82,-118),(96,-111),(103,-101),(92,-104),(80,-104),(66,-109),(50,-111),(34,-109),(16,-104),(8,-104)], 'lav'); a.shade([(-4,-98),(-4,-108),(8,-108),(20,-109),(50,-115),(80,-109),(104,-108),(104,-98)], 'lavD')
+    m = (a.a[..., :3] == C['lav']).all(2) & a.m; g = np.zeros_like(m); g[(a.oy-120) % 4::4, (a.ox % 5)::5] = 1; a.a[m & g] = (*C['goldL'], 255)
+    a.limb([(-4,-100,2.5),(7,-105,3.2),(20,-104,3.4),(36,-108.5,3.4),(50,-110,3.4),(64,-108.5,3.4),(80,-104,3.4),(93,-105,3.2),(104,-100,2.5)], 'gold'); a.line([(14,-105),(36,-109.5),(50,-111),(64,-109.5),(84,-105)], 'goldL')
+    a.put(a.mask(dots=[(a.ox+50, a.oy-124, 2.6)]), 'gold', 'ink'); spoked(a, 28, -20, 19); spoked(a, 78, -17, 16)
+def stage(v, mood, w=480, h=320, x=131, y=259):
+    """Carriage, Arjuna v, two horses and Krishna C as one transparent picture."""
+    a = Art(w, h); a.at(x+129, y-4); horse(a, 'C', near=False, cloth=False); a.at(x, y); carriage_back(a)
+    a.at(x+46, y-50); arjuna(a, 'C', mood, v); a.at(x, y); carriage_front(a)
+    hx = x+121; a.at(hx, y); horse(a, 'C'); a.at(hx+30, y-51); krishna(a, 'C'); a.at(hx, y).line([(49,-62),(62,-56),(73,-60)], 'goldL')
+    return Image.fromarray(a.a)
 def arjunas():
     Z = 5; W, H = 158*Z+20, 96*Z; out = Image.new('RGB', (2*W+30, 3*H+122*Z+45), C['cream']); d = ImageDraw.Draw(out)
     font = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../../../Bhagavad-Gita-Verses-iOS-App/Shared/Resources/Fonts/EB_Garamond/EBGaramond-VariableFont_wght.ttf')
